@@ -1,0 +1,53 @@
+[8.128s] Invoking command in '/root/teamp_nav_ws/build/teamp_navigation': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_navigation/build --no-deps symlink_data
+[9.087s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[9.087s] !!
+[9.088s] 
+[9.088s]         ********************************************************************************
+[9.089s]         Usage of dash-separated 'script-dir' will not be supported in future
+[9.089s]         versions. Please use the underscore name 'script_dir' instead.
+[9.090s] 
+[9.090s]         This deprecation is overdue, please update your project and remove deprecated
+[9.090s]         calls to avoid build errors in the future.
+[9.091s] 
+[9.091s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[9.092s]         ********************************************************************************
+[9.092s] 
+[9.093s] !!
+[9.093s]   opt = self._enforce_underscore(opt, section)
+[9.470s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[9.470s] !!
+[9.471s] 
+[9.472s]         ********************************************************************************
+[9.472s]         Usage of dash-separated 'script-dir' will not be supported in future
+[9.473s]         versions. Please use the underscore name 'script_dir' instead.
+[9.473s]         (Affected: teamp_navigation).
+[9.474s] 
+[9.474s]         This deprecation is overdue, please update your project and remove deprecated
+[9.475s]         calls to avoid build errors in the future.
+[9.475s] 
+[9.476s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[9.476s]         ********************************************************************************
+[9.477s] 
+[9.477s] !!
+[9.478s]   opt = self._enforce_underscore(opt, section)
+[10.512s] running develop
+[12.237s] running egg_info
+[12.374s] creating teamp_navigation.egg-info
+[12.374s] writing teamp_navigation.egg-info/PKG-INFO
+[12.379s] writing dependency_links to teamp_navigation.egg-info/dependency_links.txt
+[12.383s] writing entry points to teamp_navigation.egg-info/entry_points.txt
+[12.438s] writing requirements to teamp_navigation.egg-info/requires.txt
+[12.438s] writing top-level names to teamp_navigation.egg-info/top_level.txt
+[12.439s] writing manifest file 'teamp_navigation.egg-info/SOURCES.txt'
+[12.628s] reading manifest file 'teamp_navigation.egg-info/SOURCES.txt'
+[12.630s] writing manifest file 'teamp_navigation.egg-info/SOURCES.txt'
+[13.993s] running build_ext
+[13.996s] Creating /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp-navigation.egg-link (link to .)
+[13.999s] Installing navigation_node script to /root/teamp_nav_ws/install/teamp_navigation/lib/teamp_navigation
+[13.999s] 
+[14.001s] Installed /root/teamp_nav_ws/build/teamp_navigation
+[14.003s] running symlink_data
+[14.004s] creating /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages
+[14.005s] symbolically linking /root/teamp_nav_ws/build/teamp_navigation/resource/teamp_navigation -> /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages
+[14.006s] symbolically linking /root/teamp_nav_ws/build/teamp_navigation/package.xml -> /root/teamp_nav_ws/install/teamp_navigation/share/teamp_navigation
+[14.008s] Invoked command in '/root/teamp_nav_ws/build/teamp_navigation' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_navigation/build --no-deps symlink_data

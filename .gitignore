@@ -1,0 +1,1 @@
+build/ __pycache__/ *.pyc *.bak Debug/ Release/ *.elf *.hex *.bin *.o *.map .settings/ .cproject .mxproject .project Thumbs.db

@@ -1,0 +1,103 @@
+# slam_toolbox configuration for teamp Robot
+# LD LiDAR @ 2Hz, 8m range, 360 points
+# 注意: scan_topic 不在这里写 — 由 launch 的 remap 决定 (avoid 双重订阅导致 segfault)
+# ======================================
+# 2026-06-30 大改: Karto FATAL ERROR "unable to get pointer in probability search"
+# 在 mapping 模式下 +launch 后 3 分钟必崩. 改 lifelong_mapping + 关 use_pose_hits
+# + 减 TF publish 频率 + 缩 search 空间, 是 X5 10TOPS 上能稳跑过 10 分钟的配置.
+# ======================================
+
+slam_toolbox:
+  ros__parameters:
+
+    # Solver
+    solver_plugin: solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: LEVENBERG_MARQUARDT
+    ceres_dogleg_type: TRADITIONAL_DOGLEG
+    ceres_loss_function: None
+
+    # Frames
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_link
+    # scan_topic: 故意不写 — 由 launch 的 remap[('/scan','/scan_fixed')] 决定
+    use_map_saver: true
+    mode: lifelong_mapping   # 2026-06-30 mapping → lifelong_mapping
+                              # humble 2.x 起 lifelong_mapping 可从空白建图
+                              # 优点: pose graph 长期保留, 多 session 建图不会全清
+                              # 缺点: memory 占用 ~25MB (pose graph 100 scans)
+
+    # Debug
+    debug_logging: false
+    # throttle_scans=4: 每 4 帧处理一次 (lidar 2Hz → 实际 0.5Hz) — X5 上 Karto CPU bound
+    # scan_queue_size=10: 队列小, 防止 nav2 costmap 滞后 → 避免 extrapolation into the past
+    throttle_scans: 4
+    scan_queue_size: 10
+
+    # Publishing
+    transform_publish_period: 0.2    # 5Hz TF publish (20→5Hz, 给 nav2 costmap 缓存时间)
+    map_update_interval: 0.5         # 建图更新间隔
+    resolution: 0.05
+
+    # Laser range (与 lidar driver 一致)
+    min_laser_range: 0.02
+    max_laser_range: 8.0
+
+    # Timing
+    minimum_time_interval: 0.01
+    transform_timeout: 30.0
+    transform_tolerance: 0.5        # 与 nav2 对齐
+    tf_buffer_duration: 60.         # 30 → 60, slam 重启时 costmap 还能用 30s 老 TF
+    stack_size_to_use: 40000000     # 40MB stack for large maps
+
+    # Interactive mode (enable for RViz interactive tools)
+    enable_interactive_mode: false
+
+    # Scan matching
+    use_scan_matching: true
+    # use_scan_barycenter: false 关闭 Karto 的 scan barycenter 计算
+    # (Karto 内部 state 容易触发 probability search pointer null FATAL ERROR)
+    use_scan_barycenter: false
+    # use_pose_hits: false 关闭 Karto pose graph 的 pose hit 概率搜索 (X5 CPU 跑不动)
+    # 上 Karto FATAL 触发率 100% (mapping 模式, 6+ min 内必然崩)
+    # 关掉后只剩 scan-to-map matching, 工作量减半, 不再触发概率搜索 pointer null
+    use_pose_hits: false
+    # Karto FATAL ERROR 教训: minimum_travel_distance 0.02 太敏感, odom 噪声触发频繁 scan matching
+    minimum_travel_distance: 0.1
+    minimum_travel_heading: 0.15
+    scan_buffer_size: 10           # 2026-06-30: 20 → 10
+    scan_buffer_maximum_scan_distance: 8.0
+    link_match_minimum_response_fine: 0.05
+    link_scan_maximum_distance: 0.5 # 1.5 → 0.5, 大值让 Karto 概率网格扩展过远 → FATAL
+
+    # Loop closure
+    do_loop_closing: false
+    loop_match_minimum_chain_size: 10
+    loop_match_maximum_variance_coarse: 3.0
+    loop_match_minimum_response_coarse: 0.35
+    loop_match_minimum_response_fine: 0.45
+    loop_search_maximum_distance: 8.0
+
+    # Correlation (search 空间全部缩小, 减小 Karto 内部搜索指针压力)
+    correlation_search_space_dimension: 1.0    # 1.5 → 1.0
+    correlation_search_space_resolution: 0.025 # 0.02 → 0.025
+    correlation_search_space_smear_deviation: 0.1
+
+    # Loop closure correlation
+    loop_search_space_dimension: 8.0          # 12.0 → 8.0
+    loop_search_space_resolution: 0.05
+    loop_search_space_smear_deviation: 0.03
+
+    # Scan matcher
+    distance_variance_penalty: 0.5
+    angle_variance_penalty: 1.0
+    fine_search_angle_offset: 0.00349
+    coarse_search_angle_offset: 0.349
+    coarse_angle_resolution: 0.0349
+    minimum_angle_penalty: 0.9
+    minimum_distance_penalty: 0.5
+    use_response_expansion: true
+    min_pass_through: 2
+    occupancy_threshold: 0.1

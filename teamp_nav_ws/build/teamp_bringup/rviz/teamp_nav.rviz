@@ -1,0 +1,121 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+  - Class: rviz_common/Time
+    Name: Time
+  - Class: rviz_common/ToolBar
+    Name: Toolbar
+
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.7
+      Class: rviz_default_plugins/Grid
+      Name: Grid
+      Value: true
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      FrameTimeout: 15
+      MarkerScale: 0.3
+      ShowArrows: true
+      ShowAxes: true
+      ShowNames: true
+      Tree:
+        map:
+          odom:
+            base_link:
+              laser_link: ~
+    - Class: rviz_default_plugins/LaserScan
+      Name: LaserScan
+      Topic: /scan
+      Size (m): 0.03
+      Style: Points
+      Color: 255; 255; 0
+      Enabled: true
+      Alpha: 1.0
+      Decay Time: 0
+    - Class: rviz_default_plugins/Map
+      Name: SLAM Map
+      Topic: /map
+      Color Scheme: map
+      Draw Behind: false
+      Enabled: true
+      Alpha: 0.7
+    - Class: rviz_default_plugins/Map
+      Name: Global Costmap
+      Topic: /global_costmap/costmap
+      Color Scheme: costmap
+      Draw Behind: false
+      Enabled: true
+      Alpha: 0.5
+    - Class: rviz_default_plugins/Map
+      Name: Local Costmap
+      Topic: /local_costmap/costmap
+      Color Scheme: costmap
+      Draw Behind: false
+      Enabled: true
+      Alpha: 0.4
+    - Class: rviz_default_plugins/Path
+      Name: Global Plan
+      Topic: /plan
+      Color: 0; 200; 255
+      Line Style: Lines
+      Line Width: 0.05
+      Offset: 0
+      Pose Style: None
+      Enabled: true
+      Alpha: 1.0
+    - Class: rviz_default_plugins/Odometry
+      Name: Odometry
+      Topic: /odom
+      Position Tolerance: 0.1
+      Angle Tolerance: 0.1
+      Keep: 1
+      Shape: Arrow
+      Color: 255; 255; 255
+      Enabled: true
+    - Class: rviz_default_plugins/RobotModel
+      Name: RobotModel
+      Robot Description: robot_description
+      Visual Enabled: true
+      Enabled: true
+    - Alpha: 1
+      Class: rviz_default_plugins/Polygon
+      Name: Robot Footprint
+      Topic: /local_costmap/published_footprint
+      Color: 0; 255; 0
+      Alpha: 0.5
+      Enabled: true
+
+  Global Options:
+    Fixed Frame: map
+    Frame Rate: 30
+
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic: /initialpose
+    - Class: rviz_default_plugins/SetGoal
+      Topic: /goal_pose
+    - Class: rviz_default_plugins/Measure
+    - Class: nav2_rviz_plugins/NavigateToPose
+      Topic: /navigate_to_pose
+    - Class: nav2_rviz_plugins/NavigateThroughPoses
+
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 4
+      Focal Point: (0; 0; 0)
+      Name: Current View
+      Target Frame: map
+      Value: Orbit (rviz)
+
+Window Geometry:
+  Width: 1400
+  Height: 1000

@@ -1,0 +1,2 @@
+[console_scripts]
+serial_bridge_node = teamp_serial_bridge.serial_bridge_node:main

@@ -1,0 +1,36 @@
+[7.896s] Invoking command in '/root/teamp_nav_ws/src/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/src/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/src/build/teamp_serial_bridge/install.log --single-version-externally-managed install_data
+[9.635s] running egg_info
+[9.750s] creating ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info
+[9.750s] writing ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO
+[9.754s] writing dependency_links to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt
+[9.756s] writing entry points to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt
+[9.757s] writing requirements to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt
+[9.758s] writing top-level names to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt
+[9.759s] writing manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'
+[9.998s] reading manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'
+[10.005s] writing manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'
+[10.006s] running build
+[10.007s] running build_py
+[10.008s] creating /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[10.009s] copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[10.011s] copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[10.012s] copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[10.018s] running install
+[10.050s] running install_lib
+[10.156s] creating /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.157s] copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.158s] copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.159s] copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.163s] byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/protocol.py to protocol.cpython-310.pyc
+[10.167s] byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__init__.py to __init__.cpython-310.pyc
+[10.168s] byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc
+[10.198s] running install_data
+[10.200s] creating /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/ament_index/resource_index/packages
+[10.201s] copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/ament_index/resource_index/packages
+[10.203s] copying package.xml -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/teamp_serial_bridge
+[10.204s] running install_egg_info
+[10.318s] Copying ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info
+[10.324s] running install_scripts
+[11.399s] Installing serial_bridge_node script to /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/teamp_serial_bridge
+[11.403s] writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_serial_bridge/install.log'
+[11.718s] Invoked command in '/root/teamp_nav_ws/src/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/src/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/src/build/teamp_serial_bridge/install.log --single-version-externally-managed install_data

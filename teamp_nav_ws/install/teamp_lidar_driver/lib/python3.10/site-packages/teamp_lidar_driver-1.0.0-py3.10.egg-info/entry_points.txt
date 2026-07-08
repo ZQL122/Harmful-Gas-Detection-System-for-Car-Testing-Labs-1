@@ -1,0 +1,2 @@
+[console_scripts]
+lidar_driver_node = teamp_lidar_driver.lidar_driver_node:main

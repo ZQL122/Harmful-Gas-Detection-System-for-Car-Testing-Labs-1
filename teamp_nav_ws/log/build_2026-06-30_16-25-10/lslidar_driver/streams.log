@@ -1,0 +1,154 @@
+[0.033s] Invoking command in '/root/teamp_nav_ws/build/lslidar_driver': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_driver
+[0.338s] -- The C compiler identification is GNU 11.2.0
+[0.670s] -- The CXX compiler identification is GNU 11.2.0
+[0.706s] -- Detecting C compiler ABI info
+[1.079s] -- Detecting C compiler ABI info - done
+[1.127s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.128s] -- Detecting C compile features
+[1.130s] -- Detecting C compile features - done
+[1.145s] -- Detecting CXX compiler ABI info
+[1.574s] -- Detecting CXX compiler ABI info - done
+[1.624s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.625s] -- Detecting CXX compile features
+[1.628s] -- Detecting CXX compile features - done
+[1.640s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.043s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.486s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.634s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[4.831s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.856s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.901s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.968s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.057s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.296s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.307s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.702s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.830s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.018s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.057s] -- Looking for pthread.h
+[6.423s] -- Looking for pthread.h - found
+[6.424s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.831s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.836s] -- Found Threads: TRUE  
+[7.139s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.320s] -- Found lslidar_msgs: 5.1.1 (/root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake)
+[7.473s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread 
+[7.548s] -- Checking for module 'eigen3'
+[7.604s] --   Found eigen3, version 3.4.0
+[7.778s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[7.779s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[7.877s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[7.949s] -- Checking for module 'flann'
+[8.005s] --   Found flann, version 1.9.1
+[8.233s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  
+[8.233s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[8.498s] -- Found GLEW: /usr/lib/aarch64-linux-gnu/libGLEW.so  
+[8.535s] -- Found OpenGL: /usr/lib/aarch64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[9.518s] -- Found MPI_C: /usr/lib/aarch64-linux-gnu/libmpi.so (found version "3.1") 
+[9.520s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[9.542s] -- Found JsonCpp: /usr/lib/aarch64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[9.606s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11") 
+[9.714s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37") 
+[9.819s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[10.339s] -- Found X11: /usr/include   
+[10.342s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so
+[10.760s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so - found
+[10.761s] -- Looking for gethostbyname
+[11.134s] -- Looking for gethostbyname - found
+[11.134s] -- Looking for connect
+[11.504s] -- Looking for connect - found
+[11.505s] -- Looking for remove
+[11.895s] -- Looking for remove - found
+[11.896s] -- Looking for shmat
+[12.267s] -- Looking for shmat - found
+[12.267s] -- Looking for IceConnectionNumber in ICE
+[12.682s] -- Looking for IceConnectionNumber in ICE - found
+[13.174s] -- Found EXPAT: /usr/lib/aarch64-linux-gnu/libexpat.so (found version "2.4.7") 
+[13.188s] -- Found double-conversion: /usr/lib/aarch64-linux-gnu/libdouble-conversion.so  
+[13.209s] -- Found LZ4: /usr/lib/aarch64-linux-gnu/liblz4.so (found version "1.9.3") 
+[13.221s] -- Found LZMA: /usr/lib/aarch64-linux-gnu/liblzma.so (found version "5.2.5") 
+[13.306s] -- Found JPEG: /usr/lib/aarch64-linux-gnu/libjpeg.so (found version "80") 
+[13.341s] -- Found TIFF: /usr/lib/aarch64-linux-gnu/libtiff.so (found version "4.3.0")  
+[13.368s] -- Found Freetype: /usr/lib/aarch64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[13.401s] -- Found utf8cpp: /usr/include/utf8cpp  
+[13.865s] -- Checking for module 'libusb-1.0'
+[13.935s] --   Found libusb-1.0, version 1.0.25
+[14.142s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[14.150s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[14.150s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.458s] -- Found OpenNI2: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[14.459s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[14.459s] ** WARNING ** io features related to pcap will be disabled
+[15.330s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[15.359s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[15.388s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[16.216s] -- Found Qhull version 8.0.2
+[17.074s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[17.894s] -- looking for PCL_COMMON
+[17.900s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[17.901s] -- looking for PCL_KDTREE
+[17.907s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[17.908s] -- looking for PCL_OCTREE
+[17.915s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[17.916s] -- looking for PCL_SEARCH
+[17.922s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[17.924s] -- looking for PCL_SAMPLE_CONSENSUS
+[17.930s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[17.931s] -- looking for PCL_FILTERS
+[17.937s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[17.939s] -- looking for PCL_2D
+[17.940s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[17.941s] -- looking for PCL_GEOMETRY
+[17.943s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[17.944s] -- looking for PCL_IO
+[17.950s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[17.951s] -- looking for PCL_FEATURES
+[17.957s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[17.959s] -- looking for PCL_ML
+[17.965s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[17.966s] -- looking for PCL_SEGMENTATION
+[17.972s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[17.974s] -- looking for PCL_VISUALIZATION
+[17.980s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[17.982s] -- looking for PCL_SURFACE
+[17.989s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[17.990s] -- looking for PCL_REGISTRATION
+[17.996s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[17.998s] -- looking for PCL_KEYPOINTS
+[18.003s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[18.005s] -- looking for PCL_TRACKING
+[18.011s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[18.012s] -- looking for PCL_RECOGNITION
+[18.018s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[18.020s] -- looking for PCL_STEREO
+[18.027s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[18.028s] -- looking for PCL_APPS
+[18.033s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[18.038s] -- looking for PCL_IN_HAND_SCANNER
+[18.039s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[18.040s] -- looking for PCL_MODELER
+[18.042s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[18.043s] -- looking for PCL_POINT_CLOUD_EDITOR
+[18.045s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[18.046s] -- looking for PCL_OUTOFCORE
+[18.052s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[18.053s] -- looking for PCL_PEOPLE
+[18.059s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[18.065s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[18.076s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[18.884s] -- Configuring done
+[19.370s] -- Generating done
+[19.447s] -- Build files have been written to: /root/teamp_nav_ws/build/lslidar_driver
+[19.575s] Invoked command in '/root/teamp_nav_ws/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_driver
+[19.588s] Invoking command in '/root/teamp_nav_ws/build/lslidar_driver': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/teamp_nav_ws/build/lslidar_driver -- -j8 -l8
+[19.847s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/input.cpp.o
+[19.848s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_ch_driver.cpp.o
+[19.849s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_cx_driver.cpp.o
+[19.850s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_x10_driver.cpp.o
+[19.851s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_ls_driver.cpp.o
+[19.851s] [ 54%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lsiosr.cpp.o
+[19.858s] [ 63%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_services.cpp.o
+[19.873s] [ 72%] Building CXX object CMakeFiles/lslidar_driver.dir/src/lslidar_device_info.cpp.o
+[177.236s] [ 81%] Linking CXX static library liblslidar_driver.a
+[178.279s] [ 81%] Built target lslidar_driver
+[178.591s] [ 90%] Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cpp.o

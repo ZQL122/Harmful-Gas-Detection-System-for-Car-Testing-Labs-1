@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>teamp_serial_bridge</name>
+  <version>1.0.0</version>
+  <description>RDK serial bridge for STM32 motor controller communication</description>
+  <maintainer email="user@rdk.local">RDK User</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf_transformations</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

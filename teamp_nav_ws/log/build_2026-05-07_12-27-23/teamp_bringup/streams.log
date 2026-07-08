@@ -1,0 +1,28 @@
+[4.717s] Invoking command in '/root/teamp_nav_ws/build/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build --no-deps symlink_data
+[6.735s] running develop
+[8.107s] running egg_info
+[8.204s] creating teamp_bringup.egg-info
+[8.205s] writing teamp_bringup.egg-info/PKG-INFO
+[8.208s] writing dependency_links to teamp_bringup.egg-info/dependency_links.txt
+[8.210s] writing requirements to teamp_bringup.egg-info/requires.txt
+[8.211s] writing top-level names to teamp_bringup.egg-info/top_level.txt
+[8.212s] writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'
+[8.431s] reading manifest file 'teamp_bringup.egg-info/SOURCES.txt'
+[8.437s] writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'
+[8.547s] running build_ext
+[8.547s] Creating /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp-bringup.egg-link (link to .)
+[8.551s] 
+[8.552s] Installed /root/teamp_nav_ws/build/teamp_bringup
+[8.552s] running symlink_data
+[8.553s] creating /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages
+[8.554s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/resource/teamp_bringup -> /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages
+[8.555s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/package.xml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup
+[8.555s] creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch
+[8.556s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch
+[8.557s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch
+[8.558s] creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz
+[8.559s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/rviz/teamp_nav.rviz -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz
+[8.559s] creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config
+[8.560s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/config/nav2_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config
+[8.561s] symbolically linking /root/teamp_nav_ws/build/teamp_bringup/config/slam_toolbox_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config
+[8.848s] Invoked command in '/root/teamp_nav_ws/build/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build --no-deps symlink_data

@@ -1,0 +1,126 @@
+[0.000000] (-) TimerEvent: {}
+[0.000496] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.001227] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.002685] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.003621] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.004542] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.004801] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.098735] (-) TimerEvent: {}
+[0.199196] (-) TimerEvent: {}
+[0.299684] (-) TimerEvent: {}
+[0.400119] (-) TimerEvent: {}
+[0.500554] (-) TimerEvent: {}
+[0.600973] (-) TimerEvent: {}
+[0.701418] (-) TimerEvent: {}
+[0.801852] (-) TimerEvent: {}
+[0.902324] (-) TimerEvent: {}
+[1.002753] (-) TimerEvent: {}
+[1.103180] (-) TimerEvent: {}
+[1.203596] (-) TimerEvent: {}
+[1.304026] (-) TimerEvent: {}
+[1.404491] (-) TimerEvent: {}
+[1.504964] (-) TimerEvent: {}
+[1.605400] (-) TimerEvent: {}
+[1.705858] (-) TimerEvent: {}
+[1.806307] (-) TimerEvent: {}
+[1.906749] (-) TimerEvent: {}
+[2.007200] (-) TimerEvent: {}
+[2.107662] (-) TimerEvent: {}
+[2.208145] (-) TimerEvent: {}
+[2.308608] (-) TimerEvent: {}
+[2.409060] (-) TimerEvent: {}
+[2.509528] (-) TimerEvent: {}
+[2.610017] (-) TimerEvent: {}
+[2.710523] (-) TimerEvent: {}
+[2.811011] (-) TimerEvent: {}
+[2.911486] (-) TimerEvent: {}
+[3.011961] (-) TimerEvent: {}
+[3.112571] (-) TimerEvent: {}
+[3.213067] (-) TimerEvent: {}
+[3.313614] (-) TimerEvent: {}
+[3.414074] (-) TimerEvent: {}
+[3.514549] (-) TimerEvent: {}
+[3.614997] (-) TimerEvent: {}
+[3.715439] (-) TimerEvent: {}
+[3.815904] (-) TimerEvent: {}
+[3.916354] (-) TimerEvent: {}
+[4.016803] (-) TimerEvent: {}
+[4.117240] (-) TimerEvent: {}
+[4.217707] (-) TimerEvent: {}
+[4.318623] (-) TimerEvent: {}
+[4.419090] (-) TimerEvent: {}
+[4.519591] (-) TimerEvent: {}
+[4.620078] (-) TimerEvent: {}
+[4.720641] (-) TimerEvent: {}
+[4.821131] (-) TimerEvent: {}
+[4.921605] (-) TimerEvent: {}
+[5.022152] (-) TimerEvent: {}
+[5.122670] (-) TimerEvent: {}
+[5.223155] (-) TimerEvent: {}
+[5.323672] (-) TimerEvent: {}
+[5.424194] (-) TimerEvent: {}
+[5.524732] (-) TimerEvent: {}
+[5.625285] (-) TimerEvent: {}
+[5.646617] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_serial_bridge', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_serial_bridge/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_serial_bridge', 'env': {'MAIL': '/var/mail/sunrise', 'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[5.725472] (-) TimerEvent: {}
+[5.825944] (-) TimerEvent: {}
+[5.926402] (-) TimerEvent: {}
+[6.026864] (-) TimerEvent: {}
+[6.127332] (-) TimerEvent: {}
+[6.227790] (-) TimerEvent: {}
+[6.328258] (-) TimerEvent: {}
+[6.428841] (-) TimerEvent: {}
+[6.529308] (-) TimerEvent: {}
+[6.629773] (-) TimerEvent: {}
+[6.730238] (-) TimerEvent: {}
+[6.830731] (-) TimerEvent: {}
+[6.931215] (-) TimerEvent: {}
+[7.031686] (-) TimerEvent: {}
+[7.132223] (-) TimerEvent: {}
+[7.232712] (-) TimerEvent: {}
+[7.333188] (-) TimerEvent: {}
+[7.404778] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[7.433388] (-) TimerEvent: {}
+[7.533004] (teamp_serial_bridge) StdoutLine: {'line': b'writing ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[7.533848] (-) TimerEvent: {}
+[7.537340] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[7.538842] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[7.541277] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt\n'}
+[7.543039] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt\n'}
+[7.634087] (-) TimerEvent: {}
+[7.734592] (-) TimerEvent: {}
+[7.835072] (-) TimerEvent: {}
+[7.840697] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[7.851300] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[7.853250] (teamp_serial_bridge) StdoutLine: {'line': b'running build\n'}
+[7.853857] (teamp_serial_bridge) StdoutLine: {'line': b'running build_py\n'}
+[7.855086] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[7.858776] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[7.859936] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[7.862758] (teamp_serial_bridge) StdoutLine: {'line': b'running install\n'}
+[7.895442] (teamp_serial_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[7.935261] (-) TimerEvent: {}
+[8.017154] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[8.021388] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc\n'}
+[8.035480] (-) TimerEvent: {}
+[8.046453] (teamp_serial_bridge) StdoutLine: {'line': b'running install_data\n'}
+[8.048227] (teamp_serial_bridge) StdoutLine: {'line': b'copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[8.050555] (teamp_serial_bridge) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[8.051892] (teamp_serial_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.135654] (-) TimerEvent: {}
+[8.171461] (teamp_serial_bridge) StdoutLine: {'line': b"removing '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.174234] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/top_level.txt'\n"}
+[8.175302] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/requires.txt'\n"}
+[8.175846] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/zip-safe'\n"}
+[8.176313] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/dependency_links.txt'\n"}
+[8.176752] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/PKG-INFO'\n"}
+[8.177226] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/entry_points.txt'\n"}
+[8.177639] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/SOURCES.txt'\n"}
+[8.178046] (teamp_serial_bridge) StderrLine: {'line': b"error removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info: [Errno 39] Directory not empty: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info'\n"}
+[8.178508] (teamp_serial_bridge) StdoutLine: {'line': b'Copying ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info\n'}
+[8.178995] (teamp_serial_bridge) StderrLine: {'line': b"error: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/top_level.txt'\n"}
+[8.235884] (-) TimerEvent: {}
+[8.336380] (-) TimerEvent: {}
+[8.387238] (teamp_serial_bridge) CommandEnded: {'returncode': 1}
+[8.389941] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 1}
+[8.400065] (-) EventReactorShutdown: {}

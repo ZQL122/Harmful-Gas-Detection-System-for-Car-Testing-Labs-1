@@ -1,0 +1,126 @@
+[0.000000] (-) TimerEvent: {}
+[0.001215] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.002460] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.004650] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.004938] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.005164] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.005409] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.098711] (-) TimerEvent: {}
+[0.199547] (-) TimerEvent: {}
+[0.300404] (-) TimerEvent: {}
+[0.401281] (-) TimerEvent: {}
+[0.502200] (-) TimerEvent: {}
+[0.603030] (-) TimerEvent: {}
+[0.703853] (-) TimerEvent: {}
+[0.804689] (-) TimerEvent: {}
+[0.905496] (-) TimerEvent: {}
+[1.006346] (-) TimerEvent: {}
+[1.107210] (-) TimerEvent: {}
+[1.208022] (-) TimerEvent: {}
+[1.308866] (-) TimerEvent: {}
+[1.409829] (-) TimerEvent: {}
+[1.510801] (-) TimerEvent: {}
+[1.611791] (-) TimerEvent: {}
+[1.712767] (-) TimerEvent: {}
+[1.813638] (-) TimerEvent: {}
+[1.914522] (-) TimerEvent: {}
+[2.015448] (-) TimerEvent: {}
+[2.116304] (-) TimerEvent: {}
+[2.217127] (-) TimerEvent: {}
+[2.317974] (-) TimerEvent: {}
+[2.418829] (-) TimerEvent: {}
+[2.519677] (-) TimerEvent: {}
+[2.620500] (-) TimerEvent: {}
+[2.721405] (-) TimerEvent: {}
+[2.822477] (-) TimerEvent: {}
+[2.923598] (-) TimerEvent: {}
+[3.024516] (-) TimerEvent: {}
+[3.125439] (-) TimerEvent: {}
+[3.226362] (-) TimerEvent: {}
+[3.327358] (-) TimerEvent: {}
+[3.428387] (-) TimerEvent: {}
+[3.529388] (-) TimerEvent: {}
+[3.630330] (-) TimerEvent: {}
+[3.731236] (-) TimerEvent: {}
+[3.832177] (-) TimerEvent: {}
+[3.933082] (-) TimerEvent: {}
+[4.033916] (-) TimerEvent: {}
+[4.134794] (-) TimerEvent: {}
+[4.235770] (-) TimerEvent: {}
+[4.336852] (-) TimerEvent: {}
+[4.437819] (-) TimerEvent: {}
+[4.538790] (-) TimerEvent: {}
+[4.640168] (-) TimerEvent: {}
+[4.741230] (-) TimerEvent: {}
+[4.842225] (-) TimerEvent: {}
+[4.943046] (-) TimerEvent: {}
+[5.043929] (-) TimerEvent: {}
+[5.144915] (-) TimerEvent: {}
+[5.245878] (-) TimerEvent: {}
+[5.324273] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_serial_bridge/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'env': {'MAIL': '/var/mail/sunrise', 'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[5.346050] (-) TimerEvent: {}
+[5.446941] (-) TimerEvent: {}
+[5.547831] (-) TimerEvent: {}
+[5.648821] (-) TimerEvent: {}
+[5.749828] (-) TimerEvent: {}
+[5.850808] (-) TimerEvent: {}
+[5.951903] (-) TimerEvent: {}
+[6.052853] (-) TimerEvent: {}
+[6.153751] (-) TimerEvent: {}
+[6.254642] (-) TimerEvent: {}
+[6.355528] (-) TimerEvent: {}
+[6.456433] (-) TimerEvent: {}
+[6.557363] (-) TimerEvent: {}
+[6.658247] (-) TimerEvent: {}
+[6.759119] (-) TimerEvent: {}
+[6.859929] (-) TimerEvent: {}
+[6.960819] (-) TimerEvent: {}
+[7.061738] (-) TimerEvent: {}
+[7.162619] (-) TimerEvent: {}
+[7.263568] (-) TimerEvent: {}
+[7.364830] (-) TimerEvent: {}
+[7.465839] (-) TimerEvent: {}
+[7.566785] (-) TimerEvent: {}
+[7.584927] (teamp_serial_bridge) StdoutLine: {'line': b'running develop\n'}
+[7.667002] (-) TimerEvent: {}
+[7.767925] (-) TimerEvent: {}
+[7.868770] (-) TimerEvent: {}
+[7.969688] (-) TimerEvent: {}
+[8.070591] (-) TimerEvent: {}
+[8.171477] (-) TimerEvent: {}
+[8.272440] (-) TimerEvent: {}
+[8.373336] (-) TimerEvent: {}
+[8.474219] (-) TimerEvent: {}
+[8.575138] (-) TimerEvent: {}
+[8.676019] (-) TimerEvent: {}
+[8.776866] (-) TimerEvent: {}
+[8.877845] (-) TimerEvent: {}
+[8.978765] (-) TimerEvent: {}
+[9.029623] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[9.078988] (-) TimerEvent: {}
+[9.140117] (teamp_serial_bridge) StdoutLine: {'line': b'writing teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[9.144095] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[9.145632] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[9.147851] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to teamp_serial_bridge.egg-info/requires.txt\n'}
+[9.150705] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to teamp_serial_bridge.egg-info/top_level.txt\n'}
+[9.179215] (-) TimerEvent: {}
+[9.280148] (-) TimerEvent: {}
+[9.381067] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.382013] (-) TimerEvent: {}
+[9.390232] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.482243] (-) TimerEvent: {}
+[9.514317] (teamp_serial_bridge) StdoutLine: {'line': b'running build_ext\n'}
+[9.516109] (teamp_serial_bridge) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)\n'}
+[9.521032] (teamp_serial_bridge) StdoutLine: {'line': b'Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge\n'}
+[9.523230] (teamp_serial_bridge) StdoutLine: {'line': b'\n'}
+[9.524307] (teamp_serial_bridge) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_serial_bridge\n'}
+[9.525083] (teamp_serial_bridge) StdoutLine: {'line': b'running symlink_data\n'}
+[9.528992] (teamp_serial_bridge) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[9.530393] (teamp_serial_bridge) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[9.582749] (-) TimerEvent: {}
+[9.683778] (-) TimerEvent: {}
+[9.784772] (-) TimerEvent: {}
+[9.846826] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[9.884937] (-) TimerEvent: {}
+[9.966265] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 0}
+[9.969884] (-) EventReactorShutdown: {}

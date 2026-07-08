@@ -1,0 +1,135 @@
+[0.044s] Invoking command in '/root/teamp_nav_ws/build/lslidar_driver': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_driver
+[0.105s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.855s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.888s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.030s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.046s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.079s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.136s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.208s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.395s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.402s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.877s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.167s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.339s] -- Found lslidar_msgs: 5.1.1 (/root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake)
+[2.442s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread 
+[2.500s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.546s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[2.647s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[4.344s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.373s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.374s] ** WARNING ** io features related to pcap will be disabled
+[5.246s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[5.276s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.305s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[6.110s] -- Found Qhull version 8.0.2
+[6.960s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.768s] -- looking for PCL_COMMON
+[7.770s] -- looking for PCL_KDTREE
+[7.772s] -- looking for PCL_OCTREE
+[7.774s] -- looking for PCL_SEARCH
+[7.776s] -- looking for PCL_SAMPLE_CONSENSUS
+[7.779s] -- looking for PCL_FILTERS
+[7.782s] -- looking for PCL_2D
+[7.784s] -- looking for PCL_GEOMETRY
+[7.785s] -- looking for PCL_IO
+[7.788s] -- looking for PCL_FEATURES
+[7.791s] -- looking for PCL_ML
+[7.793s] -- looking for PCL_SEGMENTATION
+[7.797s] -- looking for PCL_VISUALIZATION
+[7.799s] -- looking for PCL_SURFACE
+[7.802s] -- looking for PCL_REGISTRATION
+[7.805s] -- looking for PCL_KEYPOINTS
+[7.808s] -- looking for PCL_TRACKING
+[7.810s] -- looking for PCL_RECOGNITION
+[7.813s] -- looking for PCL_STEREO
+[7.816s] -- looking for PCL_APPS
+[7.821s] -- looking for PCL_IN_HAND_SCANNER
+[7.823s] -- looking for PCL_MODELER
+[7.825s] -- looking for PCL_POINT_CLOUD_EDITOR
+[7.827s] -- looking for PCL_OUTOFCORE
+[7.829s] -- looking for PCL_PEOPLE
+[7.838s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[8.536s] -- Configuring done
+[8.798s] -- Generating done
+[9.705s] -- Build files have been written to: /root/teamp_nav_ws/build/lslidar_driver
+[9.825s] Invoked command in '/root/teamp_nav_ws/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_driver
+[9.828s] Invoking command in '/root/teamp_nav_ws/build/lslidar_driver': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/teamp_nav_ws/build/lslidar_driver -- -j8 -l8
+[10.234s] Consolidate compiler generated dependencies of target lslidar_driver
+[10.379s] [ 81%] Built target lslidar_driver
+[10.492s] Consolidate compiler generated dependencies of target lslidar_driver_node
+[10.598s] [100%] Built target lslidar_driver_node
+[10.645s] Invoked command in '/root/teamp_nav_ws/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/teamp_nav_ws/build/lslidar_driver -- -j8 -l8
+[10.651s] Invoking command in '/root/teamp_nav_ws/build/lslidar_driver': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/teamp_nav_ws/build/lslidar_driver
+[10.684s] -- Install configuration: "Release"
+[10.687s] -- Execute custom install script
+[10.688s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/liblslidar_driver.a
+[10.689s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node
+[10.691s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/ThreadPool.h
+[10.692s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/data_acquisition_strategy.hpp
+[10.693s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/input.hpp
+[10.694s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lsiosr.hpp
+[10.695s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ch_driver.hpp
+[10.696s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_cx_driver.hpp
+[10.697s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_device_info.hpp
+[10.697s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_driver.hpp
+[10.698s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_log.hpp
+[10.698s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ls_driver.hpp
+[10.699s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_pointcloud.hpp
+[10.700s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_services.hpp
+[10.701s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_x10_driver.hpp
+[10.701s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/pointcloud_transform.hpp
+[10.702s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/filter_angle.yaml
+[10.703s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ch.yaml
+[10.704s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx.yaml
+[10.705s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_left.yaml
+[10.705s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_right.yaml
+[10.705s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ls.yaml
+[10.706s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_net.yaml
+[10.706s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_uart.yaml
+[10.707s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_net.yaml
+[10.707s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_uart.yaml
+[10.707s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_net.yaml
+[10.708s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_uart.yaml
+[10.742s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_net.yaml
+[10.743s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_uart.yaml
+[10.743s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_x10.yaml
+[10.744s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/network_setup.yaml
+[10.745s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ch.rviz
+[10.746s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_cx.rviz
+[10.747s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ls.rviz
+[10.747s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_x10.rviz
+[10.748s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ch_launch.py
+[10.749s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_cx_launch.py
+[10.750s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_double_launch.py
+[10.751s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ls_launch.py
+[10.752s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_x10_launch.py
+[10.753s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_net_launch.py
+[10.754s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_uart_launch.py
+[10.754s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_net_launch.py
+[10.755s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_uart_launch.py
+[10.756s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_launch.py
+[10.757s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_net_launch.py
+[10.757s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_launch.py
+[10.758s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_net_launch.py
+[10.758s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.sh
+[10.759s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.dsv
+[10.760s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/package_run_dependencies/lslidar_driver
+[10.760s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/parent_prefix_path/lslidar_driver
+[10.761s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.sh
+[10.762s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.dsv
+[10.763s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.sh
+[10.763s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.dsv
+[10.764s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.bash
+[10.765s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.sh
+[10.765s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.zsh
+[10.766s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.dsv
+[10.766s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.dsv
+[10.803s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/packages/lslidar_driver
+[10.803s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.804s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[10.805s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.805s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig.cmake
+[10.806s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig-version.cmake
+[10.807s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.xml
+[10.817s] Invoked command in '/root/teamp_nav_ws/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/teamp_nav_ws/build/lslidar_driver

@@ -1,0 +1,36 @@
+[9.012s] Invoking command in '/root/teamp_nav_ws/src/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/src/install/teamp_serial_bridge:/root/teamp_nav_ws/src/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_bringup build --build-base /root/teamp_nav_ws/src/build/teamp_bringup/build install --record /root/teamp_nav_ws/src/build/teamp_bringup/install.log --single-version-externally-managed install_data
+[11.416s] running egg_info
+[11.537s] creating ../build/teamp_bringup/teamp_bringup.egg-info
+[11.538s] writing ../build/teamp_bringup/teamp_bringup.egg-info/PKG-INFO
+[11.542s] writing dependency_links to ../build/teamp_bringup/teamp_bringup.egg-info/dependency_links.txt
+[11.545s] writing requirements to ../build/teamp_bringup/teamp_bringup.egg-info/requires.txt
+[11.546s] writing top-level names to ../build/teamp_bringup/teamp_bringup.egg-info/top_level.txt
+[11.547s] writing manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'
+[11.806s] reading manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'
+[11.814s] writing manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'
+[11.815s] running build
+[11.815s] running build_py
+[11.816s] creating /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup
+[11.818s] copying teamp_bringup/__init__.py -> /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup
+[11.820s] running install
+[11.854s] running install_lib
+[11.963s] creating /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup
+[11.964s] copying /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup/__init__.py -> /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup
+[11.967s] byte-compiling /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup/__init__.py to __init__.cpython-310.pyc
+[11.969s] running install_data
+[11.971s] creating /root/teamp_nav_ws/src/install/teamp_bringup/share/ament_index/resource_index/packages
+[11.972s] copying resource/teamp_bringup -> /root/teamp_nav_ws/src/install/teamp_bringup/share/ament_index/resource_index/packages
+[11.974s] copying package.xml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup
+[11.975s] creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch
+[11.976s] copying launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch
+[11.979s] copying launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch
+[11.981s] creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/rviz
+[11.982s] copying rviz/teamp_nav.rviz -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/rviz
+[11.984s] creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config
+[11.985s] copying config/nav2_params.yaml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config
+[11.988s] copying config/slam_toolbox_params.yaml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config
+[11.988s] running install_egg_info
+[12.144s] Copying ../build/teamp_bringup/teamp_bringup.egg-info to /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info
+[12.149s] running install_scripts
+[13.369s] writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_bringup/install.log'
+[13.642s] Invoked command in '/root/teamp_nav_ws/src/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/src/install/teamp_serial_bridge:/root/teamp_nav_ws/src/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_bringup build --build-base /root/teamp_nav_ws/src/build/teamp_bringup/build install --record /root/teamp_nav_ws/src/build/teamp_bringup/install.log --single-version-externally-managed install_data

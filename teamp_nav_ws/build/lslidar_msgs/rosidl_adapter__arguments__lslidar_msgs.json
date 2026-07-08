@@ -1,0 +1,18 @@
+{
+  "package_name": "lslidar_msgs",
+  "non_idl_tuples": [
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:msg/LslidarInformation.msg",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:msg/LslidarPacket.msg",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/AngleDistortionCorrection.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/FrameRate.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/InvalidData.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/IpAndPort.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/MotorControl.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/MotorSpeed.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/PowerControl.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/RfdRemoval.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/StandbyMode.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/TailRemoval.srv",
+    "/root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs:srv/TimeMode.srv"
+  ]
+}

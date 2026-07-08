@@ -1,0 +1,26 @@
+[4.847s] Invoking command in '/root/teamp_nav_ws/src/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_bringup build --build-base /root/teamp_nav_ws/build/teamp_bringup/build install --record /root/teamp_nav_ws/build/teamp_bringup/install.log --single-version-externally-managed install_data
+[6.645s] running egg_info
+[6.746s] writing ../../build/teamp_bringup/teamp_bringup.egg-info/PKG-INFO
+[6.750s] writing dependency_links to ../../build/teamp_bringup/teamp_bringup.egg-info/dependency_links.txt
+[6.752s] writing requirements to ../../build/teamp_bringup/teamp_bringup.egg-info/requires.txt
+[6.752s] writing top-level names to ../../build/teamp_bringup/teamp_bringup.egg-info/top_level.txt
+[6.958s] reading manifest file '../../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'
+[6.967s] writing manifest file '../../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'
+[6.968s] running build
+[6.969s] running build_py
+[6.969s] copying teamp_bringup/__init__.py -> /root/teamp_nav_ws/build/teamp_bringup/build/lib/teamp_bringup
+[6.971s] running install
+[7.002s] running install_lib
+[7.105s] running install_data
+[7.107s] copying resource/teamp_bringup -> /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages
+[7.108s] copying package.xml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup
+[7.110s] copying launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch
+[7.111s] copying launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch
+[7.112s] copying rviz/teamp_nav.rviz -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz
+[7.114s] copying config/nav2_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config
+[7.115s] running install_egg_info
+[7.223s] removing '/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info' (and everything under it)
+[7.225s] Copying ../../build/teamp_bringup/teamp_bringup.egg-info to /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info
+[7.229s] running install_scripts
+[8.085s] writing list of installed files to '/root/teamp_nav_ws/build/teamp_bringup/install.log'
+[8.323s] Invoked command in '/root/teamp_nav_ws/src/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_bringup build --build-base /root/teamp_nav_ws/build/teamp_bringup/build install --record /root/teamp_nav_ws/build/teamp_bringup/install.log --single-version-externally-managed install_data

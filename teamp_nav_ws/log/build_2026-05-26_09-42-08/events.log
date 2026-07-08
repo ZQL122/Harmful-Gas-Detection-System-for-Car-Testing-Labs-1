@@ -1,0 +1,308 @@
+[0.000000] (-) TimerEvent: {}
+[0.000402] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.000986] (teamp_lidar_driver) JobQueued: {'identifier': 'teamp_lidar_driver', 'dependencies': OrderedDict()}
+[0.002607] (teamp_navigation) JobQueued: {'identifier': 'teamp_navigation', 'dependencies': OrderedDict()}
+[0.003343] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.004211] (teamp_bringup) JobQueued: {'identifier': 'teamp_bringup', 'dependencies': OrderedDict([('teamp_lidar_driver', '/root/teamp_nav_ws/install/teamp_lidar_driver'), ('teamp_serial_bridge', '/root/teamp_nav_ws/install/teamp_serial_bridge')])}
+[0.004363] (teamp_lidar_driver) JobStarted: {'identifier': 'teamp_lidar_driver'}
+[0.050300] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.077154] (teamp_navigation) JobStarted: {'identifier': 'teamp_navigation'}
+[0.098850] (-) TimerEvent: {}
+[0.199322] (-) TimerEvent: {}
+[0.299763] (-) TimerEvent: {}
+[0.400156] (-) TimerEvent: {}
+[0.500570] (-) TimerEvent: {}
+[0.600995] (-) TimerEvent: {}
+[0.701370] (-) TimerEvent: {}
+[0.801800] (-) TimerEvent: {}
+[0.902214] (-) TimerEvent: {}
+[1.002602] (-) TimerEvent: {}
+[1.102989] (-) TimerEvent: {}
+[1.203394] (-) TimerEvent: {}
+[1.303880] (-) TimerEvent: {}
+[1.404427] (-) TimerEvent: {}
+[1.504912] (-) TimerEvent: {}
+[1.605342] (-) TimerEvent: {}
+[1.705714] (-) TimerEvent: {}
+[1.806060] (-) TimerEvent: {}
+[1.906442] (-) TimerEvent: {}
+[2.006839] (-) TimerEvent: {}
+[2.107200] (-) TimerEvent: {}
+[2.207547] (-) TimerEvent: {}
+[2.307910] (-) TimerEvent: {}
+[2.408267] (-) TimerEvent: {}
+[2.508666] (-) TimerEvent: {}
+[2.609123] (-) TimerEvent: {}
+[2.709803] (-) TimerEvent: {}
+[2.810330] (-) TimerEvent: {}
+[2.910729] (-) TimerEvent: {}
+[3.011102] (-) TimerEvent: {}
+[3.111477] (-) TimerEvent: {}
+[3.211862] (-) TimerEvent: {}
+[3.312223] (-) TimerEvent: {}
+[3.412578] (-) TimerEvent: {}
+[3.512998] (-) TimerEvent: {}
+[3.613408] (-) TimerEvent: {}
+[3.713784] (-) TimerEvent: {}
+[3.814225] (-) TimerEvent: {}
+[3.914666] (-) TimerEvent: {}
+[4.015162] (-) TimerEvent: {}
+[4.117042] (-) TimerEvent: {}
+[4.217517] (-) TimerEvent: {}
+[4.317960] (-) TimerEvent: {}
+[4.418406] (-) TimerEvent: {}
+[4.518866] (-) TimerEvent: {}
+[4.619320] (-) TimerEvent: {}
+[4.719778] (-) TimerEvent: {}
+[4.820223] (-) TimerEvent: {}
+[4.920666] (-) TimerEvent: {}
+[5.021109] (-) TimerEvent: {}
+[5.121547] (-) TimerEvent: {}
+[5.221984] (-) TimerEvent: {}
+[5.322422] (-) TimerEvent: {}
+[5.422850] (-) TimerEvent: {}
+[5.523302] (-) TimerEvent: {}
+[5.623751] (-) TimerEvent: {}
+[5.724223] (-) TimerEvent: {}
+[5.824653] (-) TimerEvent: {}
+[5.925106] (-) TimerEvent: {}
+[6.025562] (-) TimerEvent: {}
+[6.126008] (-) TimerEvent: {}
+[6.226445] (-) TimerEvent: {}
+[6.326922] (-) TimerEvent: {}
+[6.427376] (-) TimerEvent: {}
+[6.527819] (-) TimerEvent: {}
+[6.628251] (-) TimerEvent: {}
+[6.728723] (-) TimerEvent: {}
+[6.829163] (-) TimerEvent: {}
+[6.929618] (-) TimerEvent: {}
+[7.030123] (-) TimerEvent: {}
+[7.130687] (-) TimerEvent: {}
+[7.231260] (-) TimerEvent: {}
+[7.247095] (teamp_navigation) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_navigation', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_navigation/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_navigation/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_navigation', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 51171 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '5', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_navigation', 'SSH_CONNECTION': '192.168.128.100 51171 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[7.299716] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_serial_bridge', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_serial_bridge/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_serial_bridge', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 51171 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '5', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'SSH_CONNECTION': '192.168.128.100 51171 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[7.313751] (teamp_lidar_driver) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_lidar_driver', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_lidar_driver/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_lidar_driver/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_lidar_driver', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 51171 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '5', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_lidar_driver', 'SSH_CONNECTION': '192.168.128.100 51171 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[7.331400] (-) TimerEvent: {}
+[7.431841] (-) TimerEvent: {}
+[7.532325] (-) TimerEvent: {}
+[7.632783] (-) TimerEvent: {}
+[7.733184] (-) TimerEvent: {}
+[7.833565] (-) TimerEvent: {}
+[7.933949] (-) TimerEvent: {}
+[8.034434] (-) TimerEvent: {}
+[8.134868] (-) TimerEvent: {}
+[8.235316] (-) TimerEvent: {}
+[8.335760] (-) TimerEvent: {}
+[8.436193] (-) TimerEvent: {}
+[8.536637] (-) TimerEvent: {}
+[8.637059] (-) TimerEvent: {}
+[8.737459] (-) TimerEvent: {}
+[8.837841] (-) TimerEvent: {}
+[8.842978] (teamp_navigation) StdoutLine: {'line': b'running egg_info\n'}
+[8.912305] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[8.922334] (teamp_lidar_driver) StdoutLine: {'line': b'running egg_info\n'}
+[8.937989] (-) TimerEvent: {}
+[8.943299] (teamp_navigation) StdoutLine: {'line': b'writing ../../build/teamp_navigation/teamp_navigation.egg-info/PKG-INFO\n'}
+[8.946904] (teamp_navigation) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_navigation/teamp_navigation.egg-info/dependency_links.txt\n'}
+[8.948361] (teamp_navigation) StdoutLine: {'line': b'writing entry points to ../../build/teamp_navigation/teamp_navigation.egg-info/entry_points.txt\n'}
+[8.950389] (teamp_navigation) StdoutLine: {'line': b'writing requirements to ../../build/teamp_navigation/teamp_navigation.egg-info/requires.txt\n'}
+[8.951494] (teamp_navigation) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_navigation/teamp_navigation.egg-info/top_level.txt\n'}
+[9.015566] (teamp_serial_bridge) StdoutLine: {'line': b'writing ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[9.019286] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[9.020597] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[9.022424] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt\n'}
+[9.023413] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt\n'}
+[9.024448] (teamp_lidar_driver) StdoutLine: {'line': b'writing ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/PKG-INFO\n'}
+[9.027745] (teamp_lidar_driver) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/dependency_links.txt\n'}
+[9.029108] (teamp_lidar_driver) StdoutLine: {'line': b'writing entry points to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/entry_points.txt\n'}
+[9.030986] (teamp_lidar_driver) StdoutLine: {'line': b'writing requirements to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/requires.txt\n'}
+[9.032031] (teamp_lidar_driver) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/top_level.txt\n'}
+[9.038138] (-) TimerEvent: {}
+[9.138512] (-) TimerEvent: {}
+[9.159133] (teamp_navigation) StdoutLine: {'line': b"reading manifest file '../../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'\n"}
+[9.167884] (teamp_navigation) StdoutLine: {'line': b"writing manifest file '../../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'\n"}
+[9.169284] (teamp_navigation) StdoutLine: {'line': b'running build\n'}
+[9.169846] (teamp_navigation) StdoutLine: {'line': b'running build_py\n'}
+[9.170752] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/__init__.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.171707] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/costmap.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.172987] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/global_planner.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.174306] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/local_planner.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.175545] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.177887] (teamp_navigation) StdoutLine: {'line': b'running install\n'}
+[9.209141] (teamp_navigation) StdoutLine: {'line': b'running install_lib\n'}
+[9.234401] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.238736] (teamp_lidar_driver) StdoutLine: {'line': b"reading manifest file '../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[9.239393] (-) TimerEvent: {}
+[9.243413] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.244466] (teamp_serial_bridge) StdoutLine: {'line': b'running build\n'}
+[9.245374] (teamp_serial_bridge) StdoutLine: {'line': b'running build_py\n'}
+[9.246386] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.247305] (teamp_lidar_driver) StdoutLine: {'line': b"writing manifest file '../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[9.248615] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.249821] (teamp_lidar_driver) StdoutLine: {'line': b'running build\n'}
+[9.250361] (teamp_lidar_driver) StdoutLine: {'line': b'running build_py\n'}
+[9.251599] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.252146] (teamp_lidar_driver) StdoutLine: {'line': b'copying teamp_lidar_driver/__init__.py -> /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver\n'}
+[9.253090] (teamp_lidar_driver) StdoutLine: {'line': b'copying teamp_lidar_driver/lidar_driver_node.py -> /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver\n'}
+[9.253619] (teamp_serial_bridge) StdoutLine: {'line': b'running install\n'}
+[9.254104] (teamp_lidar_driver) StdoutLine: {'line': b'running install\n'}
+[9.282173] (teamp_serial_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[9.283328] (teamp_lidar_driver) StdoutLine: {'line': b'running install_lib\n'}
+[9.309932] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[9.313602] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/navigation_node.py to navigation_node.cpython-310.pyc\n'}
+[9.325785] (teamp_navigation) StdoutLine: {'line': b'running install_data\n'}
+[9.327400] (teamp_navigation) StdoutLine: {'line': b'copying resource/teamp_navigation -> /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages\n'}
+[9.328732] (teamp_navigation) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_navigation/share/teamp_navigation\n'}
+[9.329707] (teamp_navigation) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.339553] (-) TimerEvent: {}
+[9.385599] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[9.386933] (teamp_lidar_driver) StdoutLine: {'line': b'running install_data\n'}
+[9.388482] (teamp_lidar_driver) StdoutLine: {'line': b'copying resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages\n'}
+[9.389488] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc\n'}
+[9.390458] (teamp_lidar_driver) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver\n'}
+[9.391404] (teamp_lidar_driver) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.405995] (teamp_serial_bridge) StdoutLine: {'line': b'running install_data\n'}
+[9.407718] (teamp_serial_bridge) StdoutLine: {'line': b'copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[9.409291] (teamp_serial_bridge) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[9.410304] (teamp_serial_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.437403] (teamp_navigation) StdoutLine: {'line': b"removing '/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.439058] (teamp_navigation) StdoutLine: {'line': b'Copying ../../build/teamp_navigation/teamp_navigation.egg-info to /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation-1.0.0-py3.10.egg-info\n'}
+[9.439680] (-) TimerEvent: {}
+[9.443840] (teamp_navigation) StdoutLine: {'line': b'running install_scripts\n'}
+[9.499093] (teamp_lidar_driver) StdoutLine: {'line': b"removing '/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.500694] (teamp_lidar_driver) StdoutLine: {'line': b'Copying ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver-1.0.0-py3.10.egg-info\n'}
+[9.505425] (teamp_lidar_driver) StdoutLine: {'line': b'running install_scripts\n'}
+[9.518037] (teamp_serial_bridge) StdoutLine: {'line': b"removing '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.519725] (teamp_serial_bridge) StdoutLine: {'line': b'Copying ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info\n'}
+[9.524651] (teamp_serial_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[9.539840] (-) TimerEvent: {}
+[9.640232] (-) TimerEvent: {}
+[9.740627] (-) TimerEvent: {}
+[9.841011] (-) TimerEvent: {}
+[9.941372] (-) TimerEvent: {}
+[10.041732] (-) TimerEvent: {}
+[10.142094] (-) TimerEvent: {}
+[10.242468] (-) TimerEvent: {}
+[10.244130] (teamp_navigation) StdoutLine: {'line': b'Installing navigation_node script to /root/teamp_nav_ws/install/teamp_navigation/lib/teamp_navigation\n'}
+[10.246704] (teamp_navigation) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/build/teamp_navigation/install.log'\n"}
+[10.306811] (teamp_lidar_driver) StdoutLine: {'line': b'Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver\n'}
+[10.309270] (teamp_lidar_driver) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/build/teamp_lidar_driver/install.log'\n"}
+[10.342636] (-) TimerEvent: {}
+[10.343520] (teamp_serial_bridge) StdoutLine: {'line': b'Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge\n'}
+[10.346274] (teamp_serial_bridge) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log'\n"}
+[10.442901] (-) TimerEvent: {}
+[10.501695] (teamp_navigation) CommandEnded: {'returncode': 0}
+[10.543643] (-) TimerEvent: {}
+[10.572868] (teamp_navigation) JobEnded: {'identifier': 'teamp_navigation', 'rc': 0}
+[10.579853] (teamp_lidar_driver) CommandEnded: {'returncode': 0}
+[10.615866] (teamp_lidar_driver) JobEnded: {'identifier': 'teamp_lidar_driver', 'rc': 0}
+[10.622339] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[10.645234] (-) TimerEvent: {}
+[10.657028] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 0}
+[10.662775] (teamp_bringup) JobStarted: {'identifier': 'teamp_bringup'}
+[10.745440] (-) TimerEvent: {}
+[10.845866] (-) TimerEvent: {}
+[10.946262] (-) TimerEvent: {}
+[11.046621] (-) TimerEvent: {}
+[11.147033] (-) TimerEvent: {}
+[11.247459] (-) TimerEvent: {}
+[11.347894] (-) TimerEvent: {}
+[11.448351] (-) TimerEvent: {}
+[11.548769] (-) TimerEvent: {}
+[11.649150] (-) TimerEvent: {}
+[11.749502] (-) TimerEvent: {}
+[11.849905] (-) TimerEvent: {}
+[11.950348] (-) TimerEvent: {}
+[12.050789] (-) TimerEvent: {}
+[12.151241] (-) TimerEvent: {}
+[12.251657] (-) TimerEvent: {}
+[12.352062] (-) TimerEvent: {}
+[12.452491] (-) TimerEvent: {}
+[12.552905] (-) TimerEvent: {}
+[12.653293] (-) TimerEvent: {}
+[12.753655] (-) TimerEvent: {}
+[12.854011] (-) TimerEvent: {}
+[12.954441] (-) TimerEvent: {}
+[13.054805] (-) TimerEvent: {}
+[13.155166] (-) TimerEvent: {}
+[13.255544] (-) TimerEvent: {}
+[13.355911] (-) TimerEvent: {}
+[13.456312] (-) TimerEvent: {}
+[13.556716] (-) TimerEvent: {}
+[13.657086] (-) TimerEvent: {}
+[13.757435] (-) TimerEvent: {}
+[13.857784] (-) TimerEvent: {}
+[13.958195] (-) TimerEvent: {}
+[14.058621] (-) TimerEvent: {}
+[14.159022] (-) TimerEvent: {}
+[14.259419] (-) TimerEvent: {}
+[14.359816] (-) TimerEvent: {}
+[14.460247] (-) TimerEvent: {}
+[14.560664] (-) TimerEvent: {}
+[14.661071] (-) TimerEvent: {}
+[14.761450] (-) TimerEvent: {}
+[14.861886] (-) TimerEvent: {}
+[14.962368] (-) TimerEvent: {}
+[15.062802] (-) TimerEvent: {}
+[15.131948] (teamp_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_bringup', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_bringup/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 51171 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '5', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_bringup', 'SSH_CONNECTION': '192.168.128.100 51171 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[15.162960] (-) TimerEvent: {}
+[15.263360] (-) TimerEvent: {}
+[15.363731] (-) TimerEvent: {}
+[15.464186] (-) TimerEvent: {}
+[15.564581] (-) TimerEvent: {}
+[15.664950] (-) TimerEvent: {}
+[15.765347] (-) TimerEvent: {}
+[15.865740] (-) TimerEvent: {}
+[15.966100] (-) TimerEvent: {}
+[16.066449] (-) TimerEvent: {}
+[16.166796] (-) TimerEvent: {}
+[16.267143] (-) TimerEvent: {}
+[16.367542] (-) TimerEvent: {}
+[16.467981] (-) TimerEvent: {}
+[16.568473] (-) TimerEvent: {}
+[16.668883] (-) TimerEvent: {}
+[16.697130] (teamp_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[16.769036] (-) TimerEvent: {}
+[16.799120] (teamp_bringup) StdoutLine: {'line': b'writing ../../build/teamp_bringup/teamp_bringup.egg-info/PKG-INFO\n'}
+[16.802551] (teamp_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_bringup/teamp_bringup.egg-info/dependency_links.txt\n'}
+[16.805053] (teamp_bringup) StdoutLine: {'line': b'writing requirements to ../../build/teamp_bringup/teamp_bringup.egg-info/requires.txt\n'}
+[16.805931] (teamp_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_bringup/teamp_bringup.egg-info/top_level.txt\n'}
+[16.869179] (-) TimerEvent: {}
+[16.969577] (-) TimerEvent: {}
+[17.017504] (teamp_bringup) StdoutLine: {'line': b"reading manifest file '../../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'\n"}
+[17.026035] (teamp_bringup) StdoutLine: {'line': b"writing manifest file '../../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'\n"}
+[17.027179] (teamp_bringup) StdoutLine: {'line': b'running build\n'}
+[17.027666] (teamp_bringup) StdoutLine: {'line': b'running build_py\n'}
+[17.028428] (teamp_bringup) StdoutLine: {'line': b'copying teamp_bringup/__init__.py -> /root/teamp_nav_ws/build/teamp_bringup/build/lib/teamp_bringup\n'}
+[17.030096] (teamp_bringup) StdoutLine: {'line': b'running install\n'}
+[17.061446] (teamp_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[17.069691] (-) TimerEvent: {}
+[17.165201] (teamp_bringup) StdoutLine: {'line': b'running install_data\n'}
+[17.166455] (teamp_bringup) StdoutLine: {'line': b'copying resource/teamp_bringup -> /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages\n'}
+[17.167622] (teamp_bringup) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup\n'}
+[17.168960] (teamp_bringup) StdoutLine: {'line': b'copying launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[17.169949] (teamp_bringup) StdoutLine: {'line': b'copying launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[17.170403] (-) TimerEvent: {}
+[17.171284] (teamp_bringup) StdoutLine: {'line': b'copying rviz/teamp_nav.rviz -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz\n'}
+[17.172561] (teamp_bringup) StdoutLine: {'line': b'copying config/nav2_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[17.173953] (teamp_bringup) StdoutLine: {'line': b'copying config/slam_toolbox_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[17.174773] (teamp_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[17.270565] (-) TimerEvent: {}
+[17.282497] (teamp_bringup) StdoutLine: {'line': b"removing '/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[17.284028] (teamp_bringup) StdoutLine: {'line': b'Copying ../../build/teamp_bringup/teamp_bringup.egg-info to /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info\n'}
+[17.288497] (teamp_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[17.370710] (-) TimerEvent: {}
+[17.471133] (-) TimerEvent: {}
+[17.571517] (-) TimerEvent: {}
+[17.671914] (-) TimerEvent: {}
+[17.772328] (-) TimerEvent: {}
+[17.872748] (-) TimerEvent: {}
+[17.973151] (-) TimerEvent: {}
+[18.073548] (-) TimerEvent: {}
+[18.080878] (teamp_bringup) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/build/teamp_bringup/install.log'\n"}
+[18.173742] (-) TimerEvent: {}
+[18.274220] (-) TimerEvent: {}
+[18.312494] (teamp_bringup) CommandEnded: {'returncode': 0}
+[18.370485] (teamp_bringup) JobEnded: {'identifier': 'teamp_bringup', 'rc': 0}
+[18.374313] (-) TimerEvent: {}
+[18.374633] (-) EventReactorShutdown: {}

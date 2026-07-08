@@ -1,0 +1,1 @@
+cmd_/root/teamp_nav_ws/src/ch343ser_linux-main/driver/modules.order := {   echo /root/teamp_nav_ws/src/ch343ser_linux-main/driver/ch343.ko; :; } > /root/teamp_nav_ws/src/ch343ser_linux-main/driver/modules.order

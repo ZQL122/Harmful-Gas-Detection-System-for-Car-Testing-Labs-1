@@ -1,0 +1,13 @@
+../Core/Src/motor.c:14:13:Motor_InitOne	1
+../Core/Src/motor.c:36:6:Motor_Init	1
+../Core/Src/motor.c:89:6:Motor_SetPWM	23
+../Core/Src/motor.c:112:6:Motor_SetSpeed	2
+../Core/Src/motor.c:125:6:Motor_Stop	1
+../Core/Src/motor.c:137:6:Motor_EmergencyStop	1
+../Core/Src/motor.c:144:6:Motor_UpdateEncoder	1
+../Core/Src/motor.c:161:6:Motor_PIDControl	22
+../Core/Src/motor.c:248:6:Motor_SetPID	1
+../Core/Src/motor.c:259:6:Motor_RawPWM	1
+../Core/Src/motor.c:281:6:Odometry_Update	3
+../Core/Src/motor.c:317:6:Odometry_Reset	1
+../Core/Src/motor.c:331:9:Motor_SpeedFaultCheck	5

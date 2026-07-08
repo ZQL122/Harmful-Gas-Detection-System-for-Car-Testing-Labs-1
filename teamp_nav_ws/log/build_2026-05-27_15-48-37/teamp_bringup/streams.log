@@ -1,0 +1,15 @@
+[4.589s] Invoking command in '/root/teamp_nav_ws/build/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build --no-deps symlink_data
+[6.614s] running develop
+[7.916s] running egg_info
+[8.014s] writing teamp_bringup.egg-info/PKG-INFO
+[8.017s] writing dependency_links to teamp_bringup.egg-info/dependency_links.txt
+[8.019s] writing requirements to teamp_bringup.egg-info/requires.txt
+[8.020s] writing top-level names to teamp_bringup.egg-info/top_level.txt
+[8.224s] reading manifest file 'teamp_bringup.egg-info/SOURCES.txt'
+[8.233s] writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'
+[8.343s] running build_ext
+[8.343s] Creating /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp-bringup.egg-link (link to .)
+[8.347s] 
+[8.348s] Installed /root/teamp_nav_ws/build/teamp_bringup
+[8.348s] running symlink_data
+[8.631s] Invoked command in '/root/teamp_nav_ws/build/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build --no-deps symlink_data

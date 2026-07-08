@@ -1,0 +1,285 @@
+[0.000000] (-) TimerEvent: {}
+[0.000459] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.002399] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.003270] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.004231] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.004517] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.004762] (-) JobUnselected: {'identifier': 'teamp_serial_bridge'}
+[0.004998] (lslidar_driver) JobQueued: {'identifier': 'lslidar_driver', 'dependencies': OrderedDict([('lslidar_msgs', '/root/teamp_nav_ws/install/lslidar_msgs')])}
+[0.005253] (lslidar_driver) JobStarted: {'identifier': 'lslidar_driver'}
+[0.063044] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'cmake'}
+[0.071951] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '/root/teamp_nav_ws/src/lslidar_ros2/lslidar_driver', '-DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_driver'], 'cwd': '/root/teamp_nav_ws/build/lslidar_driver', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 52550 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1913'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_driver'), ('SSH_CONNECTION', '192.168.128.100 52550 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[0.098785] (-) TimerEvent: {}
+[0.177620] (lslidar_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199037] (-) TimerEvent: {}
+[0.299593] (-) TimerEvent: {}
+[0.400092] (-) TimerEvent: {}
+[0.501353] (-) TimerEvent: {}
+[0.601870] (-) TimerEvent: {}
+[0.702327] (-) TimerEvent: {}
+[0.802773] (-) TimerEvent: {}
+[0.903207] (-) TimerEvent: {}
+[1.003694] (-) TimerEvent: {}
+[1.014466] (lslidar_driver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.103974] (-) TimerEvent: {}
+[1.204770] (-) TimerEvent: {}
+[1.305795] (-) TimerEvent: {}
+[1.406817] (-) TimerEvent: {}
+[1.507639] (-) TimerEvent: {}
+[1.608166] (-) TimerEvent: {}
+[1.708861] (-) TimerEvent: {}
+[1.719173] (lslidar_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.809016] (-) TimerEvent: {}
+[1.909530] (-) TimerEvent: {}
+[1.962386] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.988640] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.009763] (-) TimerEvent: {}
+[2.042943] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.109972] (-) TimerEvent: {}
+[2.114485] (lslidar_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.210259] (lslidar_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.210962] (-) TimerEvent: {}
+[2.311368] (-) TimerEvent: {}
+[2.411861] (-) TimerEvent: {}
+[2.499467] (lslidar_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.512466] (lslidar_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.513229] (-) TimerEvent: {}
+[2.613616] (-) TimerEvent: {}
+[2.714113] (-) TimerEvent: {}
+[2.814616] (-) TimerEvent: {}
+[2.915115] (-) TimerEvent: {}
+[3.015654] (-) TimerEvent: {}
+[3.053766] (lslidar_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.115860] (-) TimerEvent: {}
+[3.216357] (-) TimerEvent: {}
+[3.316868] (-) TimerEvent: {}
+[3.417370] (-) TimerEvent: {}
+[3.454632] (lslidar_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[3.517582] (-) TimerEvent: {}
+[3.618087] (-) TimerEvent: {}
+[3.683867] (lslidar_driver) StdoutLine: {'line': b'-- Found lslidar_msgs: 5.1.1 (/root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake)\n'}
+[3.718273] (-) TimerEvent: {}
+[3.816430] (lslidar_driver) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread \n'}
+[3.818360] (-) TimerEvent: {}
+[3.879774] (lslidar_driver) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[3.918621] (-) TimerEvent: {}
+[3.936253] (lslidar_driver) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization \n'}
+[4.018838] (-) TimerEvent: {}
+[4.038147] (lslidar_driver) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[4.119046] (-) TimerEvent: {}
+[4.219538] (-) TimerEvent: {}
+[4.320039] (-) TimerEvent: {}
+[4.420543] (-) TimerEvent: {}
+[4.521095] (-) TimerEvent: {}
+[4.621611] (-) TimerEvent: {}
+[4.722149] (-) TimerEvent: {}
+[4.822688] (-) TimerEvent: {}
+[4.923233] (-) TimerEvent: {}
+[5.023950] (-) TimerEvent: {}
+[5.124920] (-) TimerEvent: {}
+[5.225479] (-) TimerEvent: {}
+[5.325983] (-) TimerEvent: {}
+[5.426523] (-) TimerEvent: {}
+[5.527061] (-) TimerEvent: {}
+[5.627582] (-) TimerEvent: {}
+[5.728122] (-) TimerEvent: {}
+[5.828662] (-) TimerEvent: {}
+[5.929215] (-) TimerEvent: {}
+[6.029739] (-) TimerEvent: {}
+[6.130257] (-) TimerEvent: {}
+[6.230786] (-) TimerEvent: {}
+[6.331365] (-) TimerEvent: {}
+[6.431970] (-) TimerEvent: {}
+[6.532524] (-) TimerEvent: {}
+[6.633029] (-) TimerEvent: {}
+[6.733550] (-) TimerEvent: {}
+[6.834038] (-) TimerEvent: {}
+[6.934530] (-) TimerEvent: {}
+[7.035020] (-) TimerEvent: {}
+[7.135538] (-) TimerEvent: {}
+[7.236038] (-) TimerEvent: {}
+[7.336533] (-) TimerEvent: {}
+[7.437040] (-) TimerEvent: {}
+[7.537581] (-) TimerEvent: {}
+[7.595219] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[7.626976] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[7.628088] (lslidar_driver) StderrLine: {'line': b'** WARNING ** io features related to pcap will be disabled\n'}
+[7.637798] (-) TimerEvent: {}
+[7.738316] (-) TimerEvent: {}
+[7.838830] (-) TimerEvent: {}
+[7.939479] (-) TimerEvent: {}
+[8.039999] (-) TimerEvent: {}
+[8.140518] (-) TimerEvent: {}
+[8.241092] (-) TimerEvent: {}
+[8.341624] (-) TimerEvent: {}
+[8.442153] (-) TimerEvent: {}
+[8.478379] (lslidar_driver) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[8.506783] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[8.535420] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[8.542322] (-) TimerEvent: {}
+[8.642798] (-) TimerEvent: {}
+[8.743307] (-) TimerEvent: {}
+[8.843822] (-) TimerEvent: {}
+[8.944336] (-) TimerEvent: {}
+[9.044850] (-) TimerEvent: {}
+[9.145355] (-) TimerEvent: {}
+[9.245858] (-) TimerEvent: {}
+[9.342906] (lslidar_driver) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[9.345952] (-) TimerEvent: {}
+[9.446337] (-) TimerEvent: {}
+[9.546835] (-) TimerEvent: {}
+[9.647346] (-) TimerEvent: {}
+[9.747865] (-) TimerEvent: {}
+[9.848390] (-) TimerEvent: {}
+[9.948911] (-) TimerEvent: {}
+[10.049422] (-) TimerEvent: {}
+[10.150236] (-) TimerEvent: {}
+[10.193213] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[10.250458] (-) TimerEvent: {}
+[10.350973] (-) TimerEvent: {}
+[10.451519] (-) TimerEvent: {}
+[10.552038] (-) TimerEvent: {}
+[10.652562] (-) TimerEvent: {}
+[10.753062] (-) TimerEvent: {}
+[10.853562] (-) TimerEvent: {}
+[10.954061] (-) TimerEvent: {}
+[11.015391] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_COMMON\n'}
+[11.017610] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_KDTREE\n'}
+[11.019809] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_OCTREE\n'}
+[11.022079] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SEARCH\n'}
+[11.024385] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SAMPLE_CONSENSUS\n'}
+[11.026711] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_FILTERS\n'}
+[11.029261] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_2D\n'}
+[11.031282] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_GEOMETRY\n'}
+[11.033064] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_IO\n'}
+[11.036175] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_FEATURES\n'}
+[11.039325] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_ML\n'}
+[11.041651] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SEGMENTATION\n'}
+[11.044676] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_VISUALIZATION\n'}
+[11.047544] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SURFACE\n'}
+[11.050125] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_REGISTRATION\n'}
+[11.053062] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_KEYPOINTS\n'}
+[11.054122] (-) TimerEvent: {}
+[11.055692] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_TRACKING\n'}
+[11.058341] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_RECOGNITION\n'}
+[11.061612] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_STEREO\n'}
+[11.063931] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_APPS\n'}
+[11.068945] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_IN_HAND_SCANNER\n'}
+[11.070680] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_MODELER\n'}
+[11.072473] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_POINT_CLOUD_EDITOR\n'}
+[11.074242] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_OUTOFCORE\n'}
+[11.076873] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_PEOPLE\n'}
+[11.088421] (lslidar_driver) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[11.154384] (-) TimerEvent: {}
+[11.254896] (-) TimerEvent: {}
+[11.355398] (-) TimerEvent: {}
+[11.455861] (-) TimerEvent: {}
+[11.556306] (-) TimerEvent: {}
+[11.656747] (-) TimerEvent: {}
+[11.757250] (-) TimerEvent: {}
+[11.857769] (-) TimerEvent: {}
+[11.870417] (lslidar_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.957984] (-) TimerEvent: {}
+[12.058465] (-) TimerEvent: {}
+[12.158989] (-) TimerEvent: {}
+[12.259513] (-) TimerEvent: {}
+[12.265231] (lslidar_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[12.342625] (lslidar_driver) StdoutLine: {'line': b'-- Build files have been written to: /root/teamp_nav_ws/build/lslidar_driver\n'}
+[12.359674] (-) TimerEvent: {}
+[12.446959] (lslidar_driver) CommandEnded: {'returncode': 0}
+[12.460377] (-) TimerEvent: {}
+[12.461151] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'build'}
+[12.472995] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/teamp_nav_ws/build/lslidar_driver', '--', '-j8', '-l8'], 'cwd': '/root/teamp_nav_ws/build/lslidar_driver', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 52550 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1913'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_driver'), ('SSH_CONNECTION', '192.168.128.100 52550 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[12.560581] (-) TimerEvent: {}
+[12.661142] (-) TimerEvent: {}
+[12.761654] (-) TimerEvent: {}
+[12.862117] (-) TimerEvent: {}
+[12.908932] (lslidar_driver) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lslidar_driver\n'}
+[12.962333] (-) TimerEvent: {}
+[13.062854] (-) TimerEvent: {}
+[13.080238] (lslidar_driver) StdoutLine: {'line': b'[ 81%] Built target lslidar_driver\n'}
+[13.163062] (-) TimerEvent: {}
+[13.202268] (lslidar_driver) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target lslidar_driver_node\n'}
+[13.263278] (-) TimerEvent: {}
+[13.321136] (lslidar_driver) StdoutLine: {'line': b'[100%] Built target lslidar_driver_node\n'}
+[13.363493] (-) TimerEvent: {}
+[13.373616] (lslidar_driver) CommandEnded: {'returncode': 0}
+[13.382869] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'install'}
+[13.429153] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/teamp_nav_ws/build/lslidar_driver'], 'cwd': '/root/teamp_nav_ws/build/lslidar_driver', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 52550 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1913'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_driver'), ('SSH_CONNECTION', '192.168.128.100 52550 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[13.463728] (-) TimerEvent: {}
+[13.466300] (lslidar_driver) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[13.468412] (lslidar_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[13.469621] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/liblslidar_driver.a\n'}
+[13.470489] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node\n'}
+[13.472502] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/ThreadPool.h\n'}
+[13.473685] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/data_acquisition_strategy.hpp\n'}
+[13.475023] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/input.hpp\n'}
+[13.476163] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lsiosr.hpp\n'}
+[13.477479] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ch_driver.hpp\n'}
+[13.479101] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_cx_driver.hpp\n'}
+[13.479659] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_device_info.hpp\n'}
+[13.480267] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_driver.hpp\n'}
+[13.480807] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_log.hpp\n'}
+[13.481390] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ls_driver.hpp\n'}
+[13.482977] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_pointcloud.hpp\n'}
+[13.484785] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_services.hpp\n'}
+[13.486593] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_x10_driver.hpp\n'}
+[13.488601] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/pointcloud_transform.hpp\n'}
+[13.490244] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/filter_angle.yaml\n'}
+[13.491298] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ch.yaml\n'}
+[13.491907] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx.yaml\n'}
+[13.493413] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_left.yaml\n'}
+[13.494539] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_right.yaml\n'}
+[13.495819] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ls.yaml\n'}
+[13.498089] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_net.yaml\n'}
+[13.498965] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_uart.yaml\n'}
+[13.499624] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_net.yaml\n'}
+[13.500213] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_uart.yaml\n'}
+[13.500774] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_net.yaml\n'}
+[13.501411] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_uart.yaml\n'}
+[13.501995] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_net.yaml\n'}
+[13.502543] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_uart.yaml\n'}
+[13.503088] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_x10.yaml\n'}
+[13.503633] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/network_setup.yaml\n'}
+[13.504208] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ch.rviz\n'}
+[13.504790] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_cx.rviz\n'}
+[13.505395] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ls.rviz\n'}
+[13.505977] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_x10.rviz\n'}
+[13.506537] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ch_launch.py\n'}
+[13.507090] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_cx_launch.py\n'}
+[13.507651] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_double_launch.py\n'}
+[13.509612] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ls_launch.py\n'}
+[13.511446] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_x10_launch.py\n'}
+[13.513054] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_net_launch.py\n'}
+[13.514580] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_uart_launch.py\n'}
+[13.515835] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_net_launch.py\n'}
+[13.516376] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_uart_launch.py\n'}
+[13.516911] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_launch.py\n'}
+[13.517436] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_net_launch.py\n'}
+[13.517933] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_launch.py\n'}
+[13.518415] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_net_launch.py\n'}
+[13.518881] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.sh\n'}
+[13.519339] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.dsv\n'}
+[13.519785] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/package_run_dependencies/lslidar_driver\n'}
+[13.520217] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/parent_prefix_path/lslidar_driver\n'}
+[13.520667] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.sh\n'}
+[13.521175] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.dsv\n'}
+[13.521670] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.sh\n'}
+[13.522132] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.dsv\n'}
+[13.522596] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.bash\n'}
+[13.523092] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.sh\n'}
+[13.523580] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.zsh\n'}
+[13.524095] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.dsv\n'}
+[13.524603] (lslidar_driver) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.dsv\n'}
+[13.558099] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/packages/lslidar_driver\n'}
+[13.559384] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.560479] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.569297] (-) TimerEvent: {}
+[13.569596] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.572667] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig.cmake\n'}
+[13.573686] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig-version.cmake\n'}
+[13.574833] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.xml\n'}
+[13.576060] (lslidar_driver) CommandEnded: {'returncode': 0}
+[13.671084] (-) TimerEvent: {}
+[13.706216] (lslidar_driver) JobEnded: {'identifier': 'lslidar_driver', 'rc': 0}
+[13.708955] (-) EventReactorShutdown: {}

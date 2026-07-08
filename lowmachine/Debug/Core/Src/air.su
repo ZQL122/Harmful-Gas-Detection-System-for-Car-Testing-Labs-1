@@ -1,0 +1,9 @@
+../Core/Src/air.c:26:13:i2c_delay_us	16	static,ignoring_inline_asm
+../Core/Src/air.c:34:13:i2c_start	8	static
+../Core/Src/air.c:43:13:i2c_stop	8	static
+../Core/Src/air.c:51:16:i2c_send_byte	24	static
+../Core/Src/air.c:73:16:i2c_read_byte	24	static
+../Core/Src/air.c:105:13:i2c_recover	32	static
+../Core/Src/air.c:132:13:i2c_soft_reset	16	static
+../Core/Src/air.c:158:6:Air_Init	16	static
+../Core/Src/air.c:170:6:Air_ReadData	32	static

@@ -1,0 +1,60 @@
+[0.000000] (-) TimerEvent: {}
+[0.002219] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.003164] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.004722] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.005001] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.005237] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.005480] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.098596] (-) TimerEvent: {}
+[0.199423] (-) TimerEvent: {}
+[0.300275] (-) TimerEvent: {}
+[0.401121] (-) TimerEvent: {}
+[0.501954] (-) TimerEvent: {}
+[0.602824] (-) TimerEvent: {}
+[0.703702] (-) TimerEvent: {}
+[0.804520] (-) TimerEvent: {}
+[0.905368] (-) TimerEvent: {}
+[1.006195] (-) TimerEvent: {}
+[1.107098] (-) TimerEvent: {}
+[1.207979] (-) TimerEvent: {}
+[1.308922] (-) TimerEvent: {}
+[1.409957] (-) TimerEvent: {}
+[1.510931] (-) TimerEvent: {}
+[1.611873] (-) TimerEvent: {}
+[1.712763] (-) TimerEvent: {}
+[1.813591] (-) TimerEvent: {}
+[1.914419] (-) TimerEvent: {}
+[2.015409] (-) TimerEvent: {}
+[2.116271] (-) TimerEvent: {}
+[2.217144] (-) TimerEvent: {}
+[2.317969] (-) TimerEvent: {}
+[2.418791] (-) TimerEvent: {}
+[2.519619] (-) TimerEvent: {}
+[2.620434] (-) TimerEvent: {}
+[2.721284] (-) TimerEvent: {}
+[2.822126] (-) TimerEvent: {}
+[2.923022] (-) TimerEvent: {}
+[3.023946] (-) TimerEvent: {}
+[3.124884] (-) TimerEvent: {}
+[3.225753] (-) TimerEvent: {}
+[3.326610] (-) TimerEvent: {}
+[3.427569] (-) TimerEvent: {}
+[3.528433] (-) TimerEvent: {}
+[3.629267] (-) TimerEvent: {}
+[3.730157] (-) TimerEvent: {}
+[3.831073] (-) TimerEvent: {}
+[3.931920] (-) TimerEvent: {}
+[4.033000] (-) TimerEvent: {}
+[4.134041] (-) TimerEvent: {}
+[4.234986] (-) TimerEvent: {}
+[4.335972] (-) TimerEvent: {}
+[4.436933] (-) TimerEvent: {}
+[4.537875] (-) TimerEvent: {}
+[4.638714] (-) TimerEvent: {}
+[4.739552] (-) TimerEvent: {}
+[4.840402] (-) TimerEvent: {}
+[4.941328] (-) TimerEvent: {}
+[5.042291] (-) TimerEvent: {}
+[5.124176] (teamp_serial_bridge) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build\n    return await extension.build(additional_hooks=additional_hooks)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 142, in build\n    rc = self._undo_install(pkg, args, setup_py_data, python_lib)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 268, in _undo_install\n    os.remove(line)\nPermissionError: [Errno 13] Permission denied: \'/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info/top_level.txt\'\n'}
+[5.126695] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 1}
+[5.136230] (-) EventReactorShutdown: {}

@@ -1,0 +1,74 @@
+[2.706s] Invoking command in '/root/teamp_nav_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/sllidar_ros2
+[4.047s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.049s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.050s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[4.052s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.053s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.054s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.055s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.062s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.086s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.089s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.559s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.881s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[5.076s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[5.649s] -- Configuring done
+[5.739s] -- Generating done
+[5.774s] -- Build files have been written to: /root/teamp_nav_ws/build/sllidar_ros2
+[5.836s] Invoked command in '/root/teamp_nav_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/sllidar_ros2
+[5.845s] Invoking command in '/root/teamp_nav_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/build/sllidar_ros2 -- -j8 -l8
+[6.064s] Consolidate compiler generated dependencies of target sllidar_client
+[6.125s] Consolidate compiler generated dependencies of target sllidar_node
+[6.129s] [  5%] Linking CXX executable sllidar_client
+[6.221s] [ 10%] Linking CXX executable sllidar_node
+[8.685s] [ 95%] Built target sllidar_node
+[9.769s] [100%] Built target sllidar_client
+[9.818s] Invoked command in '/root/teamp_nav_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/build/sllidar_ros2 -- -j8 -l8
+[9.860s] Invoking command in '/root/teamp_nav_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/build/sllidar_ros2
+[9.894s] -- Install configuration: ""
+[9.897s] -- Execute custom install script
+[9.899s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py
+[9.939s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py
+[9.977s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py
+[10.017s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py
+[10.056s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py
+[10.094s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py
+[10.131s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py
+[10.168s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py
+[10.206s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py
+[10.248s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py
+[10.286s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py
+[10.328s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py
+[10.372s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py
+[10.538s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py
+[10.577s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py
+[10.624s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py
+[10.664s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py
+[10.705s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py
+[10.748s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py
+[10.786s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py
+[10.826s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py
+[10.872s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py
+[10.909s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py
+[10.951s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py
+[10.996s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz
+[11.042s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node
+[11.083s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client
+[11.127s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2
+[11.168s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2
+[11.210s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh
+[11.250s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv
+[11.290s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh
+[11.331s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv
+[11.370s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash
+[11.413s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh
+[11.450s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh
+[11.488s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv
+[11.525s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv
+[11.563s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2
+[11.601s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.639s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.677s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake
+[11.714s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake
+[11.753s] -- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/package.xml
+[11.798s] Invoked command in '/root/teamp_nav_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/build/sllidar_ros2

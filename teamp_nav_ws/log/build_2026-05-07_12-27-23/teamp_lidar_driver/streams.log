@@ -1,0 +1,53 @@
+[7.933s] Invoking command in '/root/teamp_nav_ws/build/teamp_lidar_driver': PYTHONPATH=/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_lidar_driver/build --no-deps symlink_data
+[8.880s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[8.881s] !!
+[8.881s] 
+[8.882s]         ********************************************************************************
+[8.882s]         Usage of dash-separated 'script-dir' will not be supported in future
+[8.883s]         versions. Please use the underscore name 'script_dir' instead.
+[8.883s] 
+[8.884s]         This deprecation is overdue, please update your project and remove deprecated
+[8.884s]         calls to avoid build errors in the future.
+[8.884s] 
+[8.885s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[8.885s]         ********************************************************************************
+[8.886s] 
+[8.886s] !!
+[8.887s]   opt = self._enforce_underscore(opt, section)
+[9.205s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[9.206s] !!
+[9.206s] 
+[9.207s]         ********************************************************************************
+[9.207s]         Usage of dash-separated 'script-dir' will not be supported in future
+[9.208s]         versions. Please use the underscore name 'script_dir' instead.
+[9.208s]         (Affected: teamp_lidar_driver).
+[9.209s] 
+[9.209s]         This deprecation is overdue, please update your project and remove deprecated
+[9.210s]         calls to avoid build errors in the future.
+[9.210s] 
+[9.211s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[9.211s]         ********************************************************************************
+[9.211s] 
+[9.212s] !!
+[9.212s]   opt = self._enforce_underscore(opt, section)
+[10.112s] running develop
+[11.719s] running egg_info
+[11.823s] creating teamp_lidar_driver.egg-info
+[11.824s] writing teamp_lidar_driver.egg-info/PKG-INFO
+[11.828s] writing dependency_links to teamp_lidar_driver.egg-info/dependency_links.txt
+[11.829s] writing entry points to teamp_lidar_driver.egg-info/entry_points.txt
+[11.831s] writing requirements to teamp_lidar_driver.egg-info/requires.txt
+[11.832s] writing top-level names to teamp_lidar_driver.egg-info/top_level.txt
+[11.832s] writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+[12.045s] reading manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+[12.051s] writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+[12.159s] running build_ext
+[12.159s] Creating /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp-lidar-driver.egg-link (link to .)
+[12.164s] Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver
+[12.165s] 
+[12.166s] Installed /root/teamp_nav_ws/build/teamp_lidar_driver
+[12.167s] running symlink_data
+[12.168s] creating /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+[12.168s] symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+[12.170s] symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver
+[12.478s] Invoked command in '/root/teamp_nav_ws/build/teamp_lidar_driver' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_lidar_driver/build --no-deps symlink_data

@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating teamp_lidar_driver.egg-info
+writing teamp_lidar_driver.egg-info/PKG-INFO
+writing dependency_links to teamp_lidar_driver.egg-info/dependency_links.txt
+writing entry points to teamp_lidar_driver.egg-info/entry_points.txt
+writing requirements to teamp_lidar_driver.egg-info/requires.txt
+writing top-level names to teamp_lidar_driver.egg-info/top_level.txt
+writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+reading manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp-lidar-driver.egg-link (link to .)
+Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver
+
+Installed /root/teamp_nav_ws/build/teamp_lidar_driver
+running symlink_data
+creating /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver

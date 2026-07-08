@@ -1,0 +1,123 @@
+[0.000000] (-) TimerEvent: {}
+[0.002102] (sllidar_ros2) JobQueued: {'identifier': 'sllidar_ros2', 'dependencies': OrderedDict()}
+[0.002890] (teamp_lidar_driver) JobQueued: {'identifier': 'teamp_lidar_driver', 'dependencies': OrderedDict()}
+[0.003557] (teamp_navigation) JobQueued: {'identifier': 'teamp_navigation', 'dependencies': OrderedDict()}
+[0.003816] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.004041] (teamp_bringup) JobQueued: {'identifier': 'teamp_bringup', 'dependencies': OrderedDict([('teamp_lidar_driver', '/root/teamp_nav_ws/src/install/teamp_lidar_driver'), ('teamp_serial_bridge', '/root/teamp_nav_ws/src/install/teamp_serial_bridge')])}
+[0.004305] (teamp_lidar_driver) JobStarted: {'identifier': 'teamp_lidar_driver'}
+[0.050204] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.066236] (sllidar_ros2) JobStarted: {'identifier': 'sllidar_ros2'}
+[0.074872] (teamp_navigation) JobStarted: {'identifier': 'teamp_navigation'}
+[0.098725] (-) TimerEvent: {}
+[0.201173] (-) TimerEvent: {}
+[0.302114] (-) TimerEvent: {}
+[0.403041] (-) TimerEvent: {}
+[0.503957] (-) TimerEvent: {}
+[0.604933] (-) TimerEvent: {}
+[0.705846] (-) TimerEvent: {}
+[0.806737] (-) TimerEvent: {}
+[0.907637] (-) TimerEvent: {}
+[1.008548] (-) TimerEvent: {}
+[1.109508] (-) TimerEvent: {}
+[1.210536] (-) TimerEvent: {}
+[1.311531] (-) TimerEvent: {}
+[1.412450] (-) TimerEvent: {}
+[1.513356] (-) TimerEvent: {}
+[1.614302] (-) TimerEvent: {}
+[1.778670] (-) TimerEvent: {}
+[1.879595] (-) TimerEvent: {}
+[1.980506] (-) TimerEvent: {}
+[2.081446] (-) TimerEvent: {}
+[2.182512] (-) TimerEvent: {}
+[2.283491] (-) TimerEvent: {}
+[2.386257] (-) TimerEvent: {}
+[2.396267] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'cmake'}
+[2.398440] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/root/teamp_nav_ws/src/sllidar_ros2', '-DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2'], 'cwd': '/root/teamp_nav_ws/src/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.31.232 63196 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/2'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1512'), ('PATH', '/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:11.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/src/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.31.232 63196 192.168.31.17 22'), ('COLCON', '1')]), 'shell': False}
+[2.486449] (-) TimerEvent: {}
+[2.587374] (-) TimerEvent: {}
+[2.688300] (-) TimerEvent: {}
+[2.789231] (-) TimerEvent: {}
+[2.890153] (-) TimerEvent: {}
+[2.991080] (-) TimerEvent: {}
+[3.091997] (-) TimerEvent: {}
+[3.192937] (-) TimerEvent: {}
+[3.293866] (-) TimerEvent: {}
+[3.394872] (-) TimerEvent: {}
+[3.495924] (-) TimerEvent: {}
+[3.597133] (-) TimerEvent: {}
+[3.698219] (-) TimerEvent: {}
+[3.799283] (-) TimerEvent: {}
+[3.900307] (-) TimerEvent: {}
+[4.001311] (-) TimerEvent: {}
+[4.022984] (sllidar_ros2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[4.113472] (-) TimerEvent: {}
+[4.214914] (-) TimerEvent: {}
+[4.315951] (-) TimerEvent: {}
+[4.416945] (-) TimerEvent: {}
+[4.517915] (-) TimerEvent: {}
+[4.618881] (-) TimerEvent: {}
+[4.719869] (-) TimerEvent: {}
+[4.821081] (-) TimerEvent: {}
+[4.922171] (-) TimerEvent: {}
+[5.023199] (-) TimerEvent: {}
+[5.124352] (-) TimerEvent: {}
+[5.225425] (-) TimerEvent: {}
+[5.326569] (-) TimerEvent: {}
+[5.427659] (-) TimerEvent: {}
+[5.528702] (-) TimerEvent: {}
+[5.629783] (-) TimerEvent: {}
+[5.730857] (-) TimerEvent: {}
+[5.801295] (sllidar_ros2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[5.831080] (-) TimerEvent: {}
+[5.868486] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[5.931288] (-) TimerEvent: {}
+[6.032309] (-) TimerEvent: {}
+[6.133321] (-) TimerEvent: {}
+[6.234395] (-) TimerEvent: {}
+[6.335464] (-) TimerEvent: {}
+[6.340513] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[6.388205] (sllidar_ros2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[6.390463] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[6.395235] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[6.421920] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[6.435699] (-) TimerEvent: {}
+[6.536734] (-) TimerEvent: {}
+[6.637732] (-) TimerEvent: {}
+[6.738711] (-) TimerEvent: {}
+[6.839732] (-) TimerEvent: {}
+[6.940746] (-) TimerEvent: {}
+[7.041747] (-) TimerEvent: {}
+[7.073088] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[7.125788] (sllidar_ros2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[7.127957] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[7.130023] (sllidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[7.141993] (-) TimerEvent: {}
+[7.172125] (sllidar_ros2) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:34 (find_package):\n'}
+[7.173290] (sllidar_ros2) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[7.174113] (sllidar_ros2) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[7.174963] (sllidar_ros2) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[7.175675] (sllidar_ros2) StderrLine: {'line': b'\n'}
+[7.176368] (sllidar_ros2) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[7.177048] (sllidar_ros2) StderrLine: {'line': b'  any of the following names:\n'}
+[7.177743] (sllidar_ros2) StderrLine: {'line': b'\n'}
+[7.178442] (sllidar_ros2) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[7.179114] (sllidar_ros2) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[7.179771] (sllidar_ros2) StderrLine: {'line': b'\n'}
+[7.180418] (sllidar_ros2) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[7.181132] (sllidar_ros2) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[7.182516] (sllidar_ros2) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[7.183637] (sllidar_ros2) StderrLine: {'line': b'  has been installed.\n'}
+[7.184501] (sllidar_ros2) StderrLine: {'line': b'\n'}
+[7.185255] (sllidar_ros2) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[7.185995] (sllidar_ros2) StdoutLine: {'line': b'See also "/root/teamp_nav_ws/src/build/sllidar_ros2/CMakeFiles/CMakeOutput.log".\n'}
+[7.186716] (sllidar_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[7.199584] (sllidar_ros2) CommandEnded: {'returncode': 1}
+[7.242254] (-) TimerEvent: {}
+[7.337854] (sllidar_ros2) JobEnded: {'identifier': 'sllidar_ros2', 'rc': 1}
+[7.342424] (-) TimerEvent: {}
+[7.443584] (-) TimerEvent: {}
+[7.459212] (teamp_navigation) JobEnded: {'identifier': 'teamp_navigation', 'rc': 'SIGINT'}
+[7.462460] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 'SIGINT'}
+[7.466001] (teamp_lidar_driver) JobEnded: {'identifier': 'teamp_lidar_driver', 'rc': 'SIGINT'}
+[7.478026] (teamp_bringup) JobSkipped: {'identifier': 'teamp_bringup'}
+[7.478333] (-) EventReactorShutdown: {}

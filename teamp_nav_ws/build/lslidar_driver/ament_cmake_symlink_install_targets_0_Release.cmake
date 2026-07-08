@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/root/teamp_nav_ws/build/lslidar_driver/liblslidar_driver.a" "/root/teamp_nav_ws/build/lslidar_driver/lslidar_driver_node" "TARGETS" "lslidar_driver" "lslidar_driver_node" "DESTINATION" "lib/lslidar_driver")

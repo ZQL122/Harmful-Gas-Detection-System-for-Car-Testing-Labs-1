@@ -1,0 +1,495 @@
+[0.000000] (-) TimerEvent: {}
+[0.000819] (sllidar_ros2) JobQueued: {'identifier': 'sllidar_ros2', 'dependencies': OrderedDict()}
+[0.003033] (teamp_lidar_driver) JobQueued: {'identifier': 'teamp_lidar_driver', 'dependencies': OrderedDict()}
+[0.003946] (teamp_navigation) JobQueued: {'identifier': 'teamp_navigation', 'dependencies': OrderedDict()}
+[0.004920] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.005167] (teamp_bringup) JobQueued: {'identifier': 'teamp_bringup', 'dependencies': OrderedDict([('teamp_lidar_driver', '/root/teamp_nav_ws/install/teamp_lidar_driver'), ('teamp_serial_bridge', '/root/teamp_nav_ws/install/teamp_serial_bridge')])}
+[0.005400] (teamp_lidar_driver) JobStarted: {'identifier': 'teamp_lidar_driver'}
+[0.052120] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.079274] (sllidar_ros2) JobStarted: {'identifier': 'sllidar_ros2'}
+[0.097327] (teamp_navigation) JobStarted: {'identifier': 'teamp_navigation'}
+[0.100146] (-) TimerEvent: {}
+[0.200941] (-) TimerEvent: {}
+[0.301605] (-) TimerEvent: {}
+[0.402115] (-) TimerEvent: {}
+[0.502603] (-) TimerEvent: {}
+[0.603080] (-) TimerEvent: {}
+[0.703519] (-) TimerEvent: {}
+[0.803939] (-) TimerEvent: {}
+[0.904467] (-) TimerEvent: {}
+[1.005122] (-) TimerEvent: {}
+[1.105626] (-) TimerEvent: {}
+[1.206082] (-) TimerEvent: {}
+[1.306556] (-) TimerEvent: {}
+[1.407067] (-) TimerEvent: {}
+[1.507538] (-) TimerEvent: {}
+[1.608003] (-) TimerEvent: {}
+[1.708398] (-) TimerEvent: {}
+[1.808798] (-) TimerEvent: {}
+[1.909182] (-) TimerEvent: {}
+[2.009612] (-) TimerEvent: {}
+[2.110041] (-) TimerEvent: {}
+[2.210455] (-) TimerEvent: {}
+[2.310869] (-) TimerEvent: {}
+[2.411278] (-) TimerEvent: {}
+[2.511686] (-) TimerEvent: {}
+[2.612142] (-) TimerEvent: {}
+[2.712616] (-) TimerEvent: {}
+[2.770249] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'cmake'}
+[2.776592] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/root/teamp_nav_ws/src/sllidar_ros2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/sllidar_ros2'], 'cwd': '/root/teamp_nav_ws/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 55679 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/.openclaw/workspace'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('OPENCLAW_GATEWAY_PORT', '18789'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('OPENCLAW_CLI', '1'), ('PWD', '/root/teamp_nav_ws/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.128.100 55679 192.168.128.10 22'), ('OPENCLAW_SHELL', 'exec'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('OPENCLAW_PATH_BOOTSTRAPPED', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.812769] (-) TimerEvent: {}
+[2.913187] (-) TimerEvent: {}
+[3.013614] (-) TimerEvent: {}
+[3.114030] (-) TimerEvent: {}
+[3.214495] (-) TimerEvent: {}
+[3.314931] (-) TimerEvent: {}
+[3.415388] (-) TimerEvent: {}
+[3.515850] (-) TimerEvent: {}
+[3.616267] (-) TimerEvent: {}
+[3.716693] (-) TimerEvent: {}
+[3.817111] (-) TimerEvent: {}
+[3.917533] (-) TimerEvent: {}
+[4.017987] (-) TimerEvent: {}
+[4.118430] (-) TimerEvent: {}
+[4.125070] (sllidar_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[4.128281] (sllidar_ros2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.129087] (sllidar_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[4.130465] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.132408] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.133055] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.134151] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.135227] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.164259] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.167611] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.218647] (-) TimerEvent: {}
+[4.319209] (-) TimerEvent: {}
+[4.419670] (-) TimerEvent: {}
+[4.520113] (-) TimerEvent: {}
+[4.620564] (-) TimerEvent: {}
+[4.638919] (sllidar_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.720790] (-) TimerEvent: {}
+[4.821278] (-) TimerEvent: {}
+[4.921750] (-) TimerEvent: {}
+[4.960357] (sllidar_ros2) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[5.021961] (-) TimerEvent: {}
+[5.122416] (-) TimerEvent: {}
+[5.155018] (sllidar_ros2) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[5.222589] (-) TimerEvent: {}
+[5.323047] (-) TimerEvent: {}
+[5.423550] (-) TimerEvent: {}
+[5.524038] (-) TimerEvent: {}
+[5.624566] (-) TimerEvent: {}
+[5.725078] (-) TimerEvent: {}
+[5.728287] (sllidar_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.818804] (sllidar_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[5.825229] (-) TimerEvent: {}
+[5.853697] (sllidar_ros2) StdoutLine: {'line': b'-- Build files have been written to: /root/teamp_nav_ws/build/sllidar_ros2\n'}
+[5.914891] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[5.923594] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'build'}
+[5.923899] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/teamp_nav_ws/build/sllidar_ros2', '--', '-j8', '-l8'], 'cwd': '/root/teamp_nav_ws/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 55679 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/.openclaw/workspace'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('OPENCLAW_GATEWAY_PORT', '18789'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('OPENCLAW_CLI', '1'), ('PWD', '/root/teamp_nav_ws/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.128.100 55679 192.168.128.10 22'), ('OPENCLAW_SHELL', 'exec'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('OPENCLAW_PATH_BOOTSTRAPPED', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.926575] (-) TimerEvent: {}
+[6.027033] (-) TimerEvent: {}
+[6.130050] (-) TimerEvent: {}
+[6.143702] (sllidar_ros2) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target sllidar_client\n'}
+[6.204679] (sllidar_ros2) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target sllidar_node\n'}
+[6.208752] (sllidar_ros2) StdoutLine: {'line': b'[  5%] Linking CXX executable sllidar_client\n'}
+[6.230286] (-) TimerEvent: {}
+[6.300663] (sllidar_ros2) StdoutLine: {'line': b'[ 10%] Linking CXX executable sllidar_node\n'}
+[6.331101] (-) TimerEvent: {}
+[6.441408] (-) TimerEvent: {}
+[6.541932] (-) TimerEvent: {}
+[6.642466] (-) TimerEvent: {}
+[6.742986] (-) TimerEvent: {}
+[6.843490] (-) TimerEvent: {}
+[6.943987] (-) TimerEvent: {}
+[7.044495] (-) TimerEvent: {}
+[7.144990] (-) TimerEvent: {}
+[7.245745] (-) TimerEvent: {}
+[7.346257] (-) TimerEvent: {}
+[7.447108] (-) TimerEvent: {}
+[7.547636] (-) TimerEvent: {}
+[7.648151] (-) TimerEvent: {}
+[7.748673] (-) TimerEvent: {}
+[7.849885] (-) TimerEvent: {}
+[7.929911] (teamp_lidar_driver) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_lidar_driver/build', '--no-deps', 'symlink_data'], 'cwd': '/root/teamp_nav_ws/build/teamp_lidar_driver', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_lidar_driver', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[7.950091] (-) TimerEvent: {}
+[8.050622] (-) TimerEvent: {}
+[8.122516] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_serial_bridge/build', '--no-deps', 'symlink_data'], 'cwd': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[8.150801] (-) TimerEvent: {}
+[8.223484] (teamp_navigation) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_navigation/build', '--no-deps', 'symlink_data'], 'cwd': '/root/teamp_nav_ws/build/teamp_navigation', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_navigation', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[8.250997] (-) TimerEvent: {}
+[8.351491] (-) TimerEvent: {}
+[8.451965] (-) TimerEvent: {}
+[8.552425] (-) TimerEvent: {}
+[8.652883] (-) TimerEvent: {}
+[8.753380] (-) TimerEvent: {}
+[8.764893] (sllidar_ros2) StdoutLine: {'line': b'[ 95%] Built target sllidar_node\n'}
+[8.853579] (-) TimerEvent: {}
+[8.885302] (teamp_lidar_driver) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[8.886179] (teamp_lidar_driver) StderrLine: {'line': b'!!\n'}
+[8.886688] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[8.887137] (teamp_lidar_driver) StderrLine: {'line': b'        ********************************************************************************\n'}
+[8.887574] (teamp_lidar_driver) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[8.887997] (teamp_lidar_driver) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[8.888410] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[8.888819] (teamp_lidar_driver) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[8.889229] (teamp_lidar_driver) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[8.889645] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[8.890100] (teamp_lidar_driver) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[8.890515] (teamp_lidar_driver) StderrLine: {'line': b'        ********************************************************************************\n'}
+[8.890928] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[8.891335] (teamp_lidar_driver) StderrLine: {'line': b'!!\n'}
+[8.891744] (teamp_lidar_driver) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[8.953765] (-) TimerEvent: {}
+[9.025366] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.026255] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.026772] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.027222] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.027660] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.028087] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.028509] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.028924] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.029342] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.029841] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.030359] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.030870] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.031365] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.031857] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.032329] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.053916] (-) TimerEvent: {}
+[9.154404] (-) TimerEvent: {}
+[9.184136] (teamp_navigation) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.185081] (teamp_navigation) StderrLine: {'line': b'!!\n'}
+[9.185626] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.186104] (teamp_navigation) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.186557] (teamp_navigation) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.186993] (teamp_navigation) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.187422] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.187847] (teamp_navigation) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.188282] (teamp_navigation) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.188709] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.189128] (teamp_navigation) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.189547] (teamp_navigation) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.189962] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.190372] (teamp_navigation) StderrLine: {'line': b'!!\n'}
+[9.190778] (teamp_navigation) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.210335] (teamp_lidar_driver) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.211123] (teamp_lidar_driver) StderrLine: {'line': b'!!\n'}
+[9.211647] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[9.212131] (teamp_lidar_driver) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.212595] (teamp_lidar_driver) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.213052] (teamp_lidar_driver) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.213502] (teamp_lidar_driver) StderrLine: {'line': b'        (Affected: teamp_lidar_driver).\n'}
+[9.213941] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[9.214441] (teamp_lidar_driver) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.214925] (teamp_lidar_driver) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.215372] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[9.215805] (teamp_lidar_driver) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.216236] (teamp_lidar_driver) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.216665] (teamp_lidar_driver) StderrLine: {'line': b'\n'}
+[9.217097] (teamp_lidar_driver) StderrLine: {'line': b'!!\n'}
+[9.217523] (teamp_lidar_driver) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.254519] (-) TimerEvent: {}
+[9.354981] (-) TimerEvent: {}
+[9.369534] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.370502] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.371205] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.371838] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.372461] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.373082] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.373713] (teamp_serial_bridge) StderrLine: {'line': b'        (Affected: teamp_serial_bridge).\n'}
+[9.374314] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.375116] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.375704] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.376275] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.376848] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.377388] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.377929] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.378464] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.378993] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.455183] (-) TimerEvent: {}
+[9.555679] (-) TimerEvent: {}
+[9.567343] (teamp_navigation) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.568140] (teamp_navigation) StderrLine: {'line': b'!!\n'}
+[9.568713] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.569305] (teamp_navigation) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.569835] (teamp_navigation) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.570376] (teamp_navigation) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.570884] (teamp_navigation) StderrLine: {'line': b'        (Affected: teamp_navigation).\n'}
+[9.571388] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.571904] (teamp_navigation) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.572427] (teamp_navigation) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.572982] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.573501] (teamp_navigation) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.574027] (teamp_navigation) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.574602] (teamp_navigation) StderrLine: {'line': b'\n'}
+[9.575112] (teamp_navigation) StderrLine: {'line': b'!!\n'}
+[9.575584] (teamp_navigation) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.655875] (-) TimerEvent: {}
+[9.756326] (-) TimerEvent: {}
+[9.848520] (sllidar_ros2) StdoutLine: {'line': b'[100%] Built target sllidar_client\n'}
+[9.856523] (-) TimerEvent: {}
+[9.897104] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[9.899842] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'install'}
+[9.939016] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/teamp_nav_ws/build/sllidar_ros2'], 'cwd': '/root/teamp_nav_ws/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 55679 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/.openclaw/workspace'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('OPENCLAW_GATEWAY_PORT', '18789'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('OPENCLAW_CLI', '1'), ('PWD', '/root/teamp_nav_ws/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.128.100 55679 192.168.128.10 22'), ('OPENCLAW_SHELL', 'exec'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('OPENCLAW_PATH_BOOTSTRAPPED', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.956709] (-) TimerEvent: {}
+[9.973809] (sllidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.976367] (sllidar_ros2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[9.978928] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py\n'}
+[10.018446] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py\n'}
+[10.056528] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py\n'}
+[10.057314] (-) TimerEvent: {}
+[10.096496] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py\n'}
+[10.117241] (teamp_lidar_driver) StdoutLine: {'line': b'running develop\n'}
+[10.135261] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py\n'}
+[10.157540] (-) TimerEvent: {}
+[10.173054] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py\n'}
+[10.210457] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py\n'}
+[10.247142] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py\n'}
+[10.257707] (-) TimerEvent: {}
+[10.284930] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py\n'}
+[10.286126] (teamp_serial_bridge) StdoutLine: {'line': b'running develop\n'}
+[10.327219] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py\n'}
+[10.357924] (-) TimerEvent: {}
+[10.365686] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py\n'}
+[10.407805] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py\n'}
+[10.451264] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py\n'}
+[10.458610] (-) TimerEvent: {}
+[10.559123] (-) TimerEvent: {}
+[10.609253] (teamp_navigation) StdoutLine: {'line': b'running develop\n'}
+[10.616735] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py\n'}
+[10.656675] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py\n'}
+[10.659279] (-) TimerEvent: {}
+[10.703430] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py\n'}
+[10.743595] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py\n'}
+[10.759517] (-) TimerEvent: {}
+[10.784970] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py\n'}
+[10.826961] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py\n'}
+[10.859713] (-) TimerEvent: {}
+[10.865607] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py\n'}
+[10.905889] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py\n'}
+[10.951019] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py\n'}
+[10.959935] (-) TimerEvent: {}
+[10.988508] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py\n'}
+[11.029948] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py\n'}
+[11.060175] (-) TimerEvent: {}
+[11.074850] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz\n'}
+[11.121548] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node\n'}
+[11.160567] (-) TimerEvent: {}
+[11.162777] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client\n'}
+[11.206019] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2\n'}
+[11.246944] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2\n'}
+[11.260770] (-) TimerEvent: {}
+[11.289037] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh\n'}
+[11.329232] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv\n'}
+[11.360992] (-) TimerEvent: {}
+[11.369860] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh\n'}
+[11.409958] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv\n'}
+[11.449363] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash\n'}
+[11.461229] (-) TimerEvent: {}
+[11.492406] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh\n'}
+[11.529480] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh\n'}
+[11.561449] (-) TimerEvent: {}
+[11.567559] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv\n'}
+[11.604645] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv\n'}
+[11.642620] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2\n'}
+[11.661655] (-) TimerEvent: {}
+[11.680491] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[11.718695] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[11.723562] (teamp_lidar_driver) StdoutLine: {'line': b'running egg_info\n'}
+[11.756852] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake\n'}
+[11.761832] (-) TimerEvent: {}
+[11.793702] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake\n'}
+[11.827659] (teamp_lidar_driver) StdoutLine: {'line': b'creating teamp_lidar_driver.egg-info\n'}
+[11.828819] (teamp_lidar_driver) StdoutLine: {'line': b'writing teamp_lidar_driver.egg-info/PKG-INFO\n'}
+[11.832189] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/sllidar_ros2/share/sllidar_ros2/package.xml\n'}
+[11.832888] (teamp_lidar_driver) StdoutLine: {'line': b'writing dependency_links to teamp_lidar_driver.egg-info/dependency_links.txt\n'}
+[11.833968] (teamp_lidar_driver) StdoutLine: {'line': b'writing entry points to teamp_lidar_driver.egg-info/entry_points.txt\n'}
+[11.835335] (teamp_lidar_driver) StdoutLine: {'line': b'writing requirements to teamp_lidar_driver.egg-info/requires.txt\n'}
+[11.836418] (teamp_lidar_driver) StdoutLine: {'line': b'writing top-level names to teamp_lidar_driver.egg-info/top_level.txt\n'}
+[11.837450] (teamp_lidar_driver) StdoutLine: {'line': b"writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[11.862029] (-) TimerEvent: {}
+[11.876654] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[11.962225] (-) TimerEvent: {}
+[11.995404] (sllidar_ros2) JobEnded: {'identifier': 'sllidar_ros2', 'rc': 0}
+[11.997814] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[12.008171] (teamp_serial_bridge) StdoutLine: {'line': b'creating teamp_serial_bridge.egg-info\n'}
+[12.009286] (teamp_serial_bridge) StdoutLine: {'line': b'writing teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[12.012348] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[12.013447] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[12.015164] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to teamp_serial_bridge.egg-info/requires.txt\n'}
+[12.016208] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to teamp_serial_bridge.egg-info/top_level.txt\n'}
+[12.017130] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[12.049791] (teamp_lidar_driver) StdoutLine: {'line': b"reading manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[12.055851] (teamp_lidar_driver) StdoutLine: {'line': b"writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[12.062371] (-) TimerEvent: {}
+[12.162758] (-) TimerEvent: {}
+[12.163520] (teamp_lidar_driver) StdoutLine: {'line': b'running build_ext\n'}
+[12.164485] (teamp_lidar_driver) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp-lidar-driver.egg-link (link to .)\n'}
+[12.168587] (teamp_lidar_driver) StdoutLine: {'line': b'Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver\n'}
+[12.170098] (teamp_lidar_driver) StdoutLine: {'line': b'\n'}
+[12.171111] (teamp_lidar_driver) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_lidar_driver\n'}
+[12.171639] (teamp_lidar_driver) StdoutLine: {'line': b'running symlink_data\n'}
+[12.172588] (teamp_lidar_driver) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages\n'}
+[12.173521] (teamp_lidar_driver) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages\n'}
+[12.174638] (teamp_lidar_driver) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver\n'}
+[12.220215] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[12.226534] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[12.262944] (-) TimerEvent: {}
+[12.334606] (teamp_navigation) StdoutLine: {'line': b'running egg_info\n'}
+[12.341185] (teamp_serial_bridge) StdoutLine: {'line': b'running build_ext\n'}
+[12.342359] (teamp_serial_bridge) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)\n'}
+[12.347155] (teamp_serial_bridge) StdoutLine: {'line': b'Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge\n'}
+[12.348884] (teamp_serial_bridge) StdoutLine: {'line': b'\n'}
+[12.349980] (teamp_serial_bridge) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_serial_bridge\n'}
+[12.350554] (teamp_serial_bridge) StdoutLine: {'line': b'running symlink_data\n'}
+[12.351582] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[12.352565] (teamp_serial_bridge) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[12.353848] (teamp_serial_bridge) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[12.363182] (-) TimerEvent: {}
+[12.463690] (-) TimerEvent: {}
+[12.470942] (teamp_navigation) StdoutLine: {'line': b'creating teamp_navigation.egg-info\n'}
+[12.472071] (teamp_navigation) StdoutLine: {'line': b'writing teamp_navigation.egg-info/PKG-INFO\n'}
+[12.476046] (teamp_navigation) StdoutLine: {'line': b'writing dependency_links to teamp_navigation.egg-info/dependency_links.txt\n'}
+[12.479001] (teamp_navigation) StdoutLine: {'line': b'writing entry points to teamp_navigation.egg-info/entry_points.txt\n'}
+[12.481792] (teamp_lidar_driver) CommandEnded: {'returncode': 0}
+[12.532836] (teamp_lidar_driver) JobEnded: {'identifier': 'teamp_lidar_driver', 'rc': 0}
+[12.535436] (teamp_navigation) StdoutLine: {'line': b'writing requirements to teamp_navigation.egg-info/requires.txt\n'}
+[12.536076] (teamp_navigation) StdoutLine: {'line': b'writing top-level names to teamp_navigation.egg-info/top_level.txt\n'}
+[12.536550] (teamp_navigation) StdoutLine: {'line': b"writing manifest file 'teamp_navigation.egg-info/SOURCES.txt'\n"}
+[12.563838] (-) TimerEvent: {}
+[12.651616] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[12.663971] (-) TimerEvent: {}
+[12.697533] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 0}
+[12.703477] (teamp_bringup) JobStarted: {'identifier': 'teamp_bringup'}
+[12.724854] (teamp_navigation) StdoutLine: {'line': b"reading manifest file 'teamp_navigation.egg-info/SOURCES.txt'\n"}
+[12.727373] (teamp_navigation) StdoutLine: {'line': b"writing manifest file 'teamp_navigation.egg-info/SOURCES.txt'\n"}
+[12.764177] (-) TimerEvent: {}
+[12.864632] (-) TimerEvent: {}
+[12.965039] (-) TimerEvent: {}
+[13.065493] (-) TimerEvent: {}
+[13.165928] (-) TimerEvent: {}
+[13.266343] (-) TimerEvent: {}
+[13.366791] (-) TimerEvent: {}
+[13.467221] (-) TimerEvent: {}
+[13.567643] (-) TimerEvent: {}
+[13.668069] (-) TimerEvent: {}
+[13.768474] (-) TimerEvent: {}
+[13.868879] (-) TimerEvent: {}
+[13.969328] (-) TimerEvent: {}
+[14.069774] (-) TimerEvent: {}
+[14.088830] (teamp_navigation) StdoutLine: {'line': b'running build_ext\n'}
+[14.093481] (teamp_navigation) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp-navigation.egg-link (link to .)\n'}
+[14.096108] (teamp_navigation) StdoutLine: {'line': b'Installing navigation_node script to /root/teamp_nav_ws/install/teamp_navigation/lib/teamp_navigation\n'}
+[14.096992] (teamp_navigation) StdoutLine: {'line': b'\n'}
+[14.097934] (teamp_navigation) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_navigation\n'}
+[14.099745] (teamp_navigation) StdoutLine: {'line': b'running symlink_data\n'}
+[14.101487] (teamp_navigation) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages\n'}
+[14.102121] (teamp_navigation) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_navigation/resource/teamp_navigation -> /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages\n'}
+[14.103604] (teamp_navigation) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_navigation/package.xml -> /root/teamp_nav_ws/install/teamp_navigation/share/teamp_navigation\n'}
+[14.104262] (teamp_navigation) CommandEnded: {'returncode': 0}
+[14.148507] (teamp_navigation) JobEnded: {'identifier': 'teamp_navigation', 'rc': 0}
+[14.169935] (-) TimerEvent: {}
+[14.270390] (-) TimerEvent: {}
+[14.370750] (-) TimerEvent: {}
+[14.471099] (-) TimerEvent: {}
+[14.571448] (-) TimerEvent: {}
+[14.671790] (-) TimerEvent: {}
+[14.772153] (-) TimerEvent: {}
+[14.872525] (-) TimerEvent: {}
+[14.972933] (-) TimerEvent: {}
+[15.073376] (-) TimerEvent: {}
+[15.173809] (-) TimerEvent: {}
+[15.274280] (-) TimerEvent: {}
+[15.374862] (-) TimerEvent: {}
+[15.475343] (-) TimerEvent: {}
+[15.654507] (-) TimerEvent: {}
+[15.754947] (-) TimerEvent: {}
+[15.855359] (-) TimerEvent: {}
+[15.955846] (-) TimerEvent: {}
+[16.056302] (-) TimerEvent: {}
+[16.156756] (-) TimerEvent: {}
+[16.257195] (-) TimerEvent: {}
+[16.357605] (-) TimerEvent: {}
+[16.458028] (-) TimerEvent: {}
+[16.558452] (-) TimerEvent: {}
+[16.658870] (-) TimerEvent: {}
+[16.759242] (-) TimerEvent: {}
+[16.859615] (-) TimerEvent: {}
+[16.959988] (-) TimerEvent: {}
+[17.060406] (-) TimerEvent: {}
+[17.160901] (-) TimerEvent: {}
+[17.261472] (-) TimerEvent: {}
+[17.362028] (-) TimerEvent: {}
+[17.415529] (teamp_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_bringup/build', '--no-deps', 'symlink_data'], 'cwd': '/root/teamp_nav_ws/build/teamp_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_bringup', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[17.462189] (-) TimerEvent: {}
+[17.562602] (-) TimerEvent: {}
+[17.663050] (-) TimerEvent: {}
+[17.763496] (-) TimerEvent: {}
+[17.863899] (-) TimerEvent: {}
+[17.964291] (-) TimerEvent: {}
+[18.064703] (-) TimerEvent: {}
+[18.165103] (-) TimerEvent: {}
+[18.265559] (-) TimerEvent: {}
+[18.366042] (-) TimerEvent: {}
+[18.466490] (-) TimerEvent: {}
+[18.566931] (-) TimerEvent: {}
+[18.667332] (-) TimerEvent: {}
+[18.767735] (-) TimerEvent: {}
+[18.868122] (-) TimerEvent: {}
+[18.968489] (-) TimerEvent: {}
+[19.068852] (-) TimerEvent: {}
+[19.169251] (-) TimerEvent: {}
+[19.269651] (-) TimerEvent: {}
+[19.370046] (-) TimerEvent: {}
+[19.437655] (teamp_bringup) StdoutLine: {'line': b'running develop\n'}
+[19.470199] (-) TimerEvent: {}
+[19.570588] (-) TimerEvent: {}
+[19.670992] (-) TimerEvent: {}
+[19.771415] (-) TimerEvent: {}
+[19.871822] (-) TimerEvent: {}
+[19.972228] (-) TimerEvent: {}
+[20.072667] (-) TimerEvent: {}
+[20.173119] (-) TimerEvent: {}
+[20.273530] (-) TimerEvent: {}
+[20.373955] (-) TimerEvent: {}
+[20.474463] (-) TimerEvent: {}
+[20.574991] (-) TimerEvent: {}
+[20.675464] (-) TimerEvent: {}
+[20.775894] (-) TimerEvent: {}
+[20.809615] (teamp_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[20.876034] (-) TimerEvent: {}
+[20.906787] (teamp_bringup) StdoutLine: {'line': b'creating teamp_bringup.egg-info\n'}
+[20.907759] (teamp_bringup) StdoutLine: {'line': b'writing teamp_bringup.egg-info/PKG-INFO\n'}
+[20.910867] (teamp_bringup) StdoutLine: {'line': b'writing dependency_links to teamp_bringup.egg-info/dependency_links.txt\n'}
+[20.913160] (teamp_bringup) StdoutLine: {'line': b'writing requirements to teamp_bringup.egg-info/requires.txt\n'}
+[20.914206] (teamp_bringup) StdoutLine: {'line': b'writing top-level names to teamp_bringup.egg-info/top_level.txt\n'}
+[20.915174] (teamp_bringup) StdoutLine: {'line': b"writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'\n"}
+[20.978270] (-) TimerEvent: {}
+[21.078745] (-) TimerEvent: {}
+[21.133717] (teamp_bringup) StdoutLine: {'line': b"reading manifest file 'teamp_bringup.egg-info/SOURCES.txt'\n"}
+[21.140037] (teamp_bringup) StdoutLine: {'line': b"writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'\n"}
+[21.178926] (-) TimerEvent: {}
+[21.249413] (teamp_bringup) StdoutLine: {'line': b'running build_ext\n'}
+[21.250367] (teamp_bringup) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp-bringup.egg-link (link to .)\n'}
+[21.253922] (teamp_bringup) StdoutLine: {'line': b'\n'}
+[21.254762] (teamp_bringup) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_bringup\n'}
+[21.255209] (teamp_bringup) StdoutLine: {'line': b'running symlink_data\n'}
+[21.255904] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages\n'}
+[21.256846] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/resource/teamp_bringup -> /root/teamp_nav_ws/install/teamp_bringup/share/ament_index/resource_index/packages\n'}
+[21.257882] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/package.xml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup\n'}
+[21.258575] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[21.259259] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[21.260010] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[21.260758] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz\n'}
+[21.261518] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/rviz/teamp_nav.rviz -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/rviz\n'}
+[21.262333] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[21.263262] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/config/nav2_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[21.264106] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/config/slam_toolbox_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[21.279140] (-) TimerEvent: {}
+[21.379645] (-) TimerEvent: {}
+[21.480165] (-) TimerEvent: {}
+[21.544223] (teamp_bringup) CommandEnded: {'returncode': 0}
+[21.581479] (-) TimerEvent: {}
+[21.601959] (teamp_bringup) JobEnded: {'identifier': 'teamp_bringup', 'rc': 0}
+[21.604715] (-) EventReactorShutdown: {}

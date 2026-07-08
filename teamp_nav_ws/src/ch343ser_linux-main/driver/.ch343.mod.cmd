@@ -1,0 +1,1 @@
+cmd_/root/teamp_nav_ws/src/ch343ser_linux-main/driver/ch343.mod := printf '%s\n'   ch343.o | awk '!x[$$0]++ { print("/root/teamp_nav_ws/src/ch343ser_linux-main/driver/"$$0) }' > /root/teamp_nav_ws/src/ch343ser_linux-main/driver/ch343.mod

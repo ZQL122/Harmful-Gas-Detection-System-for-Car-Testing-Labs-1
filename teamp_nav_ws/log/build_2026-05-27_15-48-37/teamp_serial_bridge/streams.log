@@ -1,0 +1,17 @@
+[4.517s] Invoking command in '/root/teamp_nav_ws/build/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build --no-deps symlink_data
+[6.412s] running develop
+[7.702s] running egg_info
+[7.796s] writing teamp_serial_bridge.egg-info/PKG-INFO
+[7.799s] writing dependency_links to teamp_serial_bridge.egg-info/dependency_links.txt
+[7.800s] writing entry points to teamp_serial_bridge.egg-info/entry_points.txt
+[7.802s] writing requirements to teamp_serial_bridge.egg-info/requires.txt
+[7.803s] writing top-level names to teamp_serial_bridge.egg-info/top_level.txt
+[8.006s] reading manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+[8.015s] writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+[8.149s] running build_ext
+[8.149s] Creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)
+[8.155s] Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge
+[8.157s] 
+[8.158s] Installed /root/teamp_nav_ws/build/teamp_serial_bridge
+[8.159s] running symlink_data
+[8.435s] Invoked command in '/root/teamp_nav_ws/build/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build --no-deps symlink_data

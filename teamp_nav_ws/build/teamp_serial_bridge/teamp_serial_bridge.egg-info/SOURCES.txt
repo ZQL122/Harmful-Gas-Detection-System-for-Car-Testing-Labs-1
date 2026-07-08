@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt
+../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/zip-safe
+resource/teamp_serial_bridge
+teamp_serial_bridge/__init__.py
+teamp_serial_bridge/protocol.py
+teamp_serial_bridge/serial_bridge_node.py

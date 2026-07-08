@@ -1,0 +1,70 @@
+[0.000000] (-) TimerEvent: {}
+[0.001412] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.003162] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.004220] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.005722] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.005998] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.006244] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.100385] (-) TimerEvent: {}
+[0.201263] (-) TimerEvent: {}
+[0.302244] (-) TimerEvent: {}
+[0.403200] (-) TimerEvent: {}
+[0.504081] (-) TimerEvent: {}
+[0.604929] (-) TimerEvent: {}
+[0.705794] (-) TimerEvent: {}
+[0.806651] (-) TimerEvent: {}
+[0.907485] (-) TimerEvent: {}
+[1.008364] (-) TimerEvent: {}
+[1.109180] (-) TimerEvent: {}
+[1.210013] (-) TimerEvent: {}
+[1.310871] (-) TimerEvent: {}
+[1.411752] (-) TimerEvent: {}
+[1.512744] (-) TimerEvent: {}
+[1.613671] (-) TimerEvent: {}
+[1.714584] (-) TimerEvent: {}
+[1.815545] (-) TimerEvent: {}
+[1.917867] (-) TimerEvent: {}
+[2.018922] (-) TimerEvent: {}
+[2.119846] (-) TimerEvent: {}
+[2.220699] (-) TimerEvent: {}
+[2.321601] (-) TimerEvent: {}
+[2.422457] (-) TimerEvent: {}
+[2.523314] (-) TimerEvent: {}
+[2.624266] (-) TimerEvent: {}
+[2.725238] (-) TimerEvent: {}
+[2.826283] (-) TimerEvent: {}
+[2.927147] (-) TimerEvent: {}
+[3.028157] (-) TimerEvent: {}
+[3.129049] (-) TimerEvent: {}
+[3.230022] (-) TimerEvent: {}
+[3.330934] (-) TimerEvent: {}
+[3.431838] (-) TimerEvent: {}
+[3.532836] (-) TimerEvent: {}
+[3.633753] (-) TimerEvent: {}
+[3.734615] (-) TimerEvent: {}
+[3.835489] (-) TimerEvent: {}
+[3.936464] (-) TimerEvent: {}
+[4.037365] (-) TimerEvent: {}
+[4.138248] (-) TimerEvent: {}
+[4.239104] (-) TimerEvent: {}
+[4.339923] (-) TimerEvent: {}
+[4.440748] (-) TimerEvent: {}
+[4.541570] (-) TimerEvent: {}
+[4.642444] (-) TimerEvent: {}
+[4.743408] (-) TimerEvent: {}
+[4.844404] (-) TimerEvent: {}
+[4.945370] (-) TimerEvent: {}
+[5.046274] (-) TimerEvent: {}
+[5.147177] (-) TimerEvent: {}
+[5.248153] (-) TimerEvent: {}
+[5.349109] (-) TimerEvent: {}
+[5.450000] (-) TimerEvent: {}
+[5.550883] (-) TimerEvent: {}
+[5.651781] (-) TimerEvent: {}
+[5.752751] (-) TimerEvent: {}
+[5.853769] (-) TimerEvent: {}
+[5.954787] (-) TimerEvent: {}
+[6.055740] (-) TimerEvent: {}
+[6.066998] (teamp_serial_bridge) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build\n    return await extension.build(additional_hooks=additional_hooks)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 142, in build\n    rc = self._undo_install(pkg, args, setup_py_data, python_lib)\n  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 268, in _undo_install\n    os.remove(line)\nPermissionError: [Errno 13] Permission denied: \'/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__pycache__/protocol.cpython-310.pyc\'\n'}
+[6.069139] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 1}
+[6.079125] (-) EventReactorShutdown: {}

@@ -1,0 +1,221 @@
+[0.000000] (-) TimerEvent: {}
+[0.000391] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.000983] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.001936] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.002633] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.003496] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.003767] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.098854] (-) TimerEvent: {}
+[0.199252] (-) TimerEvent: {}
+[0.299658] (-) TimerEvent: {}
+[0.400056] (-) TimerEvent: {}
+[0.500481] (-) TimerEvent: {}
+[0.600934] (-) TimerEvent: {}
+[0.701377] (-) TimerEvent: {}
+[0.801817] (-) TimerEvent: {}
+[0.902248] (-) TimerEvent: {}
+[1.002677] (-) TimerEvent: {}
+[1.103109] (-) TimerEvent: {}
+[1.203617] (-) TimerEvent: {}
+[1.304138] (-) TimerEvent: {}
+[1.404641] (-) TimerEvent: {}
+[1.505124] (-) TimerEvent: {}
+[1.605552] (-) TimerEvent: {}
+[1.706022] (-) TimerEvent: {}
+[1.806492] (-) TimerEvent: {}
+[1.906930] (-) TimerEvent: {}
+[2.007381] (-) TimerEvent: {}
+[2.107860] (-) TimerEvent: {}
+[2.208344] (-) TimerEvent: {}
+[2.308809] (-) TimerEvent: {}
+[2.409260] (-) TimerEvent: {}
+[2.509715] (-) TimerEvent: {}
+[2.610201] (-) TimerEvent: {}
+[2.710642] (-) TimerEvent: {}
+[2.811080] (-) TimerEvent: {}
+[2.911512] (-) TimerEvent: {}
+[3.011938] (-) TimerEvent: {}
+[3.112371] (-) TimerEvent: {}
+[3.212812] (-) TimerEvent: {}
+[3.313256] (-) TimerEvent: {}
+[3.413701] (-) TimerEvent: {}
+[3.514148] (-) TimerEvent: {}
+[3.614628] (-) TimerEvent: {}
+[3.715110] (-) TimerEvent: {}
+[3.815559] (-) TimerEvent: {}
+[3.916014] (-) TimerEvent: {}
+[4.016457] (-) TimerEvent: {}
+[4.116930] (-) TimerEvent: {}
+[4.217391] (-) TimerEvent: {}
+[4.317903] (-) TimerEvent: {}
+[4.418417] (-) TimerEvent: {}
+[4.518928] (-) TimerEvent: {}
+[4.612533] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--uninstall', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_serial_bridge/build'], 'cwd': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[4.621247] (-) TimerEvent: {}
+[4.721609] (-) TimerEvent: {}
+[4.822044] (-) TimerEvent: {}
+[4.922490] (-) TimerEvent: {}
+[5.022943] (-) TimerEvent: {}
+[5.123386] (-) TimerEvent: {}
+[5.223883] (-) TimerEvent: {}
+[5.324342] (-) TimerEvent: {}
+[5.424783] (-) TimerEvent: {}
+[5.432127] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[5.432985] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[5.433492] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.433933] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[5.434364] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[5.434793] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[5.435210] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.435621] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[5.436029] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[5.436433] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.436837] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[5.437247] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[5.437662] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.438080] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[5.438489] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[5.525240] (-) TimerEvent: {}
+[5.625687] (-) TimerEvent: {}
+[5.726106] (-) TimerEvent: {}
+[5.750408] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[5.751221] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[5.751680] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.752097] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[5.752506] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[5.752913] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[5.753329] (teamp_serial_bridge) StderrLine: {'line': b'        (Affected: teamp_serial_bridge).\n'}
+[5.753796] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.754220] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[5.754647] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[5.755064] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.755494] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[5.755925] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[5.756351] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[5.756775] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[5.757194] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[5.826262] (-) TimerEvent: {}
+[5.926646] (-) TimerEvent: {}
+[6.027064] (-) TimerEvent: {}
+[6.127485] (-) TimerEvent: {}
+[6.227861] (-) TimerEvent: {}
+[6.328239] (-) TimerEvent: {}
+[6.428665] (-) TimerEvent: {}
+[6.449064] (teamp_serial_bridge) StdoutLine: {'line': b'running develop\n'}
+[6.528881] (-) TimerEvent: {}
+[6.629372] (-) TimerEvent: {}
+[6.729811] (-) TimerEvent: {}
+[6.830255] (-) TimerEvent: {}
+[6.930688] (-) TimerEvent: {}
+[7.031133] (-) TimerEvent: {}
+[7.131574] (-) TimerEvent: {}
+[7.232025] (-) TimerEvent: {}
+[7.332513] (-) TimerEvent: {}
+[7.432959] (-) TimerEvent: {}
+[7.533457] (-) TimerEvent: {}
+[7.633991] (-) TimerEvent: {}
+[7.734402] (-) TimerEvent: {}
+[7.779070] (teamp_serial_bridge) StdoutLine: {'line': b'Removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)\n'}
+[7.834652] (-) TimerEvent: {}
+[7.935197] (-) TimerEvent: {}
+[8.035742] (-) TimerEvent: {}
+[8.055874] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[8.060679] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teamp_serial_bridge', 'build', '--build-base', '/root/teamp_nav_ws/build/teamp_serial_bridge/build', 'install', '--record', '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log', '--install-scripts', '$base/lib/teamp_serial_bridge', '--single-version-externally-managed', 'install_data', '--force'], 'cwd': '/root/teamp_nav_ws/src/teamp_serial_bridge', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 55679 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/.openclaw/workspace', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '4', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/hobot/bin/:/root/.local/lib/node-v24.9.0-linux-arm64/bin:/usr/bin:/bin:/root/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'OPENCLAW_GATEWAY_PORT': '18789', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'OPENCLAW_CLI': '1', 'PWD': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'SSH_CONNECTION': '192.168.128.100 55679 192.168.128.10 22', 'OPENCLAW_SHELL': 'exec', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'OPENCLAW_PATH_BOOTSTRAPPED': '1'}, 'shell': False}
+[8.135908] (-) TimerEvent: {}
+[8.236399] (-) TimerEvent: {}
+[8.336888] (-) TimerEvent: {}
+[8.437363] (-) TimerEvent: {}
+[8.537809] (-) TimerEvent: {}
+[8.638260] (-) TimerEvent: {}
+[8.738740] (-) TimerEvent: {}
+[8.839209] (-) TimerEvent: {}
+[8.919739] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[8.920524] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[8.920999] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[8.921416] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[8.921839] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[8.922247] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[8.922661] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[8.923079] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[8.923567] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[8.924002] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[8.924409] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[8.924865] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[8.925270] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[8.925690] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[8.926103] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[8.939382] (-) TimerEvent: {}
+[9.039817] (-) TimerEvent: {}
+[9.140247] (-) TimerEvent: {}
+[9.240221] (teamp_serial_bridge) StderrLine: {'line': b"/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[9.240898] (-) TimerEvent: {}
+[9.241023] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.241463] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.241875] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.242288] (teamp_serial_bridge) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[9.242695] (teamp_serial_bridge) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[9.243116] (teamp_serial_bridge) StderrLine: {'line': b'        (Affected: teamp_serial_bridge).\n'}
+[9.243580] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.244010] (teamp_serial_bridge) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[9.244434] (teamp_serial_bridge) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[9.244861] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.245280] (teamp_serial_bridge) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[9.245713] (teamp_serial_bridge) StderrLine: {'line': b'        ********************************************************************************\n'}
+[9.246137] (teamp_serial_bridge) StderrLine: {'line': b'\n'}
+[9.246559] (teamp_serial_bridge) StderrLine: {'line': b'!!\n'}
+[9.246986] (teamp_serial_bridge) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[9.341083] (-) TimerEvent: {}
+[9.441511] (-) TimerEvent: {}
+[9.541974] (-) TimerEvent: {}
+[9.642429] (-) TimerEvent: {}
+[9.656268] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[9.742575] (-) TimerEvent: {}
+[9.758133] (teamp_serial_bridge) StdoutLine: {'line': b'writing ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[9.761516] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[9.762811] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[9.764935] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt\n'}
+[9.766090] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt\n'}
+[9.842760] (-) TimerEvent: {}
+[9.943188] (-) TimerEvent: {}
+[9.975303] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.983286] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.984718] (teamp_serial_bridge) StdoutLine: {'line': b'running build\n'}
+[9.985216] (teamp_serial_bridge) StdoutLine: {'line': b'running build_py\n'}
+[9.986011] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.986802] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.987585] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.988341] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[9.990092] (teamp_serial_bridge) StdoutLine: {'line': b'running install\n'}
+[10.019955] (teamp_serial_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[10.043365] (-) TimerEvent: {}
+[10.122554] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.123998] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.124880] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.125332] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.127418] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/protocol.py to protocol.cpython-310.pyc\n'}
+[10.130829] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__init__.py to __init__.cpython-310.pyc\n'}
+[10.131806] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc\n'}
+[10.143551] (-) TimerEvent: {}
+[10.144687] (teamp_serial_bridge) StdoutLine: {'line': b'running install_data\n'}
+[10.146064] (teamp_serial_bridge) StdoutLine: {'line': b'copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[10.147310] (teamp_serial_bridge) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[10.148148] (teamp_serial_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.243724] (-) TimerEvent: {}
+[10.254724] (teamp_serial_bridge) StdoutLine: {'line': b'Copying ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info\n'}
+[10.259401] (teamp_serial_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[10.343911] (-) TimerEvent: {}
+[10.444363] (-) TimerEvent: {}
+[10.544836] (-) TimerEvent: {}
+[10.645293] (-) TimerEvent: {}
+[10.745701] (-) TimerEvent: {}
+[10.846133] (-) TimerEvent: {}
+[10.946581] (-) TimerEvent: {}
+[11.047038] (-) TimerEvent: {}
+[11.058406] (teamp_serial_bridge) StdoutLine: {'line': b'Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge\n'}
+[11.060421] (teamp_serial_bridge) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log'\n"}
+[11.147266] (-) TimerEvent: {}
+[11.247815] (-) TimerEvent: {}
+[11.297891] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[11.348121] (-) TimerEvent: {}
+[11.391510] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 0}
+[11.394494] (-) EventReactorShutdown: {}

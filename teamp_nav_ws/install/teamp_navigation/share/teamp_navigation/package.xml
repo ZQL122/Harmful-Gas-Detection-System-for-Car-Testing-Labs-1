@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>teamp_navigation</name>
+  <version>1.0.0</version>
+  <description>
+    [DEPRECATED] Custom Python navigation stack (A* + DWA).
+    
+    Replaced by Nav2. Keep this package as reference/fallback.
+    Launch with: rdk_nav_bringup_custom.launch.py
+  </description>
+  <maintainer email="user@rdk.local">RDK User</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+  <exec_depend>action_msgs</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

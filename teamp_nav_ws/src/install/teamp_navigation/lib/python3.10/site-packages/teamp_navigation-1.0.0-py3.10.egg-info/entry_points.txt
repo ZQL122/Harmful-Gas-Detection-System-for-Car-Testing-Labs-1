@@ -1,0 +1,2 @@
+[console_scripts]
+navigation_node = teamp_navigation.navigation_node:main

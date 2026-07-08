@@ -1,0 +1,274 @@
+[0.878s] DEBUG:colcon:Command line arguments: ['/usr/local/bin/colcon', 'build', '--packages-select', 'teamp_serial_bridge', 'teamp_bringup']
+[0.878s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['teamp_serial_bridge', 'teamp_bringup'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff9eba3970>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9eba2950>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9eba2950>>)
+[1.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.144s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.144s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.144s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/root/teamp_nav_ws'
+[1.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.147s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.147s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.147s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.252s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.252s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.253s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.253s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.254s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.255s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.255s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.256s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.256s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.257s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[1.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[1.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[1.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[1.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[1.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[1.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[1.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[1.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[1.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[1.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extension 'ignore'
+[1.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extension 'ignore_ament_install'
+[1.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extensions ['colcon_pkg']
+[1.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extension 'colcon_pkg'
+[1.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extensions ['colcon_meta']
+[1.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extension 'colcon_meta'
+[1.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extensions ['ros']
+[1.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_bringup) by extension 'ros'
+[1.287s] DEBUG:colcon.colcon_core.package_identification:Package 'src/teamp_bringup' with type 'ros.ament_python' and name 'teamp_bringup'
+[1.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extensions ['ignore', 'ignore_ament_install']
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extension 'ignore'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extension 'ignore_ament_install'
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extensions ['colcon_pkg']
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extension 'colcon_pkg'
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extensions ['colcon_meta']
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extension 'colcon_meta'
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extensions ['ros']
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_lidar_driver) by extension 'ros'
+[1.295s] DEBUG:colcon.colcon_core.package_identification:Package 'src/teamp_lidar_driver' with type 'ros.ament_python' and name 'teamp_lidar_driver'
+[1.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extensions ['ignore', 'ignore_ament_install']
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extension 'ignore'
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extension 'ignore_ament_install'
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extensions ['colcon_pkg']
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extension 'colcon_pkg'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extensions ['colcon_meta']
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extension 'colcon_meta'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extensions ['ros']
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_navigation) by extension 'ros'
+[1.302s] DEBUG:colcon.colcon_core.package_identification:Package 'src/teamp_navigation' with type 'ros.ament_python' and name 'teamp_navigation'
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extensions ['ignore', 'ignore_ament_install']
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extension 'ignore'
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extension 'ignore_ament_install'
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extensions ['colcon_pkg']
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extension 'colcon_pkg'
+[1.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extensions ['colcon_meta']
+[1.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extension 'colcon_meta'
+[1.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extensions ['ros']
+[1.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/teamp_serial_bridge) by extension 'ros'
+[1.311s] DEBUG:colcon.colcon_core.package_identification:Package 'src/teamp_serial_bridge' with type 'ros.ament_python' and name 'teamp_serial_bridge'
+[1.312s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['ignore', 'ignore_ament_install']
+[1.312s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'ignore'
+[1.313s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'ignore_ament_install'
+[1.313s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['colcon_pkg']
+[1.313s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'colcon_pkg'
+[1.314s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['colcon_meta']
+[1.314s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'colcon_meta'
+[1.314s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['ros']
+[1.315s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'ros'
+[1.315s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['cmake', 'python']
+[1.315s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'cmake'
+[1.316s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'python'
+[1.316s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extensions ['python_setup_py']
+[1.316s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware) by extension 'python_setup_py'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['ignore', 'ignore_ament_install']
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'ignore'
+[1.318s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'ignore_ament_install'
+[1.318s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['colcon_pkg']
+[1.319s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'colcon_pkg'
+[1.319s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['colcon_meta']
+[1.319s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'colcon_meta'
+[1.319s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['ros']
+[1.320s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'ros'
+[1.320s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['cmake', 'python']
+[1.320s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'cmake'
+[1.321s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'python'
+[1.321s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extensions ['python_setup_py']
+[1.321s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core) by extension 'python_setup_py'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['ignore', 'ignore_ament_install']
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'ignore'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'ignore_ament_install'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['colcon_pkg']
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'colcon_pkg'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['colcon_meta']
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'colcon_meta'
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['ros']
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'ros'
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['cmake', 'python']
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'cmake'
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'python'
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extensions ['python_setup_py']
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Inc) by extension 'python_setup_py'
+[1.326s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['ignore', 'ignore_ament_install']
+[1.326s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'ignore'
+[1.327s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'ignore_ament_install'
+[1.327s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['colcon_pkg']
+[1.327s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'colcon_pkg'
+[1.327s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['colcon_meta']
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'colcon_meta'
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['ros']
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'ros'
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['cmake', 'python']
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'cmake'
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'python'
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extensions ['python_setup_py']
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Core/Src) by extension 'python_setup_py'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['ignore', 'ignore_ament_install']
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'ignore'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'ignore_ament_install'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['colcon_pkg']
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'colcon_pkg'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['colcon_meta']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'colcon_meta'
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['ros']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'ros'
+[1.334s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['cmake', 'python']
+[1.335s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'cmake'
+[1.335s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'python'
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extensions ['python_setup_py']
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(stm32_firmware/Drivers) by extension 'python_setup_py'
+[1.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.475s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'sllidar_ros2' in 'src/sllidar_ros2'
+[1.476s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'teamp_lidar_driver' in 'src/teamp_lidar_driver'
+[1.476s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'teamp_navigation' in 'src/teamp_navigation'
+[1.479s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_args' from command line to 'None'
+[1.479s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_target' from command line to 'None'
+[1.479s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.479s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[1.480s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[1.480s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[1.480s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[1.480s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[1.480s] Level 5:colcon.colcon_core.verb:set package 'teamp_serial_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.481s] DEBUG:colcon.colcon_core.verb:Building package 'teamp_serial_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/teamp_nav_ws/build/teamp_serial_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/teamp_nav_ws/install/teamp_serial_bridge', 'merge_install': False, 'path': '/root/teamp_nav_ws/src/teamp_serial_bridge', 'symlink_install': False, 'test_result_base': None}
+[1.483s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_args' from command line to 'None'
+[1.483s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_target' from command line to 'None'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.484s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.485s] Level 5:colcon.colcon_core.verb:set package 'teamp_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.485s] DEBUG:colcon.colcon_core.verb:Building package 'teamp_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/teamp_nav_ws/build/teamp_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/teamp_nav_ws/install/teamp_bringup', 'merge_install': False, 'path': '/root/teamp_nav_ws/src/teamp_bringup', 'symlink_install': False, 'test_result_base': None}
+[1.486s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.492s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.493s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/teamp_nav_ws/src/teamp_serial_bridge' with build type 'ament_python'
+[1.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('teamp_serial_bridge', 'ament_prefix_path')
+[1.506s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.508s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/ament_prefix_path.ps1'
+[1.512s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/ament_prefix_path.dsv'
+[1.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/ament_prefix_path.sh'
+[1.521s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.521s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.009s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/teamp_nav_ws/src/teamp_serial_bridge'
+[3.011s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.011s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/teamp_nav_ws/src/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/build/teamp_serial_bridge/install.log --single-version-externally-managed install_data
+[10.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/teamp_nav_ws/src/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/build/teamp_serial_bridge/install.log --single-version-externally-managed install_data
+[10.428s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge' for CMake module files
+[10.431s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge' for CMake config files
+[10.436s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge/lib'
+[10.437s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge/bin'
+[10.437s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/pkgconfig/teamp_serial_bridge.pc'
+[10.439s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages'
+[10.440s] Level 1:colcon.colcon_core.shell:create_environment_hook('teamp_serial_bridge', 'pythonpath')
+[10.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/pythonpath.ps1'
+[10.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/pythonpath.dsv'
+[10.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/hook/pythonpath.sh'
+[10.452s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_serial_bridge/bin'
+[10.453s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(teamp_serial_bridge)
+[10.455s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/package.ps1'
+[10.466s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/package.dsv'
+[10.471s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/package.sh'
+[10.477s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/package.bash'
+[10.483s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge/package.zsh'
+[10.488s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/teamp_nav_ws/install/teamp_serial_bridge/share/colcon-core/packages/teamp_serial_bridge)
+[10.490s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/teamp_nav_ws/src/teamp_bringup' with build type 'ament_python'
+[10.491s] Level 1:colcon.colcon_core.shell:create_environment_hook('teamp_bringup', 'ament_prefix_path')
+[10.493s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/ament_prefix_path.ps1'
+[10.497s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/ament_prefix_path.dsv'
+[10.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/ament_prefix_path.sh'
+[10.503s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.504s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.154s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/teamp_nav_ws/src/teamp_bringup'
+[12.156s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.156s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/teamp_nav_ws/build/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build
+[19.643s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/teamp_nav_ws/build/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_bringup/build
+[19.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/teamp_nav_ws/src/teamp_bringup': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_bringup build --build-base /root/teamp_nav_ws/build/teamp_bringup/build install --record /root/teamp_nav_ws/build/teamp_bringup/install.log --single-version-externally-managed install_data --force
+[23.220s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup' for CMake module files
+[23.253s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup' for CMake config files
+[23.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/teamp_nav_ws/src/teamp_bringup' returned '0': AMENT_PREFIX_PATH=/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:${AMENT_PREFIX_PATH} PYTHONPATH=/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_bringup build --build-base /root/teamp_nav_ws/build/teamp_bringup/build install --record /root/teamp_nav_ws/build/teamp_bringup/install.log --single-version-externally-managed install_data --force
+[23.259s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup/lib'
+[23.260s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup/bin'
+[23.260s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup/lib/pkgconfig/teamp_bringup.pc'
+[23.262s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages'
+[23.263s] Level 1:colcon.colcon_core.shell:create_environment_hook('teamp_bringup', 'pythonpath')
+[23.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/pythonpath.ps1'
+[23.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/pythonpath.dsv'
+[23.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/hook/pythonpath.sh'
+[23.278s] Level 1:colcon.colcon_core.environment:checking '/root/teamp_nav_ws/install/teamp_bringup/bin'
+[23.278s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(teamp_bringup)
+[23.280s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/package.ps1'
+[23.285s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/package.dsv'
+[23.289s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/package.sh'
+[23.292s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/package.bash'
+[23.295s] INFO:colcon.colcon_core.shell:Creating package script '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/package.zsh'
+[23.298s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/teamp_nav_ws/install/teamp_bringup/share/colcon-core/packages/teamp_bringup)
+[23.300s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[23.301s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[23.301s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[23.303s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[23.304s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[23.306s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/teamp_nav_ws/install/local_setup.ps1'
+[23.313s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/teamp_nav_ws/install/_local_setup_util_ps1.py'
+[23.324s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/teamp_nav_ws/install/setup.ps1'
+[23.334s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/teamp_nav_ws/install/local_setup.sh'
+[23.339s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/teamp_nav_ws/install/_local_setup_util_sh.py'
+[23.344s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/teamp_nav_ws/install/setup.sh'
+[23.351s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/teamp_nav_ws/install/local_setup.bash'
+[23.355s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/teamp_nav_ws/install/setup.bash'
+[23.362s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/teamp_nav_ws/install/local_setup.zsh'
+[23.366s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/teamp_nav_ws/install/setup.zsh'

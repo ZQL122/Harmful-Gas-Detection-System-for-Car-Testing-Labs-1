@@ -1,0 +1,33 @@
+[2.342s] Invoking command in '/root/teamp_nav_ws/src/build/sllidar_ros2': /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2
+[3.957s] -- The C compiler identification is GNU 11.2.0
+[5.735s] -- The CXX compiler identification is GNU 11.2.0
+[5.802s] -- Detecting C compiler ABI info
+[6.274s] -- Detecting C compiler ABI info - done
+[6.322s] -- Check for working C compiler: /usr/bin/cc - skipped
+[6.324s] -- Detecting C compile features
+[6.329s] -- Detecting C compile features - done
+[6.356s] -- Detecting CXX compiler ABI info
+[7.007s] -- Detecting CXX compiler ABI info - done
+[7.060s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[7.062s] -- Detecting CXX compile features
+[7.064s] -- Detecting CXX compile features - done
+[7.106s] [31mCMake Error at CMakeLists.txt:34 (find_package):
+[7.107s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[7.108s]   has asked CMake to find a package configuration file provided by
+[7.108s]   "ament_cmake", but CMake did not find one.
+[7.109s] 
+[7.110s]   Could not find a package configuration file provided by "ament_cmake" with
+[7.110s]   any of the following names:
+[7.111s] 
+[7.112s]     ament_cmakeConfig.cmake
+[7.113s]     ament_cmake-config.cmake
+[7.113s] 
+[7.114s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[7.115s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[7.116s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[7.117s]   has been installed.
+[7.118s] 
+[7.119s] -- Configuring incomplete, errors occurred!
+[7.119s] See also "/root/teamp_nav_ws/src/build/sllidar_ros2/CMakeFiles/CMakeOutput.log".
+[7.120s] [0m
+[7.134s] Invoked command in '/root/teamp_nav_ws/src/build/sllidar_ros2' returned '1': /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2

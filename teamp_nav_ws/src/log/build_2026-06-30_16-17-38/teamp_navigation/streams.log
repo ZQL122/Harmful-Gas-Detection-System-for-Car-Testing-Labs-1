@@ -1,0 +1,42 @@
+[7.895s] Invoking command in '/root/teamp_nav_ws/src/teamp_navigation': PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_navigation build --build-base /root/teamp_nav_ws/src/build/teamp_navigation/build install --record /root/teamp_nav_ws/src/build/teamp_navigation/install.log --single-version-externally-managed install_data
+[9.563s] running egg_info
+[9.669s] creating ../build/teamp_navigation/teamp_navigation.egg-info
+[9.669s] writing ../build/teamp_navigation/teamp_navigation.egg-info/PKG-INFO
+[9.673s] writing dependency_links to ../build/teamp_navigation/teamp_navigation.egg-info/dependency_links.txt
+[9.674s] writing entry points to ../build/teamp_navigation/teamp_navigation.egg-info/entry_points.txt
+[9.676s] writing requirements to ../build/teamp_navigation/teamp_navigation.egg-info/requires.txt
+[9.677s] writing top-level names to ../build/teamp_navigation/teamp_navigation.egg-info/top_level.txt
+[9.678s] writing manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'
+[9.901s] reading manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'
+[9.908s] writing manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'
+[9.909s] running build
+[9.910s] running build_py
+[9.910s] creating /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.912s] copying teamp_navigation/__init__.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.913s] copying teamp_navigation/costmap.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.915s] copying teamp_navigation/global_planner.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.917s] copying teamp_navigation/local_planner.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.919s] copying teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation
+[9.923s] running install
+[9.956s] running install_lib
+[10.087s] creating /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.087s] copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/__init__.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.088s] copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/costmap.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.089s] copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/global_planner.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.090s] copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/local_planner.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.092s] copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[10.095s] byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/__init__.py to __init__.cpython-310.pyc
+[10.097s] byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/costmap.py to costmap.cpython-310.pyc
+[10.104s] byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/global_planner.py to global_planner.cpython-310.pyc
+[10.111s] byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/local_planner.py to local_planner.cpython-310.pyc
+[10.121s] byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/navigation_node.py to navigation_node.cpython-310.pyc
+[10.146s] running install_data
+[10.146s] creating /root/teamp_nav_ws/src/install/teamp_navigation/share/ament_index/resource_index/packages
+[10.147s] copying resource/teamp_navigation -> /root/teamp_nav_ws/src/install/teamp_navigation/share/ament_index/resource_index/packages
+[10.147s] copying package.xml -> /root/teamp_nav_ws/src/install/teamp_navigation/share/teamp_navigation
+[10.148s] running install_egg_info
+[10.259s] Copying ../build/teamp_navigation/teamp_navigation.egg-info to /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation-1.0.0-py3.10.egg-info
+[10.264s] running install_scripts
+[11.354s] Installing navigation_node script to /root/teamp_nav_ws/src/install/teamp_navigation/lib/teamp_navigation
+[11.359s] writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_navigation/install.log'
+[11.768s] Invoked command in '/root/teamp_nav_ws/src/teamp_navigation' returned '0': PYTHONPATH=/root/teamp_nav_ws/src/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/teamp_navigation build --build-base /root/teamp_nav_ws/src/build/teamp_navigation/build install --record /root/teamp_nav_ws/src/build/teamp_navigation/install.log --single-version-externally-managed install_data

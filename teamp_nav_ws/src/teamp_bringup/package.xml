@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>teamp_bringup</name>
+  <version>1.2.0</version>
+  <description>RDK robot bringup - Nav2 + slam_toolbox launch files, config, URDF</description>
+  <maintainer email="user@rdk.local">RDK User</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Hardware drivers -->
+  <exec_depend>teamp_serial_bridge</exec_depend>
+  <exec_depend>teamp_lidar_driver</exec_depend>
+
+  <!-- Nav2 stack -->
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>nav2_common</exec_depend>
+  <exec_depend>nav2_map_server</exec_depend>
+
+  <!-- SLAM -->
+  <exec_depend>slam_toolbox</exec_depend>
+
+  <!-- Utilities -->
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <!-- Legacy: custom A*+DWA navigation (kept as fallback) -->
+  <!-- exec_depend>teamp_navigation</exec_depend -->
+  <!-- exec_depend>sllidar_ros2</exec_depend -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

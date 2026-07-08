@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing teamp_navigation.egg-info/PKG-INFO
+writing dependency_links to teamp_navigation.egg-info/dependency_links.txt
+writing entry points to teamp_navigation.egg-info/entry_points.txt
+writing requirements to teamp_navigation.egg-info/requires.txt
+writing top-level names to teamp_navigation.egg-info/top_level.txt
+reading manifest file 'teamp_navigation.egg-info/SOURCES.txt'
+writing manifest file 'teamp_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp-navigation.egg-link (link to .)
+Installing navigation_node script to /root/teamp_nav_ws/install/teamp_navigation/lib/teamp_navigation
+
+Installed /root/teamp_nav_ws/build/teamp_navigation
+running symlink_data
+symbolically linking /root/teamp_nav_ws/build/teamp_navigation/resource/teamp_navigation -> /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages
+symbolically linking /root/teamp_nav_ws/build/teamp_navigation/package.xml -> /root/teamp_nav_ws/install/teamp_navigation/share/teamp_navigation

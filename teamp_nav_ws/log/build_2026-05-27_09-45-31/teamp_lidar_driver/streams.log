@@ -1,0 +1,19 @@
+[8.043s] Invoking command in '/root/teamp_nav_ws/build/teamp_lidar_driver': PYTHONPATH=/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_lidar_driver/build --no-deps symlink_data --force
+[10.118s] running develop
+[11.427s] running egg_info
+[11.530s] writing teamp_lidar_driver.egg-info/PKG-INFO
+[11.539s] writing dependency_links to teamp_lidar_driver.egg-info/dependency_links.txt
+[11.540s] writing entry points to teamp_lidar_driver.egg-info/entry_points.txt
+[11.542s] writing requirements to teamp_lidar_driver.egg-info/requires.txt
+[11.544s] writing top-level names to teamp_lidar_driver.egg-info/top_level.txt
+[11.759s] reading manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+[11.772s] writing manifest file 'teamp_lidar_driver.egg-info/SOURCES.txt'
+[11.887s] running build_ext
+[11.888s] Creating /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp-lidar-driver.egg-link (link to .)
+[11.893s] Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver
+[11.895s] 
+[11.896s] Installed /root/teamp_nav_ws/build/teamp_lidar_driver
+[11.896s] running symlink_data
+[11.898s] symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+[11.899s] symbolically linking /root/teamp_nav_ws/build/teamp_lidar_driver/package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver
+[12.316s] Invoked command in '/root/teamp_nav_ws/build/teamp_lidar_driver' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_lidar_driver/build --no-deps symlink_data --force

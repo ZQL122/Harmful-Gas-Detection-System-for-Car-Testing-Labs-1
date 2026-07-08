@@ -1,0 +1,99 @@
+[4.616s] Invoking command in '/root/teamp_nav_ws/build/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build
+[5.429s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[5.429s] !!
+[5.430s] 
+[5.430s]         ********************************************************************************
+[5.431s]         Usage of dash-separated 'script-dir' will not be supported in future
+[5.431s]         versions. Please use the underscore name 'script_dir' instead.
+[5.432s] 
+[5.432s]         This deprecation is overdue, please update your project and remove deprecated
+[5.432s]         calls to avoid build errors in the future.
+[5.433s] 
+[5.433s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[5.434s]         ********************************************************************************
+[5.434s] 
+[5.434s] !!
+[5.435s]   opt = self._enforce_underscore(opt, section)
+[5.747s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[5.748s] !!
+[5.748s] 
+[5.748s]         ********************************************************************************
+[5.749s]         Usage of dash-separated 'script-dir' will not be supported in future
+[5.749s]         versions. Please use the underscore name 'script_dir' instead.
+[5.750s]         (Affected: teamp_serial_bridge).
+[5.750s] 
+[5.751s]         This deprecation is overdue, please update your project and remove deprecated
+[5.751s]         calls to avoid build errors in the future.
+[5.751s] 
+[5.752s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[5.752s]         ********************************************************************************
+[5.753s] 
+[5.753s] !!
+[5.754s]   opt = self._enforce_underscore(opt, section)
+[6.446s] running develop
+[7.776s] Removing /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)
+[8.053s] Invoked command in '/root/teamp_nav_ws/build/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build
+[8.058s] Invoking command in '/root/teamp_nav_ws/src/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/build/teamp_serial_bridge/install.log --install-scripts $base/lib/teamp_serial_bridge --single-version-externally-managed install_data --force
+[8.916s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[8.917s] !!
+[8.917s] 
+[8.918s]         ********************************************************************************
+[8.918s]         Usage of dash-separated 'script-dir' will not be supported in future
+[8.919s]         versions. Please use the underscore name 'script_dir' instead.
+[8.919s] 
+[8.919s]         This deprecation is overdue, please update your project and remove deprecated
+[8.920s]         calls to avoid build errors in the future.
+[8.920s] 
+[8.921s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[8.921s]         ********************************************************************************
+[8.922s] 
+[8.922s] !!
+[8.923s]   opt = self._enforce_underscore(opt, section)
+[9.237s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[9.237s] !!
+[9.238s] 
+[9.238s]         ********************************************************************************
+[9.239s]         Usage of dash-separated 'script-dir' will not be supported in future
+[9.239s]         versions. Please use the underscore name 'script_dir' instead.
+[9.240s]         (Affected: teamp_serial_bridge).
+[9.240s] 
+[9.240s]         This deprecation is overdue, please update your project and remove deprecated
+[9.241s]         calls to avoid build errors in the future.
+[9.241s] 
+[9.242s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[9.242s]         ********************************************************************************
+[9.243s] 
+[9.243s] !!
+[9.243s]   opt = self._enforce_underscore(opt, section)
+[9.653s] running egg_info
+[9.755s] writing ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO
+[9.758s] writing dependency_links to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt
+[9.759s] writing entry points to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt
+[9.762s] writing requirements to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt
+[9.763s] writing top-level names to ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt
+[9.972s] reading manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'
+[9.981s] writing manifest file '../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'
+[9.981s] running build
+[9.982s] running build_py
+[9.983s] creating /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[9.984s] copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[9.984s] copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[9.985s] copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge
+[9.987s] running install
+[10.017s] running install_lib
+[10.120s] creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.121s] copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.121s] copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.122s] copying /root/teamp_nav_ws/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge
+[10.124s] byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/protocol.py to protocol.cpython-310.pyc
+[10.127s] byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__init__.py to __init__.cpython-310.pyc
+[10.128s] byte-compiling /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc
+[10.141s] running install_data
+[10.143s] copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages
+[10.144s] copying package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge
+[10.145s] running install_egg_info
+[10.251s] Copying ../../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info
+[10.256s] running install_scripts
+[11.055s] Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge
+[11.057s] writing list of installed files to '/root/teamp_nav_ws/build/teamp_serial_bridge/install.log'
+[11.298s] Invoked command in '/root/teamp_nav_ws/src/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_serial_bridge build --build-base /root/teamp_nav_ws/build/teamp_serial_bridge/build install --record /root/teamp_nav_ws/build/teamp_serial_bridge/install.log --install-scripts $base/lib/teamp_serial_bridge --single-version-externally-managed install_data --force

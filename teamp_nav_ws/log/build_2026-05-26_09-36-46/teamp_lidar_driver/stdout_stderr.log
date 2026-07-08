@@ -1,0 +1,92 @@
+/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+        (Affected: teamp_lidar_driver).
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+running develop
+Removing /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp-lidar-driver.egg-link (link to .)
+/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+/usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+        (Affected: teamp_lidar_driver).
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self._enforce_underscore(opt, section)
+running egg_info
+writing ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/PKG-INFO
+writing dependency_links to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/dependency_links.txt
+writing entry points to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/entry_points.txt
+writing requirements to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/requires.txt
+writing top-level names to ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/top_level.txt
+reading manifest file '../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'
+writing manifest file '../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver
+copying teamp_lidar_driver/__init__.py -> /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver
+copying teamp_lidar_driver/lidar_driver_node.py -> /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver
+running install
+running install_lib
+creating /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver
+copying /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver/__init__.py -> /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver
+copying /root/teamp_nav_ws/build/teamp_lidar_driver/build/lib/teamp_lidar_driver/lidar_driver_node.py -> /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver
+byte-compiling /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver/__init__.py to __init__.cpython-310.pyc
+byte-compiling /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver/lidar_driver_node.py to lidar_driver_node.cpython-310.pyc
+running install_data
+copying resource/teamp_lidar_driver -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/ament_index/resource_index/packages
+copying package.xml -> /root/teamp_nav_ws/install/teamp_lidar_driver/share/teamp_lidar_driver
+running install_egg_info
+Copying ../../build/teamp_lidar_driver/teamp_lidar_driver.egg-info to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver-1.0.0-py3.10.egg-info
+running install_scripts
+Installing lidar_driver_node script to /root/teamp_nav_ws/install/teamp_lidar_driver/lib/teamp_lidar_driver
+writing list of installed files to '/root/teamp_nav_ws/build/teamp_lidar_driver/install.log'

@@ -1,0 +1,9 @@
+../Core/Src/protocol.c:37:6:Protocol_Init	1
+../Core/Src/protocol.c:60:15:Check_Sum	4
+../Core/Src/protocol.c:79:7:XYZ_Target_Speed_transition	1
+../Core/Src/protocol.c:88:6:Protocol_ParseByte	7
+../Core/Src/protocol.c:136:6:Protocol_ProcessFrame	11
+../Core/Src/protocol.c:205:6:data_transition	7
+../Core/Src/protocol.c:290:6:USART3_SEND	1
+../Core/Src/protocol.c:303:6:Protocol_IncCmdLost	2
+../Core/Src/protocol.c:310:9:Protocol_IsCmdTimeout	1

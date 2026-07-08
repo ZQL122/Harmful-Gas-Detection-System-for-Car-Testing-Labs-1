@@ -1,0 +1,497 @@
+[0.000000] (-) TimerEvent: {}
+[0.000526] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.001304] (-) JobUnselected: {'identifier': 'teamp_bringup'}
+[0.002519] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.003592] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.004625] (-) JobUnselected: {'identifier': 'teamp_serial_bridge'}
+[0.004947] (lslidar_msgs) JobQueued: {'identifier': 'lslidar_msgs', 'dependencies': OrderedDict()}
+[0.005210] (lslidar_driver) JobQueued: {'identifier': 'lslidar_driver', 'dependencies': OrderedDict([('lslidar_msgs', '/root/teamp_nav_ws/install/lslidar_msgs')])}
+[0.005458] (lslidar_msgs) JobStarted: {'identifier': 'lslidar_msgs'}
+[0.050339] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'cmake'}
+[0.054544] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'build'}
+[0.059195] (lslidar_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/teamp_nav_ws/build/lslidar_msgs', '--', '-j8', '-l8'], 'cwd': '/root/teamp_nav_ws/build/lslidar_msgs', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 63047 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_driver/lib:/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/root/teamp_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '2038'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_msgs'), ('SSH_CONNECTION', '192.168.128.100 63047 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/build/teamp_bringup:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_navigation:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble')]), 'shell': False}
+[0.098666] (-) TimerEvent: {}
+[0.199140] (-) TimerEvent: {}
+[0.299650] (-) TimerEvent: {}
+[0.319646] (lslidar_msgs) StdoutLine: {'line': b'[  1%] Built target lslidar_msgs__rs\n'}
+[0.323106] (lslidar_msgs) StdoutLine: {'line': b'[  1%] Built target lslidar_msgs__cpp\n'}
+[0.345629] (lslidar_msgs) StdoutLine: {'line': b'[ 13%] Built target lslidar_msgs__rosidl_generator_c\n'}
+[0.357468] (lslidar_msgs) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_symlink_lslidar_msgs\n'}
+[0.399882] (-) TimerEvent: {}
+[0.460211] (lslidar_msgs) StdoutLine: {'line': b'[ 24%] Built target lslidar_msgs__rosidl_typesupport_c\n'}
+[0.462199] (lslidar_msgs) StdoutLine: {'line': b'[ 36%] Built target lslidar_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.467159] (lslidar_msgs) StdoutLine: {'line': b'[ 48%] Built target lslidar_msgs__rosidl_typesupport_cpp\n'}
+[0.473650] (lslidar_msgs) StdoutLine: {'line': b'[ 71%] Built target lslidar_msgs__rosidl_typesupport_introspection_c\n'}
+[0.474396] (lslidar_msgs) StdoutLine: {'line': b'[ 71%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.500073] (-) TimerEvent: {}
+[0.507665] (lslidar_msgs) StdoutLine: {'line': b'[ 82%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.598325] (lslidar_msgs) StdoutLine: {'line': b'[ 82%] Built target lslidar_msgs\n'}
+[0.600186] (-) TimerEvent: {}
+[0.691743] (lslidar_msgs) StdoutLine: {'line': b'[ 83%] Built target lslidar_msgs__py\n'}
+[0.700417] (-) TimerEvent: {}
+[0.800888] (-) TimerEvent: {}
+[0.822037] (lslidar_msgs) StdoutLine: {'line': b'[ 94%] Built target lslidar_msgs__rosidl_generator_py\n'}
+[0.901098] (-) TimerEvent: {}
+[0.923432] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_c__pyext\n'}
+[0.924184] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.924683] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[1.001277] (-) TimerEvent: {}
+[1.101725] (-) TimerEvent: {}
+[1.202175] (-) TimerEvent: {}
+[1.302632] (-) TimerEvent: {}
+[1.403097] (-) TimerEvent: {}
+[1.504123] (-) TimerEvent: {}
+[1.604596] (-) TimerEvent: {}
+[1.705042] (-) TimerEvent: {}
+[1.805493] (-) TimerEvent: {}
+[1.832878] (lslidar_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.905695] (-) TimerEvent: {}
+[1.946275] (lslidar_msgs) StdoutLine: {'line': b'writing lslidar_msgs.egg-info/PKG-INFO\n'}
+[1.948879] (lslidar_msgs) StdoutLine: {'line': b'writing dependency_links to lslidar_msgs.egg-info/dependency_links.txt\n'}
+[1.950943] (lslidar_msgs) StdoutLine: {'line': b'writing top-level names to lslidar_msgs.egg-info/top_level.txt\n'}
+[2.005873] (-) TimerEvent: {}
+[2.106342] (-) TimerEvent: {}
+[2.206798] (-) TimerEvent: {}
+[2.295036] (lslidar_msgs) StdoutLine: {'line': b"reading manifest file 'lslidar_msgs.egg-info/SOURCES.txt'\n"}
+[2.304686] (lslidar_msgs) StdoutLine: {'line': b"writing manifest file 'lslidar_msgs.egg-info/SOURCES.txt'\n"}
+[2.306941] (-) TimerEvent: {}
+[2.407379] (-) TimerEvent: {}
+[2.507953] (-) TimerEvent: {}
+[2.546438] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_lslidar_msgs_egg\n'}
+[2.602102] (lslidar_msgs) CommandEnded: {'returncode': 0}
+[2.605226] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'install'}
+[2.608055] (-) TimerEvent: {}
+[2.645370] (lslidar_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/teamp_nav_ws/build/lslidar_msgs'], 'cwd': '/root/teamp_nav_ws/build/lslidar_msgs', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 63047 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_driver/lib:/root/teamp_nav_ws/install/lslidar_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/root/teamp_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '2038'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_msgs'), ('SSH_CONNECTION', '192.168.128.100 63047 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/build/teamp_bringup:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_navigation:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble')]), 'shell': False}
+[2.686364] (lslidar_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.689757] (lslidar_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[2.690778] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/rosidl_interfaces/lslidar_msgs\n'}
+[2.694753] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__functions.h\n'}
+[2.695907] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__struct.h\n'}
+[2.697608] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__type_support.h\n'}
+[2.699234] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__functions.h\n'}
+[2.700375] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.h\n'}
+[2.701827] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.h\n'}
+[2.703602] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_information.h\n'}
+[2.705033] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.h\n'}
+[2.706151] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[2.707269] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/angle_distortion_correction.h\n'}
+[2.708335] (-) TimerEvent: {}
+[2.708721] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__functions.h\n'}
+[2.709741] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__struct.h\n'}
+[2.710756] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.h\n'}
+[2.711809] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__functions.h\n'}
+[2.712793] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__struct.h\n'}
+[2.713519] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__type_support.h\n'}
+[2.714520] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__functions.h\n'}
+[2.715482] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__struct.h\n'}
+[2.716202] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__type_support.h\n'}
+[2.717155] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__functions.h\n'}
+[2.718024] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__struct.h\n'}
+[2.718491] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__type_support.h\n'}
+[2.719564] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__functions.h\n'}
+[2.720267] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__struct.h\n'}
+[2.721227] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__type_support.h\n'}
+[2.721934] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__functions.h\n'}
+[2.722888] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__struct.h\n'}
+[2.723684] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__type_support.h\n'}
+[2.724825] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__functions.h\n'}
+[2.726082] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__struct.h\n'}
+[2.726588] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__type_support.h\n'}
+[2.727027] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__functions.h\n'}
+[2.727433] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__struct.h\n'}
+[2.727886] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__type_support.h\n'}
+[2.728291] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__functions.h\n'}
+[2.728711] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__struct.h\n'}
+[2.730075] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__type_support.h\n'}
+[2.731437] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__functions.h\n'}
+[2.733150] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__struct.h\n'}
+[2.734404] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__type_support.h\n'}
+[2.735522] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__functions.h\n'}
+[2.736653] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__struct.h\n'}
+[2.737422] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__type_support.h\n'}
+[2.737929] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/frame_rate.h\n'}
+[2.738357] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/invalid_data.h\n'}
+[2.738764] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/ip_and_port.h\n'}
+[2.739171] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_control.h\n'}
+[2.742942] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_speed.h\n'}
+[2.745693] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/power_control.h\n'}
+[2.747138] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/rfd_removal.h\n'}
+[2.749511] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/standby_mode.h\n'}
+[2.750235] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/tail_removal.h\n'}
+[2.750877] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/time_mode.h\n'}
+[2.751364] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.sh\n'}
+[2.751832] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.dsv\n'}
+[2.752319] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_fastrtps_c.h\n'}
+[2.752817] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_c.h\n'}
+[2.753838] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[2.754980] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_fastrtps_c.h\n'}
+[2.755946] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_fastrtps_c.h\n'}
+[2.756695] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_fastrtps_c.h\n'}
+[2.758041] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_fastrtps_c.h\n'}
+[2.759102] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_fastrtps_c.h\n'}
+[2.761025] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_fastrtps_c.h\n'}
+[2.762526] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_fastrtps_c.h\n'}
+[2.763789] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_fastrtps_c.h\n'}
+[2.764986] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[2.766000] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_fastrtps_c.h\n'}
+[2.766730] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[2.767762] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_introspection_c.h\n'}
+[2.768935] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_c.h\n'}
+[2.770026] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[2.771093] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_introspection_c.h\n'}
+[2.772159] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_introspection_c.h\n'}
+[2.773227] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_introspection_c.h\n'}
+[2.774012] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_introspection_c.h\n'}
+[2.775068] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_introspection_c.h\n'}
+[2.776082] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_introspection_c.h\n'}
+[2.777085] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_introspection_c.h\n'}
+[2.778168] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_introspection_c.h\n'}
+[2.779237] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_introspection_c.h\n'}
+[2.780328] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_introspection_c.h\n'}
+[2.781397] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_introspection_c.h\n'}
+[2.782472] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__builder.hpp\n'}
+[2.783237] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__struct.hpp\n'}
+[2.784236] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__traits.hpp\n'}
+[2.785229] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__type_support.hpp\n'}
+[2.786272] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__builder.hpp\n'}
+[2.787272] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.hpp\n'}
+[2.788345] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__traits.hpp\n'}
+[2.789352] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.hpp\n'}
+[2.790347] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_information.hpp\n'}
+[2.791278] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.hpp\n'}
+[2.792056] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[2.792892] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/angle_distortion_correction.hpp\n'}
+[2.793691] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__builder.hpp\n'}
+[2.794300] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__struct.hpp\n'}
+[2.794873] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__traits.hpp\n'}
+[2.795853] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.hpp\n'}
+[2.798215] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__builder.hpp\n'}
+[2.800011] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__struct.hpp\n'}
+[2.801611] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__traits.hpp\n'}
+[2.802951] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__type_support.hpp\n'}
+[2.804559] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__builder.hpp\n'}
+[2.805076] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__struct.hpp\n'}
+[2.805526] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__traits.hpp\n'}
+[2.805952] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__type_support.hpp\n'}
+[2.806789] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__builder.hpp\n'}
+[2.808128] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__struct.hpp\n'}
+[2.809245] (-) TimerEvent: {}
+[2.809663] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__traits.hpp\n'}
+[2.810473] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__type_support.hpp\n'}
+[2.811563] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__builder.hpp\n'}
+[2.812664] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__struct.hpp\n'}
+[2.814211] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__traits.hpp\n'}
+[2.815356] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__type_support.hpp\n'}
+[2.816237] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__builder.hpp\n'}
+[2.816717] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__struct.hpp\n'}
+[2.817146] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__traits.hpp\n'}
+[2.818338] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__type_support.hpp\n'}
+[2.819362] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__builder.hpp\n'}
+[2.819869] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__struct.hpp\n'}
+[2.820302] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__traits.hpp\n'}
+[2.820741] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__type_support.hpp\n'}
+[2.821143] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__builder.hpp\n'}
+[2.821543] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__struct.hpp\n'}
+[2.821939] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__traits.hpp\n'}
+[2.822342] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__type_support.hpp\n'}
+[2.822751] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__builder.hpp\n'}
+[2.823148] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__struct.hpp\n'}
+[2.823545] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__traits.hpp\n'}
+[2.824688] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__type_support.hpp\n'}
+[2.825392] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__builder.hpp\n'}
+[2.826328] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__struct.hpp\n'}
+[2.827094] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__traits.hpp\n'}
+[2.828888] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__type_support.hpp\n'}
+[2.830844] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__builder.hpp\n'}
+[2.833274] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__struct.hpp\n'}
+[2.835400] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__traits.hpp\n'}
+[2.837360] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__type_support.hpp\n'}
+[2.842557] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/frame_rate.hpp\n'}
+[2.844442] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/invalid_data.hpp\n'}
+[2.846550] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/ip_and_port.hpp\n'}
+[2.847322] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_control.hpp\n'}
+[2.849837] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_speed.hpp\n'}
+[2.851240] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/power_control.hpp\n'}
+[2.852533] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/rfd_removal.hpp\n'}
+[2.854247] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/standby_mode.hpp\n'}
+[2.854999] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/tail_removal.hpp\n'}
+[2.858146] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/time_mode.hpp\n'}
+[2.858981] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.860864] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.862472] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[2.863685] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.867379] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.871130] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.873105] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.873875] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.875154] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.876209] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.877777] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.878520] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.880074] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.882640] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.883716] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.884659] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.885628] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.887195] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.888403] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.889468] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.890438] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.891835] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.893081] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.894629] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.895627] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.896840] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.898766] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.900494] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.sh\n'}
+[2.901613] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.dsv\n'}
+[2.902948] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/PKG-INFO\n'}
+[2.904723] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/SOURCES.txt\n'}
+[2.905635] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/dependency_links.txt\n'}
+[2.907200] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/top_level.txt\n'}
+[2.908406] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/__init__.py\n'}
+[2.909360] (-) TimerEvent: {}
+[2.909870] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[2.910862] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[2.911810] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[2.912805] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/liblslidar_msgs__rosidl_generator_py.so\n'}
+[2.913749] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.915014] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.915991] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.916858] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/__init__.py\n'}
+[2.917349] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_information.py\n'}
+[2.918034] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_information_s.c\n'}
+[2.918639] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet.py\n'}
+[2.919135] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet_s.c\n'}
+[2.919584] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/__init__.py\n'}
+[2.920009] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_angle_distortion_correction.py\n'}
+[2.920423] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_angle_distortion_correction_s.c\n'}
+[2.920842] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_frame_rate.py\n'}
+[2.921374] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_frame_rate_s.c\n'}
+[2.921921] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_invalid_data.py\n'}
+[2.922407] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_invalid_data_s.c\n'}
+[2.922855] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_ip_and_port.py\n'}
+[2.923279] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_ip_and_port_s.c\n'}
+[2.923721] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_control.py\n'}
+[2.924240] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_control_s.c\n'}
+[2.924774] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_speed.py\n'}
+[2.925243] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_speed_s.c\n'}
+[2.925704] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_power_control.py\n'}
+[2.926161] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_power_control_s.c\n'}
+[2.926638] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_rfd_removal.py\n'}
+[2.927119] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_rfd_removal_s.c\n'}
+[2.927668] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_standby_mode.py\n'}
+[2.928237] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_standby_mode_s.c\n'}
+[2.928715] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_tail_removal.py\n'}
+[2.929176] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_tail_removal_s.c\n'}
+[2.929628] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_time_mode.py\n'}
+[2.930073] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_time_mode_s.c\n'}
+[2.930510] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.930946] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.931394] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[2.931940] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/rust_packages/lslidar_msgs\n'}
+[2.932439] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/Cargo.toml\n'}
+[2.932993] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/build.rs\n'}
+[2.933476] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/lib.rs\n'}
+[2.933955] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg.rs\n'}
+[2.934433] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg/rmw.rs\n'}
+[2.934966] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/srv.rs\n'}
+[2.935526] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/srv/rmw.rs\n'}
+[2.936016] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarInformation.idl\n'}
+[2.936523] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.idl\n'}
+[2.936986] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection.idl\n'}
+[2.937462] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate.idl\n'}
+[2.938059] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData.idl\n'}
+[2.938564] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort.idl\n'}
+[2.939109] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl.idl\n'}
+[2.939582] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed.idl\n'}
+[2.940100] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl.idl\n'}
+[2.940616] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval.idl\n'}
+[2.941123] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode.idl\n'}
+[2.941689] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval.idl\n'}
+[2.942227] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode.idl\n'}
+[2.942821] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarInformation.msg\n'}
+[2.943366] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.msg\n'}
+[2.943953] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection.srv\n'}
+[2.944553] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection_Request.msg\n'}
+[2.945112] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection_Response.msg\n'}
+[2.945649] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate.srv\n'}
+[2.946232] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate_Request.msg\n'}
+[2.946757] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate_Response.msg\n'}
+[2.947365] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData.srv\n'}
+[2.947986] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData_Request.msg\n'}
+[2.948579] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData_Response.msg\n'}
+[2.949585] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort.srv\n'}
+[2.950207] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort_Request.msg\n'}
+[2.950925] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort_Response.msg\n'}
+[2.951634] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl.srv\n'}
+[2.952268] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl_Request.msg\n'}
+[2.952856] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl_Response.msg\n'}
+[2.953508] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed.srv\n'}
+[2.954107] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed_Request.msg\n'}
+[2.954711] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed_Response.msg\n'}
+[2.955358] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl.srv\n'}
+[2.955914] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl_Request.msg\n'}
+[2.956457] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl_Response.msg\n'}
+[2.957110] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval.srv\n'}
+[2.957707] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval_Request.msg\n'}
+[2.958335] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval_Response.msg\n'}
+[2.958913] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode.srv\n'}
+[2.960232] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode_Request.msg\n'}
+[2.961900] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode_Response.msg\n'}
+[2.963108] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval.srv\n'}
+[2.964390] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval_Request.msg\n'}
+[2.965472] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval_Response.msg\n'}
+[2.966565] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode.srv\n'}
+[2.968229] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode_Request.msg\n'}
+[2.969274] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode_Response.msg\n'}
+[2.970233] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/package_run_dependencies/lslidar_msgs\n'}
+[2.970899] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/parent_prefix_path/lslidar_msgs\n'}
+[2.971785] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.sh\n'}
+[2.972376] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.dsv\n'}
+[2.975178] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/path.sh\n'}
+[2.976281] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/path.dsv\n'}
+[2.977229] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.bash\n'}
+[2.977868] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.sh\n'}
+[2.978431] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.zsh\n'}
+[2.978967] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.dsv\n'}
+[2.979527] (lslidar_msgs) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/package.dsv\n'}
+[2.980121] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/packages/lslidar_msgs\n'}
+[2.980762] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[2.981343] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[2.981899] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.982397] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[2.982898] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[2.983382] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[2.983928] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[2.984578] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig.cmake\n'}
+[2.985132] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig-version.cmake\n'}
+[2.985772] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/package.xml\n'}
+[2.986289] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_c.so\n'}
+[2.986771] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[2.987248] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_c.so\n'}
+[2.987847] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_c.so\n'}
+[2.988484] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[2.989103] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[2.989789] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_cpp.so\n'}
+[3.009582] (-) TimerEvent: {}
+[3.110044] (-) TimerEvent: {}
+[3.210493] (-) TimerEvent: {}
+[3.237271] (lslidar_msgs) StdoutLine: {'line': b"Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs'...\n"}
+[3.238085] (lslidar_msgs) StdoutLine: {'line': b"Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg'...\n"}
+[3.238693] (lslidar_msgs) StdoutLine: {'line': b"Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv'...\n"}
+[3.284395] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_py.so\n'}
+[3.286729] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport.cmake\n'}
+[3.289626] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.290799] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.291371] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.291878] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.292344] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.292778] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport.cmake\n'}
+[3.293189] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.293593] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cppExport.cmake\n'}
+[3.293991] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.294386] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.294779] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.295174] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.295569] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[3.295987] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.296459] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport.cmake\n'}
+[3.296901] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.300003] (lslidar_msgs) CommandEnded: {'returncode': 0}
+[3.310712] (-) TimerEvent: {}
+[3.411646] (-) TimerEvent: {}
+[3.461187] (lslidar_msgs) JobEnded: {'identifier': 'lslidar_msgs', 'rc': 0}
+[3.467599] (lslidar_driver) JobStarted: {'identifier': 'lslidar_driver'}
+[3.503130] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'cmake'}
+[3.509518] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'build'}
+[3.512746] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/teamp_nav_ws/build/lslidar_driver', '--', '-j8', '-l8'], 'cwd': '/root/teamp_nav_ws/build/lslidar_driver', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 63047 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_msgs/lib:/root/teamp_nav_ws/install/lslidar_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/root/teamp_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '2038'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_driver'), ('SSH_CONNECTION', '192.168.128.100 63047 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/build/teamp_bringup:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_navigation:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble')]), 'shell': False}
+[3.518727] (-) TimerEvent: {}
+[3.619120] (-) TimerEvent: {}
+[3.719670] (-) TimerEvent: {}
+[3.820764] (-) TimerEvent: {}
+[3.921324] (-) TimerEvent: {}
+[3.947759] (lslidar_driver) StdoutLine: {'line': b'[ 81%] Built target lslidar_driver\n'}
+[4.021525] (-) TimerEvent: {}
+[4.122040] (-) TimerEvent: {}
+[4.135796] (lslidar_driver) StdoutLine: {'line': b'[100%] Built target lslidar_driver_node\n'}
+[4.190986] (lslidar_driver) CommandEnded: {'returncode': 0}
+[4.193649] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'install'}
+[4.198570] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/teamp_nav_ws/build/lslidar_driver'], 'cwd': '/root/teamp_nav_ws/build/lslidar_driver', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.128.100 63047 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/teamp_nav_ws/install/lslidar_msgs/lib:/root/teamp_nav_ws/install/lslidar_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('PS1', ''), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/root/teamp_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '2038'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/build/lslidar_driver'), ('SSH_CONNECTION', '192.168.128.100 63047 192.168.128.10 22'), ('PYTHONPATH', '/root/teamp_nav_ws/build/teamp_bringup:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_navigation:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/teamp_nav_ws/install/lslidar_msgs:/root/teamp_nav_ws/install/sllidar_ros2:/root/teamp_nav_ws/install/lslidar_driver:/root/teamp_nav_ws/install/teamp_bringup:/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_navigation:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/ros/humble')]), 'shell': False}
+[4.222267] (-) TimerEvent: {}
+[4.233051] (lslidar_driver) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[4.235014] (lslidar_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.236190] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/liblslidar_driver.a\n'}
+[4.237326] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node\n'}
+[4.239531] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/ThreadPool.h\n'}
+[4.240970] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/data_acquisition_strategy.hpp\n'}
+[4.241945] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/input.hpp\n'}
+[4.242894] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lsiosr.hpp\n'}
+[4.244394] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ch_driver.hpp\n'}
+[4.245433] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_cx_driver.hpp\n'}
+[4.246152] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_device_info.hpp\n'}
+[4.246607] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_driver.hpp\n'}
+[4.247030] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_log.hpp\n'}
+[4.247586] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_ls_driver.hpp\n'}
+[4.249010] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_pointcloud.hpp\n'}
+[4.250048] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_services.hpp\n'}
+[4.251095] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/lslidar_x10_driver.hpp\n'}
+[4.252086] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/include/lslidar_driver/pointcloud_transform.hpp\n'}
+[4.253074] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/filter_angle.yaml\n'}
+[4.254030] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ch.yaml\n'}
+[4.254964] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx.yaml\n'}
+[4.255646] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_left.yaml\n'}
+[4.256066] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_cx_right.yaml\n'}
+[4.256496] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_ls.yaml\n'}
+[4.257605] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_net.yaml\n'}
+[4.259028] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10_uart.yaml\n'}
+[4.259508] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_net.yaml\n'}
+[4.259931] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_m10p_uart.yaml\n'}
+[4.260927] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_net.yaml\n'}
+[4.261649] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10_uart.yaml\n'}
+[4.262598] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_net.yaml\n'}
+[4.263547] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_n10p_uart.yaml\n'}
+[4.264504] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/lslidar_x10.yaml\n'}
+[4.265449] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/config/network_setup.yaml\n'}
+[4.266374] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ch.rviz\n'}
+[4.266807] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_cx.rviz\n'}
+[4.267489] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_ls.rviz\n'}
+[4.268294] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/rviz/lslidar_x10.rviz\n'}
+[4.269085] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ch_launch.py\n'}
+[4.269775] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_cx_launch.py\n'}
+[4.270219] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_double_launch.py\n'}
+[4.270919] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_ls_launch.py\n'}
+[4.271606] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lslidar_x10_launch.py\n'}
+[4.272312] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_net_launch.py\n'}
+[4.273008] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10_uart_launch.py\n'}
+[4.273705] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_net_launch.py\n'}
+[4.274403] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_uart_launch.py\n'}
+[4.275096] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_launch.py\n'}
+[4.275810] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10_net_launch.py\n'}
+[4.276508] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_launch.py\n'}
+[4.276932] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_net_launch.py\n'}
+[4.277328] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.sh\n'}
+[4.277803] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/library_path.dsv\n'}
+[4.278222] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/package_run_dependencies/lslidar_driver\n'}
+[4.278619] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/parent_prefix_path/lslidar_driver\n'}
+[4.279013] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.sh\n'}
+[4.279406] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.dsv\n'}
+[4.279800] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.sh\n'}
+[4.280201] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/environment/path.dsv\n'}
+[4.280592] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.bash\n'}
+[4.280983] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.sh\n'}
+[4.281373] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.zsh\n'}
+[4.281806] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/local_setup.dsv\n'}
+[4.282199] (lslidar_driver) StdoutLine: {'line': b'-- Symlinking: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.dsv\n'}
+[4.316194] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/ament_index/resource_index/packages/lslidar_driver\n'}
+[4.317433] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.317991] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.318919] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.319666] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig.cmake\n'}
+[4.320373] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig-version.cmake\n'}
+[4.321052] (lslidar_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_driver/share/lslidar_driver/package.xml\n'}
+[4.322335] (-) TimerEvent: {}
+[4.328198] (lslidar_driver) CommandEnded: {'returncode': 0}
+[4.422183] (lslidar_driver) JobEnded: {'identifier': 'lslidar_driver', 'rc': 0}
+[4.424672] (-) TimerEvent: {}
+[4.424822] (-) EventReactorShutdown: {}

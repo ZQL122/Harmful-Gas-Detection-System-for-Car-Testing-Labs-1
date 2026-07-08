@@ -1,0 +1,546 @@
+[0.040s] Invoking command in '/root/teamp_nav_ws/build/lslidar_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_msgs
+[0.349s] -- The C compiler identification is GNU 11.2.0
+[0.678s] -- The CXX compiler identification is GNU 11.2.0
+[0.709s] -- Detecting C compiler ABI info
+[1.065s] -- Detecting C compiler ABI info - done
+[1.122s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.123s] -- Detecting C compile features
+[1.125s] -- Detecting C compile features - done
+[1.141s] -- Detecting CXX compiler ABI info
+[1.548s] -- Detecting CXX compiler ABI info - done
+[1.637s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.638s] -- Detecting CXX compile features
+[1.641s] -- Detecting CXX compile features - done
+[1.653s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.947s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.366s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.509s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[4.524s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.555s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.751s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.970s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[7.370s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[8.615s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.199s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.355s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[10.365s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[10.548s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[10.548s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[10.549s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[10.549s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[10.682s] -- Found PythonExtra: .so  
+[11.412s] -- Configuring done
+[11.691s] -- Generating done
+[11.758s] -- Build files have been written to: /root/teamp_nav_ws/build/lslidar_msgs
+[11.802s] Invoked command in '/root/teamp_nav_ws/build/lslidar_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/lslidar_ros2/lslidar_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/install/lslidar_msgs
+[11.829s] Invoking command in '/root/teamp_nav_ws/build/lslidar_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/build/lslidar_msgs -- -j8 -l8
+[12.051s] [  1%] Generating C code for ROS interfaces
+[12.096s] [  2%] Generating Rust code for ROS interfaces
+[12.099s] [  2%] Generating C++ code for ROS interfaces
+[12.150s] [  2%] Built target ament_cmake_python_symlink_lslidar_msgs
+[13.573s] running egg_info
+[13.681s] creating lslidar_msgs.egg-info
+[13.681s] writing lslidar_msgs.egg-info/PKG-INFO
+[13.684s] writing dependency_links to lslidar_msgs.egg-info/dependency_links.txt
+[13.686s] writing top-level names to lslidar_msgs.egg-info/top_level.txt
+[13.686s] writing manifest file 'lslidar_msgs.egg-info/SOURCES.txt'
+[14.011s] reading manifest file 'lslidar_msgs.egg-info/SOURCES.txt'
+[14.017s] writing manifest file 'lslidar_msgs.egg-info/SOURCES.txt'
+[14.251s] [  2%] Built target ament_cmake_python_build_lslidar_msgs_egg
+[16.301s] [  2%] Built target lslidar_msgs__rs
+[21.841s] [  2%] Built target lslidar_msgs__cpp
+[21.890s] [  4%] Generating C++ type support dispatch for ROS interfaces
+[21.890s] [  4%] Generating C++ introspection for ROS interfaces
+[21.891s] [  5%] Generating C++ type support for eProsima Fast-RTPS
+[21.959s] [  7%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/frame_rate__functions.c.o
+[21.961s] [  6%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_information__functions.c.o
+[21.961s] [  8%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_packet__functions.c.o
+[21.962s] [  8%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/angle_distortion_correction__functions.c.o
+[21.964s] [  9%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/invalid_data__functions.c.o
+[22.306s] [ 10%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/ip_and_port__functions.c.o
+[22.335s] [ 10%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/motor_control__functions.c.o
+[22.356s] [ 11%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/motor_speed__functions.c.o
+[22.362s] [ 12%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/power_control__functions.c.o
+[22.377s] [ 13%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/rfd_removal__functions.c.o
+[22.671s] [ 13%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/standby_mode__functions.c.o
+[22.694s] [ 15%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/time_mode__functions.c.o
+[22.695s] [ 15%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/srv/detail/tail_removal__functions.c.o
+[23.025s] [ 16%] Linking C shared library liblslidar_msgs__rosidl_generator_c.so
+[23.248s] [ 16%] Built target lslidar_msgs__rosidl_generator_c
+[23.293s] [ 17%] Generating C type support dispatch for ROS interfaces
+[23.294s] [ 19%] Generating C introspection for ROS interfaces
+[23.295s] [ 19%] Generating C type support for eProsima Fast-RTPS
+[27.714s] [ 19%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_packet__type_support.cpp.o
+[27.715s] [ 20%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/angle_distortion_correction__type_support.cpp.o
+[27.725s] [ 21%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_information__type_support.cpp.o
+[29.435s] [ 21%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_information__type_support.cpp.o
+[29.624s] [ 22%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_packet__type_support.cpp.o
+[29.684s] [ 23%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/angle_distortion_correction__type_support.cpp.o
+[29.846s] [ 24%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/frame_rate__type_support.cpp.o
+[29.874s] [ 24%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/invalid_data__type_support.cpp.o
+[29.900s] [ 25%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/frame_rate__type_support.cpp.o
+[29.916s] [ 26%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_information__type_support.cpp.o
+[29.982s] [ 26%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_packet__type_support.cpp.o
+[30.029s] [ 27%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.cpp.o
+[30.045s] [ 28%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/ip_and_port__type_support.cpp.o
+[30.227s] [ 29%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/motor_control__type_support.cpp.o
+[30.405s] [ 30%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/motor_speed__type_support.cpp.o
+[30.623s] [ 31%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/power_control__type_support.cpp.o
+[30.804s] [ 31%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/rfd_removal__type_support.cpp.o
+[30.990s] [ 32%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/standby_mode__type_support.cpp.o
+[31.178s] [ 33%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/tail_removal__type_support.cpp.o
+[31.431s] [ 34%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/srv/time_mode__type_support.cpp.o
+[31.542s] [ 35%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_information__type_support.cpp.o
+[31.664s] [ 35%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_c.so
+[31.825s] [ 35%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_information__type_support.c.o
+[31.914s] [ 35%] Built target lslidar_msgs__rosidl_typesupport_c
+[31.988s] [ 36%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/invalid_data__type_support.cpp.o
+[32.071s] [ 36%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_packet__type_support.cpp.o
+[32.133s] [ 37%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_packet__type_support.c.o
+[32.359s] [ 38%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.c.o
+[32.581s] [ 39%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/frame_rate__type_support.c.o
+[32.723s] [ 39%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_information__type_support_c.cpp.o
+[32.786s] [ 39%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/invalid_data__type_support.c.o
+[32.822s] [ 40%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_packet__type_support_c.cpp.o
+[32.859s] [ 41%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/frame_rate__type_support.cpp.o
+[33.000s] [ 42%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/invalid_data__type_support.cpp.o
+[33.001s] [ 43%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/ip_and_port__type_support.c.o
+[33.209s] [ 44%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/motor_control__type_support.c.o
+[33.414s] [ 45%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/motor_speed__type_support.c.o
+[33.622s] [ 46%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/power_control__type_support.c.o
+[33.831s] [ 46%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/rfd_removal__type_support.c.o
+[34.015s] [ 46%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/ip_and_port__type_support.cpp.o
+[34.050s] [ 47%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/standby_mode__type_support.c.o
+[34.277s] [ 48%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/tail_removal__type_support.c.o
+[34.506s] [ 49%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/srv/detail/time_mode__type_support.c.o
+[34.728s] [ 49%] Linking C shared library liblslidar_msgs__rosidl_typesupport_introspection_c.so
+[34.874s] [ 50%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/angle_distortion_correction__type_support.cpp.o
+[34.915s] [ 50%] Built target lslidar_msgs__rosidl_typesupport_introspection_c
+[34.955s] [ 51%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/motor_control__type_support.cpp.o
+[35.133s] [ 52%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/motor_speed__type_support.cpp.o
+[35.182s] [ 53%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/angle_distortion_correction__type_support_c.cpp.o
+[35.246s] [ 54%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/frame_rate__type_support_c.cpp.o
+[35.854s] [ 54%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/ip_and_port__type_support.cpp.o
+[35.855s] [ 54%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/invalid_data__type_support_c.cpp.o
+[36.017s] [ 55%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/power_control__type_support.cpp.o
+[36.945s] [ 56%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/rfd_removal__type_support.cpp.o
+[37.191s] [ 56%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/standby_mode__type_support.cpp.o
+[37.669s] [ 57%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/ip_and_port__type_support_c.cpp.o
+[37.698s] [ 58%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/motor_control__type_support_c.cpp.o
+[37.929s] [ 59%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/tail_removal__type_support.cpp.o
+[38.031s] [ 60%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/frame_rate__type_support.cpp.o
+[38.310s] [ 61%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/srv/time_mode__type_support.cpp.o
+[38.843s] [ 62%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/motor_control__type_support.cpp.o
+[38.962s] [ 63%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/motor_speed__type_support.cpp.o
+[39.158s] [ 64%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/power_control__type_support.cpp.o
+[39.742s] [ 65%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/rfd_removal__type_support.cpp.o
+[40.166s] [ 66%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/motor_speed__type_support_c.cpp.o
+[40.262s] [ 67%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_cpp.so
+[40.416s] [ 68%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/power_control__type_support_c.cpp.o
+[40.530s] [ 68%] Built target lslidar_msgs__rosidl_typesupport_cpp
+[40.591s] [ 69%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/invalid_data__type_support.cpp.o
+[41.292s] [ 69%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/rfd_removal__type_support_c.cpp.o
+[41.770s] [ 70%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/standby_mode__type_support_c.cpp.o
+[42.080s] [ 70%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/standby_mode__type_support.cpp.o
+[42.294s] [ 71%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/tail_removal__type_support_c.cpp.o
+[42.844s] [ 72%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/srv/detail/time_mode__type_support_c.cpp.o
+[42.845s] [ 72%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/ip_and_port__type_support.cpp.o
+[43.266s] [ 73%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/motor_control__type_support.cpp.o
+[43.560s] [ 74%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/tail_removal__type_support.cpp.o
+[43.988s] [ 75%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/srv/detail/time_mode__type_support.cpp.o
+[44.364s] [ 76%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/motor_speed__type_support.cpp.o
+[44.819s] [ 77%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/power_control__type_support.cpp.o
+[45.100s] [ 78%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/rfd_removal__type_support.cpp.o
+[45.389s] [ 78%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_fastrtps_c.so
+[45.980s] [ 78%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c
+[46.026s] [ 78%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/standby_mode__type_support.cpp.o
+[46.041s] [ 79%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/tail_removal__type_support.cpp.o
+[46.363s] [ 80%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/srv/detail/dds_fastrtps/time_mode__type_support.cpp.o
+[46.981s] [ 81%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_introspection_cpp.so
+[47.520s] [ 81%] Built target lslidar_msgs__rosidl_typesupport_introspection_cpp
+[49.069s] [ 82%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so
+[49.595s] [ 82%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_cpp
+[49.698s] [ 82%] Built target lslidar_msgs
+[49.797s] [ 83%] Generating Python code for ROS interfaces
+[66.660s] [ 83%] Built target lslidar_msgs__py
+[66.760s] [ 84%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_information_s.c.o
+[66.772s] [ 84%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_ip_and_port_s.c.o
+[66.776s] [ 85%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_invalid_data_s.c.o
+[66.778s] [ 86%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_motor_speed_s.c.o
+[66.782s] [ 87%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_frame_rate_s.c.o
+[66.785s] [ 87%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_packet_s.c.o
+[66.787s] [ 88%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_angle_distortion_correction_s.c.o
+[66.804s] [ 89%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_motor_control_s.c.o
+[67.854s] [ 90%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_power_control_s.c.o
+[67.861s] [ 91%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_rfd_removal_s.c.o
+[67.864s] [ 92%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_tail_removal_s.c.o
+[67.865s] [ 92%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_standby_mode_s.c.o
+[67.867s] [ 93%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/srv/_time_mode_s.c.o
+[68.506s] [ 94%] Linking C shared library rosidl_generator_py/lslidar_msgs/liblslidar_msgs__rosidl_generator_py.so
+[68.773s] [ 94%] Built target lslidar_msgs__rosidl_generator_py
+[68.868s] [ 96%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[68.869s] [ 96%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[68.869s] [ 97%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_c.c.o
+[69.952s] [ 98%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[69.953s] [100%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[69.954s] [100%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[70.179s] [100%] Built target lslidar_msgs__rosidl_typesupport_c__pyext
+[70.184s] [100%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c__pyext
+[70.185s] [100%] Built target lslidar_msgs__rosidl_typesupport_introspection_c__pyext
+[70.256s] Invoked command in '/root/teamp_nav_ws/build/lslidar_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/build/lslidar_msgs -- -j8 -l8
+[70.313s] Invoking command in '/root/teamp_nav_ws/build/lslidar_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/build/lslidar_msgs
+[70.355s] -- Install configuration: ""
+[70.358s] -- Execute custom install script
+[70.359s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/rosidl_interfaces/lslidar_msgs
+[70.403s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__functions.h
+[70.445s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__struct.h
+[70.493s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__type_support.h
+[70.543s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__functions.h
+[70.589s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.h
+[70.626s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.h
+[70.666s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_information.h
+[70.707s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.h
+[70.756s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_c__visibility_control.h
+[70.801s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/angle_distortion_correction.h
+[70.843s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__functions.h
+[70.882s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__struct.h
+[70.920s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.h
+[70.958s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__functions.h
+[70.995s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__struct.h
+[71.032s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__type_support.h
+[71.076s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__functions.h
+[71.122s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__struct.h
+[71.165s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__type_support.h
+[71.205s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__functions.h
+[71.247s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__struct.h
+[71.288s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__type_support.h
+[71.329s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__functions.h
+[71.369s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__struct.h
+[71.410s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__type_support.h
+[71.449s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__functions.h
+[71.490s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__struct.h
+[71.529s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__type_support.h
+[71.569s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__functions.h
+[71.608s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__struct.h
+[71.646s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__type_support.h
+[71.690s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__functions.h
+[71.737s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__struct.h
+[71.786s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__type_support.h
+[71.836s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__functions.h
+[71.886s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__struct.h
+[71.935s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__type_support.h
+[71.985s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__functions.h
+[72.036s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__struct.h
+[72.086s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__type_support.h
+[72.132s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__functions.h
+[72.172s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__struct.h
+[72.213s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__type_support.h
+[72.264s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/frame_rate.h
+[72.313s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/invalid_data.h
+[72.363s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/ip_and_port.h
+[72.412s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_control.h
+[72.462s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_speed.h
+[72.511s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/power_control.h
+[72.550s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/rfd_removal.h
+[72.590s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/standby_mode.h
+[72.630s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/tail_removal.h
+[72.670s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/time_mode.h
+[72.718s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.sh
+[72.766s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.dsv
+[72.826s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_fastrtps_c.h
+[72.873s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_c.h
+[72.923s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[72.975s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_fastrtps_c.h
+[73.024s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_fastrtps_c.h
+[73.076s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_fastrtps_c.h
+[73.125s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_fastrtps_c.h
+[73.171s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_fastrtps_c.h
+[73.213s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_fastrtps_c.h
+[73.262s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_fastrtps_c.h
+[73.314s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_fastrtps_c.h
+[73.364s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_fastrtps_c.h
+[73.415s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_fastrtps_c.h
+[73.466s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_fastrtps_c.h
+[73.522s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_introspection_c.h
+[73.568s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_c.h
+[73.616s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[73.666s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_introspection_c.h
+[73.716s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_introspection_c.h
+[73.767s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_introspection_c.h
+[73.817s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_introspection_c.h
+[73.867s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_introspection_c.h
+[73.916s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_introspection_c.h
+[73.966s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_introspection_c.h
+[74.016s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_introspection_c.h
+[74.066s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_introspection_c.h
+[74.116s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_introspection_c.h
+[74.167s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_introspection_c.h
+[74.214s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__builder.hpp
+[74.256s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__struct.hpp
+[74.307s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__traits.hpp
+[74.355s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__type_support.hpp
+[74.406s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__builder.hpp
+[74.455s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.hpp
+[74.504s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__traits.hpp
+[74.553s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.hpp
+[74.602s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_information.hpp
+[74.652s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.hpp
+[74.702s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[74.753s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/angle_distortion_correction.hpp
+[74.802s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__builder.hpp
+[74.855s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__struct.hpp
+[74.905s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__traits.hpp
+[74.954s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__type_support.hpp
+[75.002s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__builder.hpp
+[75.054s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__struct.hpp
+[75.102s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__traits.hpp
+[75.152s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__type_support.hpp
+[75.198s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__builder.hpp
+[75.239s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__struct.hpp
+[75.287s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__traits.hpp
+[75.335s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__type_support.hpp
+[75.385s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__builder.hpp
+[75.432s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__struct.hpp
+[75.481s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__traits.hpp
+[75.528s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__type_support.hpp
+[75.566s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__builder.hpp
+[75.606s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__struct.hpp
+[75.646s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__traits.hpp
+[75.688s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__type_support.hpp
+[75.736s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__builder.hpp
+[75.781s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__struct.hpp
+[75.820s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__traits.hpp
+[75.860s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__type_support.hpp
+[75.899s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__builder.hpp
+[75.940s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__struct.hpp
+[75.986s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__traits.hpp
+[76.033s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__type_support.hpp
+[76.079s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__builder.hpp
+[76.120s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__struct.hpp
+[76.158s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__traits.hpp
+[76.196s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__type_support.hpp
+[76.235s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__builder.hpp
+[76.273s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__struct.hpp
+[76.313s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__traits.hpp
+[76.357s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__type_support.hpp
+[76.406s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__builder.hpp
+[76.449s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__struct.hpp
+[76.491s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__traits.hpp
+[76.534s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__type_support.hpp
+[76.574s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__builder.hpp
+[76.613s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__struct.hpp
+[76.653s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__traits.hpp
+[76.695s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__type_support.hpp
+[76.736s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/frame_rate.hpp
+[76.775s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/invalid_data.hpp
+[76.813s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/ip_and_port.hpp
+[76.852s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_control.hpp
+[76.889s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/motor_speed.hpp
+[76.929s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/power_control.hpp
+[76.974s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/rfd_removal.hpp
+[77.023s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/standby_mode.hpp
+[77.075s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/tail_removal.hpp
+[77.127s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/time_mode.hpp
+[77.192s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_fastrtps_cpp.hpp
+[77.235s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_cpp.hpp
+[77.274s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[77.318s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_fastrtps_cpp.hpp
+[77.393s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_fastrtps_cpp.hpp
+[77.441s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_fastrtps_cpp.hpp
+[77.493s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_fastrtps_cpp.hpp
+[77.539s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_fastrtps_cpp.hpp
+[77.576s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_fastrtps_cpp.hpp
+[77.619s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_fastrtps_cpp.hpp
+[77.671s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_fastrtps_cpp.hpp
+[77.721s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[77.775s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_fastrtps_cpp.hpp
+[77.824s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[77.883s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_information__rosidl_typesupport_introspection_cpp.hpp
+[77.933s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_cpp.hpp
+[77.982s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/angle_distortion_correction__rosidl_typesupport_introspection_cpp.hpp
+[78.035s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/frame_rate__rosidl_typesupport_introspection_cpp.hpp
+[78.086s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/invalid_data__rosidl_typesupport_introspection_cpp.hpp
+[78.136s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/ip_and_port__rosidl_typesupport_introspection_cpp.hpp
+[78.185s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_control__rosidl_typesupport_introspection_cpp.hpp
+[78.235s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/motor_speed__rosidl_typesupport_introspection_cpp.hpp
+[78.281s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/power_control__rosidl_typesupport_introspection_cpp.hpp
+[78.322s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/rfd_removal__rosidl_typesupport_introspection_cpp.hpp
+[78.374s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/standby_mode__rosidl_typesupport_introspection_cpp.hpp
+[78.425s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/tail_removal__rosidl_typesupport_introspection_cpp.hpp
+[78.476s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/srv/detail/time_mode__rosidl_typesupport_introspection_cpp.hpp
+[78.523s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.sh
+[78.561s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.dsv
+[78.603s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/PKG-INFO
+[78.640s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/SOURCES.txt
+[78.681s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/dependency_links.txt
+[78.730s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-5.1.1-py3.10.egg-info/top_level.txt
+[78.796s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/__init__.py
+[78.843s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_c.c
+[78.894s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[78.944s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[78.994s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/liblslidar_msgs__rosidl_generator_py.so
+[79.044s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[79.094s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[79.144s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[79.193s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/__init__.py
+[79.242s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_information.py
+[79.290s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_information_s.c
+[79.331s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet.py
+[79.381s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet_s.c
+[79.433s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/__init__.py
+[79.482s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_angle_distortion_correction.py
+[79.534s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_angle_distortion_correction_s.c
+[79.582s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_frame_rate.py
+[79.634s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_frame_rate_s.c
+[79.685s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_invalid_data.py
+[79.736s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_invalid_data_s.c
+[79.785s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_ip_and_port.py
+[79.837s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_ip_and_port_s.c
+[79.886s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_control.py
+[79.936s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_control_s.c
+[79.986s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_speed.py
+[80.037s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_speed_s.c
+[80.087s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_power_control.py
+[80.136s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_power_control_s.c
+[80.185s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_rfd_removal.py
+[80.235s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_rfd_removal_s.c
+[80.286s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_standby_mode.py
+[80.328s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_standby_mode_s.c
+[80.372s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_tail_removal.py
+[80.422s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_tail_removal_s.c
+[80.473s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_time_mode.py
+[80.522s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_time_mode_s.c
+[80.578s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[80.581s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[80.582s] -- Up-to-date symlink: /root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[80.583s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/rust_packages/lslidar_msgs
+[80.632s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/Cargo.toml
+[80.684s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/build.rs
+[80.736s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/lib.rs
+[80.785s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg.rs
+[80.831s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg/rmw.rs
+[80.871s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/srv.rs
+[80.911s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/rust/src/srv/rmw.rs
+[80.953s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarInformation.idl
+[80.996s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.idl
+[81.044s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection.idl
+[81.090s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate.idl
+[81.131s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData.idl
+[81.169s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort.idl
+[81.208s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl.idl
+[81.246s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed.idl
+[81.283s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl.idl
+[81.323s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval.idl
+[81.365s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode.idl
+[81.416s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval.idl
+[81.461s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode.idl
+[81.502s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarInformation.msg
+[81.547s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.msg
+[81.591s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection.srv
+[81.632s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection_Request.msg
+[81.673s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/AngleDistortionCorrection_Response.msg
+[81.715s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate.srv
+[81.755s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate_Request.msg
+[81.794s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/FrameRate_Response.msg
+[81.835s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData.srv
+[81.883s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData_Request.msg
+[81.934s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/InvalidData_Response.msg
+[81.987s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort.srv
+[82.037s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort_Request.msg
+[82.087s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/IpAndPort_Response.msg
+[82.136s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl.srv
+[82.186s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl_Request.msg
+[82.237s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorControl_Response.msg
+[82.284s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed.srv
+[82.334s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed_Request.msg
+[82.377s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/MotorSpeed_Response.msg
+[82.425s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl.srv
+[82.475s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl_Request.msg
+[82.527s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/PowerControl_Response.msg
+[82.577s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval.srv
+[82.627s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval_Request.msg
+[82.678s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/RfdRemoval_Response.msg
+[82.726s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode.srv
+[82.777s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode_Request.msg
+[82.827s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/StandbyMode_Response.msg
+[82.878s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval.srv
+[82.927s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval_Request.msg
+[82.979s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TailRemoval_Response.msg
+[83.028s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode.srv
+[83.078s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode_Request.msg
+[83.128s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/srv/TimeMode_Response.msg
+[83.179s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/package_run_dependencies/lslidar_msgs
+[83.230s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/parent_prefix_path/lslidar_msgs
+[83.279s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.sh
+[83.327s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.dsv
+[83.373s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/path.sh
+[83.417s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/environment/path.dsv
+[83.470s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.bash
+[83.518s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.sh
+[83.568s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.zsh
+[83.618s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/local_setup.dsv
+[83.667s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/package.dsv
+[83.719s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/ament_index/resource_index/packages/lslidar_msgs
+[83.768s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake-extras.cmake
+[83.817s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[83.866s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[83.915s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[83.965s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[84.017s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[84.068s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[84.116s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig.cmake
+[84.166s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig-version.cmake
+[84.217s] -- Symlinking: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/package.xml
+[84.267s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_c.so
+[84.276s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_c.so" to ""
+[84.278s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_c.so
+[84.285s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[84.287s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_c.so
+[84.293s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_c.so" to ""
+[84.294s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_c.so
+[84.297s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_c.so" to ""
+[84.298s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so
+[84.303s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[84.304s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_cpp.so
+[84.308s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[84.309s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_cpp.so
+[84.312s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_cpp.so" to ""
+[84.648s] Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs'...
+[84.649s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/__init__.py'...
+[84.649s] Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg'...
+[84.649s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/__init__.py'...
+[84.650s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_information.py'...
+[84.650s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet.py'...
+[84.651s] Listing '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv'...
+[84.651s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/__init__.py'...
+[84.652s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_angle_distortion_correction.py'...
+[84.652s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_frame_rate.py'...
+[84.653s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_invalid_data.py'...
+[84.653s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_ip_and_port.py'...
+[84.653s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_control.py'...
+[84.654s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_motor_speed.py'...
+[84.654s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_power_control.py'...
+[84.655s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_rfd_removal.py'...
+[84.655s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_standby_mode.py'...
+[84.655s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_tail_removal.py'...
+[84.656s] Compiling '/root/teamp_nav_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/srv/_time_mode.py'...
+[84.694s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_py.so
+[84.698s] -- Set runtime path of "/root/teamp_nav_ws/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_py.so" to ""
+[84.701s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport.cmake
+[84.702s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport-noconfig.cmake
+[84.704s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[84.705s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[84.707s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport.cmake
+[84.708s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[84.710s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport.cmake
+[84.713s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[84.714s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cppExport.cmake
+[84.715s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[84.716s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[84.716s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[84.717s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[84.717s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport.cmake
+[84.718s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[84.718s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport.cmake
+[84.718s] -- Installing: /root/teamp_nav_ws/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport-noconfig.cmake
+[84.727s] Invoked command in '/root/teamp_nav_ws/build/lslidar_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/build/lslidar_msgs

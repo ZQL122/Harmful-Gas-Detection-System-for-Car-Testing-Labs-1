@@ -1,0 +1,1429 @@
+[0.000000] (-) TimerEvent: {}
+[0.002188] (sllidar_ros2) JobQueued: {'identifier': 'sllidar_ros2', 'dependencies': OrderedDict()}
+[0.002982] (teamp_lidar_driver) JobQueued: {'identifier': 'teamp_lidar_driver', 'dependencies': OrderedDict()}
+[0.003787] (teamp_navigation) JobQueued: {'identifier': 'teamp_navigation', 'dependencies': OrderedDict()}
+[0.004044] (teamp_serial_bridge) JobQueued: {'identifier': 'teamp_serial_bridge', 'dependencies': OrderedDict()}
+[0.004266] (teamp_bringup) JobQueued: {'identifier': 'teamp_bringup', 'dependencies': OrderedDict([('teamp_lidar_driver', '/root/teamp_nav_ws/src/install/teamp_lidar_driver'), ('teamp_serial_bridge', '/root/teamp_nav_ws/src/install/teamp_serial_bridge')])}
+[0.004506] (teamp_lidar_driver) JobStarted: {'identifier': 'teamp_lidar_driver'}
+[0.044061] (teamp_serial_bridge) JobStarted: {'identifier': 'teamp_serial_bridge'}
+[0.069140] (sllidar_ros2) JobStarted: {'identifier': 'sllidar_ros2'}
+[0.086815] (teamp_navigation) JobStarted: {'identifier': 'teamp_navigation'}
+[0.099429] (-) TimerEvent: {}
+[0.201347] (-) TimerEvent: {}
+[0.302274] (-) TimerEvent: {}
+[0.403177] (-) TimerEvent: {}
+[0.504094] (-) TimerEvent: {}
+[0.605046] (-) TimerEvent: {}
+[0.706038] (-) TimerEvent: {}
+[0.806990] (-) TimerEvent: {}
+[0.907901] (-) TimerEvent: {}
+[1.008823] (-) TimerEvent: {}
+[1.109741] (-) TimerEvent: {}
+[1.210703] (-) TimerEvent: {}
+[1.311707] (-) TimerEvent: {}
+[1.412736] (-) TimerEvent: {}
+[1.513705] (-) TimerEvent: {}
+[1.614629] (-) TimerEvent: {}
+[1.715556] (-) TimerEvent: {}
+[1.816465] (-) TimerEvent: {}
+[1.917413] (-) TimerEvent: {}
+[2.018355] (-) TimerEvent: {}
+[2.119277] (-) TimerEvent: {}
+[2.220196] (-) TimerEvent: {}
+[2.321109] (-) TimerEvent: {}
+[2.422083] (-) TimerEvent: {}
+[2.522992] (-) TimerEvent: {}
+[2.623959] (-) TimerEvent: {}
+[2.725036] (-) TimerEvent: {}
+[2.779682] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'cmake'}
+[2.782829] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/root/teamp_nav_ws/src/sllidar_ros2', '-DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2'], 'cwd': '/root/teamp_nav_ws/src/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.31.232 63196 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1512'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:11.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/src/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.31.232 63196 192.168.31.17 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.825241] (-) TimerEvent: {}
+[2.926210] (-) TimerEvent: {}
+[3.027148] (-) TimerEvent: {}
+[3.128077] (-) TimerEvent: {}
+[3.229045] (-) TimerEvent: {}
+[3.330066] (-) TimerEvent: {}
+[3.431049] (-) TimerEvent: {}
+[3.532078] (-) TimerEvent: {}
+[3.632995] (-) TimerEvent: {}
+[3.733951] (-) TimerEvent: {}
+[3.834889] (-) TimerEvent: {}
+[3.935809] (-) TimerEvent: {}
+[4.036752] (-) TimerEvent: {}
+[4.137730] (-) TimerEvent: {}
+[4.162835] (sllidar_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[4.237964] (-) TimerEvent: {}
+[4.339054] (-) TimerEvent: {}
+[4.440985] (-) TimerEvent: {}
+[4.542011] (-) TimerEvent: {}
+[4.643021] (-) TimerEvent: {}
+[4.743979] (-) TimerEvent: {}
+[4.845045] (-) TimerEvent: {}
+[4.946022] (-) TimerEvent: {}
+[5.046986] (-) TimerEvent: {}
+[5.148019] (-) TimerEvent: {}
+[5.249105] (-) TimerEvent: {}
+[5.318632] (sllidar_ros2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[5.349313] (-) TimerEvent: {}
+[5.450336] (-) TimerEvent: {}
+[5.551358] (-) TimerEvent: {}
+[5.652321] (-) TimerEvent: {}
+[5.753297] (-) TimerEvent: {}
+[5.854298] (-) TimerEvent: {}
+[5.955325] (-) TimerEvent: {}
+[6.010481] (sllidar_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[6.055528] (-) TimerEvent: {}
+[6.156523] (-) TimerEvent: {}
+[6.257491] (-) TimerEvent: {}
+[6.308653] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.343637] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.357690] (-) TimerEvent: {}
+[6.410327] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.457902] (-) TimerEvent: {}
+[6.509687] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.558123] (-) TimerEvent: {}
+[6.636757] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.658317] (-) TimerEvent: {}
+[6.759285] (-) TimerEvent: {}
+[6.860243] (-) TimerEvent: {}
+[6.961338] (-) TimerEvent: {}
+[6.982444] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[7.000255] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.061539] (-) TimerEvent: {}
+[7.162499] (-) TimerEvent: {}
+[7.263450] (-) TimerEvent: {}
+[7.364422] (-) TimerEvent: {}
+[7.465399] (-) TimerEvent: {}
+[7.471142] (sllidar_ros2) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[7.565613] (-) TimerEvent: {}
+[7.614193] (sllidar_ros2) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[7.665866] (-) TimerEvent: {}
+[7.767000] (-) TimerEvent: {}
+[7.821587] (sllidar_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.867241] (-) TimerEvent: {}
+[7.884036] (teamp_lidar_driver) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/teamp_lidar_driver', 'build', '--build-base', '/root/teamp_nav_ws/src/build/teamp_lidar_driver/build', 'install', '--record', '/root/teamp_nav_ws/src/build/teamp_lidar_driver/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_lidar_driver', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.31.232 63196 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'DEBUGINFOD_URLS': '', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1512', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/src/build/teamp_lidar_driver', 'SSH_CONNECTION': '192.168.31.232 63196 192.168.31.17 22', 'PYTHONPATH': '/root/teamp_nav_ws/src/build/teamp_lidar_driver/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[7.893753] (sllidar_ros2) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[7.932469] (teamp_serial_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/teamp_serial_bridge', 'build', '--build-base', '/root/teamp_nav_ws/src/build/teamp_serial_bridge/build', 'install', '--record', '/root/teamp_nav_ws/src/build/teamp_serial_bridge/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_serial_bridge', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.31.232 63196 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'DEBUGINFOD_URLS': '', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1512', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/src/build/teamp_serial_bridge', 'SSH_CONNECTION': '192.168.31.232 63196 192.168.31.17 22', 'PYTHONPATH': '/root/teamp_nav_ws/src/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[7.967424] (-) TimerEvent: {}
+[7.973525] (teamp_navigation) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/teamp_navigation', 'build', '--build-base', '/root/teamp_nav_ws/src/build/teamp_navigation/build', 'install', '--record', '/root/teamp_nav_ws/src/build/teamp_navigation/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_navigation', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.31.232 63196 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'DEBUGINFOD_URLS': '', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1512', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/src/build/teamp_navigation', 'SSH_CONNECTION': '192.168.31.232 63196 192.168.31.17 22', 'PYTHONPATH': '/root/teamp_nav_ws/src/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[8.067645] (-) TimerEvent: {}
+[8.168666] (-) TimerEvent: {}
+[8.269652] (-) TimerEvent: {}
+[8.346850] (sllidar_ros2) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[8.348044] (sllidar_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.369804] (-) TimerEvent: {}
+[8.470730] (-) TimerEvent: {}
+[8.572100] (-) TimerEvent: {}
+[8.673099] (-) TimerEvent: {}
+[8.764701] (sllidar_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.769834] (sllidar_ros2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.773244] (-) TimerEvent: {}
+[8.874163] (-) TimerEvent: {}
+[8.975091] (-) TimerEvent: {}
+[9.076040] (-) TimerEvent: {}
+[9.176998] (-) TimerEvent: {}
+[9.191882] (sllidar_ros2) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[9.277211] (-) TimerEvent: {}
+[9.378208] (-) TimerEvent: {}
+[9.453793] (sllidar_ros2) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[9.479306] (-) TimerEvent: {}
+[9.580278] (-) TimerEvent: {}
+[9.649868] (teamp_navigation) StdoutLine: {'line': b'running egg_info\n'}
+[9.679108] (teamp_serial_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[9.680476] (-) TimerEvent: {}
+[9.691832] (teamp_lidar_driver) StdoutLine: {'line': b'running egg_info\n'}
+[9.755797] (teamp_navigation) StdoutLine: {'line': b'creating ../build/teamp_navigation/teamp_navigation.egg-info\n'}
+[9.756734] (teamp_navigation) StdoutLine: {'line': b'writing ../build/teamp_navigation/teamp_navigation.egg-info/PKG-INFO\n'}
+[9.760191] (teamp_navigation) StdoutLine: {'line': b'writing dependency_links to ../build/teamp_navigation/teamp_navigation.egg-info/dependency_links.txt\n'}
+[9.761377] (teamp_navigation) StdoutLine: {'line': b'writing entry points to ../build/teamp_navigation/teamp_navigation.egg-info/entry_points.txt\n'}
+[9.763212] (teamp_navigation) StdoutLine: {'line': b'writing requirements to ../build/teamp_navigation/teamp_navigation.egg-info/requires.txt\n'}
+[9.764061] (teamp_navigation) StdoutLine: {'line': b'writing top-level names to ../build/teamp_navigation/teamp_navigation.egg-info/top_level.txt\n'}
+[9.764856] (teamp_navigation) StdoutLine: {'line': b"writing manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'\n"}
+[9.780719] (-) TimerEvent: {}
+[9.793746] (teamp_serial_bridge) StdoutLine: {'line': b'creating ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info\n'}
+[9.794710] (teamp_serial_bridge) StdoutLine: {'line': b'writing ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/PKG-INFO\n'}
+[9.798449] (teamp_serial_bridge) StdoutLine: {'line': b'writing dependency_links to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/dependency_links.txt\n'}
+[9.799833] (teamp_serial_bridge) StdoutLine: {'line': b'writing entry points to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/entry_points.txt\n'}
+[9.801761] (teamp_serial_bridge) StdoutLine: {'line': b'writing requirements to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/requires.txt\n'}
+[9.802580] (teamp_serial_bridge) StdoutLine: {'line': b'writing top-level names to ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/top_level.txt\n'}
+[9.803449] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[9.806925] (teamp_lidar_driver) StdoutLine: {'line': b'creating ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info\n'}
+[9.807904] (teamp_lidar_driver) StdoutLine: {'line': b'writing ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/PKG-INFO\n'}
+[9.811720] (teamp_lidar_driver) StdoutLine: {'line': b'writing dependency_links to ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/dependency_links.txt\n'}
+[9.813047] (teamp_lidar_driver) StdoutLine: {'line': b'writing entry points to ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/entry_points.txt\n'}
+[9.814944] (teamp_lidar_driver) StdoutLine: {'line': b'writing requirements to ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/requires.txt\n'}
+[9.815755] (teamp_lidar_driver) StdoutLine: {'line': b'writing top-level names to ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/top_level.txt\n'}
+[9.816771] (teamp_lidar_driver) StdoutLine: {'line': b"writing manifest file '../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[9.880923] (-) TimerEvent: {}
+[9.981929] (-) TimerEvent: {}
+[9.988032] (teamp_navigation) StdoutLine: {'line': b"reading manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'\n"}
+[9.995237] (teamp_navigation) StdoutLine: {'line': b"writing manifest file '../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'\n"}
+[9.996144] (teamp_navigation) StdoutLine: {'line': b'running build\n'}
+[9.996848] (teamp_navigation) StdoutLine: {'line': b'running build_py\n'}
+[9.997684] (teamp_navigation) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.998962] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/__init__.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[9.999992] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/costmap.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[10.002487] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/global_planner.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[10.004188] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/local_planner.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[10.006093] (teamp_navigation) StdoutLine: {'line': b'copying teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation\n'}
+[10.010140] (teamp_navigation) StdoutLine: {'line': b'running install\n'}
+[10.025508] (sllidar_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.042107] (teamp_serial_bridge) StdoutLine: {'line': b"reading manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[10.042909] (teamp_navigation) StdoutLine: {'line': b'running install_lib\n'}
+[10.049536] (teamp_serial_bridge) StdoutLine: {'line': b"writing manifest file '../build/teamp_serial_bridge/teamp_serial_bridge.egg-info/SOURCES.txt'\n"}
+[10.050415] (teamp_serial_bridge) StdoutLine: {'line': b'running build\n'}
+[10.051102] (teamp_serial_bridge) StdoutLine: {'line': b'running build_py\n'}
+[10.052236] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[10.053357] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[10.055665] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[10.056609] (teamp_serial_bridge) StdoutLine: {'line': b'copying teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge\n'}
+[10.057393] (teamp_lidar_driver) StdoutLine: {'line': b"reading manifest file '../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[10.061807] (teamp_serial_bridge) StdoutLine: {'line': b'running install\n'}
+[10.064599] (teamp_lidar_driver) StdoutLine: {'line': b"writing manifest file '../build/teamp_lidar_driver/teamp_lidar_driver.egg-info/SOURCES.txt'\n"}
+[10.065460] (teamp_lidar_driver) StdoutLine: {'line': b'running build\n'}
+[10.066117] (teamp_lidar_driver) StdoutLine: {'line': b'running build_py\n'}
+[10.066966] (teamp_lidar_driver) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/build/teamp_lidar_driver/build/lib/teamp_lidar_driver\n'}
+[10.068304] (teamp_lidar_driver) StdoutLine: {'line': b'copying teamp_lidar_driver/__init__.py -> /root/teamp_nav_ws/src/build/teamp_lidar_driver/build/lib/teamp_lidar_driver\n'}
+[10.069615] (teamp_lidar_driver) StdoutLine: {'line': b'copying teamp_lidar_driver/lidar_driver_node.py -> /root/teamp_nav_ws/src/build/teamp_lidar_driver/build/lib/teamp_lidar_driver\n'}
+[10.071746] (teamp_lidar_driver) StdoutLine: {'line': b'running install\n'}
+[10.082106] (-) TimerEvent: {}
+[10.093988] (teamp_serial_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[10.104875] (teamp_lidar_driver) StdoutLine: {'line': b'running install_lib\n'}
+[10.110893] (sllidar_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[10.152876] (sllidar_ros2) StdoutLine: {'line': b'-- Build files have been written to: /root/teamp_nav_ws/src/build/sllidar_ros2\n'}
+[10.173674] (teamp_navigation) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.174594] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/__init__.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.175482] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/costmap.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.176324] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/global_planner.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.177296] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/local_planner.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.178905] (teamp_navigation) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_navigation/build/lib/teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation\n'}
+[10.182044] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/__init__.py to __init__.cpython-310.pyc\n'}
+[10.182825] (-) TimerEvent: {}
+[10.183614] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/costmap.py to costmap.cpython-310.pyc\n'}
+[10.191059] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/global_planner.py to global_planner.cpython-310.pyc\n'}
+[10.198472] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/local_planner.py to local_planner.cpython-310.pyc\n'}
+[10.200481] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.201478] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/protocol.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.202409] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/__init__.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.203303] (teamp_serial_bridge) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_serial_bridge/build/lib/teamp_serial_bridge/serial_bridge_node.py -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge\n'}
+[10.206956] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/protocol.py to protocol.cpython-310.pyc\n'}
+[10.207777] (teamp_navigation) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/navigation_node.py to navigation_node.cpython-310.pyc\n'}
+[10.210959] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__init__.py to __init__.cpython-310.pyc\n'}
+[10.212320] (teamp_serial_bridge) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py to serial_bridge_node.cpython-310.pyc\n'}
+[10.215201] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[10.217918] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'build'}
+[10.223244] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/teamp_nav_ws/src/build/sllidar_ros2', '--', '-j8', '-l8'], 'cwd': '/root/teamp_nav_ws/src/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.31.232 63196 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1512'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:11.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/src/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.31.232 63196 192.168.31.17 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[10.230076] (teamp_lidar_driver) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver\n'}
+[10.231484] (teamp_lidar_driver) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_lidar_driver/build/lib/teamp_lidar_driver/__init__.py -> /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver\n'}
+[10.232254] (teamp_lidar_driver) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_lidar_driver/build/lib/teamp_lidar_driver/lidar_driver_node.py -> /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver\n'}
+[10.232873] (teamp_navigation) StdoutLine: {'line': b'running install_data\n'}
+[10.233468] (teamp_navigation) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_navigation/share/ament_index/resource_index/packages\n'}
+[10.234028] (teamp_navigation) StdoutLine: {'line': b'copying resource/teamp_navigation -> /root/teamp_nav_ws/src/install/teamp_navigation/share/ament_index/resource_index/packages\n'}
+[10.234620] (teamp_navigation) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/src/install/teamp_navigation/share/teamp_navigation\n'}
+[10.235175] (teamp_navigation) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.235748] (teamp_lidar_driver) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver/__init__.py to __init__.cpython-310.pyc\n'}
+[10.236299] (teamp_lidar_driver) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver/lidar_driver_node.py to lidar_driver_node.cpython-310.pyc\n'}
+[10.240148] (teamp_lidar_driver) StdoutLine: {'line': b'running install_data\n'}
+[10.241802] (teamp_lidar_driver) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_lidar_driver/share/ament_index/resource_index/packages\n'}
+[10.242654] (teamp_serial_bridge) StdoutLine: {'line': b'running install_data\n'}
+[10.243348] (teamp_lidar_driver) StdoutLine: {'line': b'copying resource/teamp_lidar_driver -> /root/teamp_nav_ws/src/install/teamp_lidar_driver/share/ament_index/resource_index/packages\n'}
+[10.244031] (teamp_serial_bridge) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[10.244948] (teamp_lidar_driver) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/src/install/teamp_lidar_driver/share/teamp_lidar_driver\n'}
+[10.245628] (teamp_serial_bridge) StdoutLine: {'line': b'copying resource/teamp_serial_bridge -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/ament_index/resource_index/packages\n'}
+[10.246399] (teamp_lidar_driver) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.247476] (teamp_serial_bridge) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/src/install/teamp_serial_bridge/share/teamp_serial_bridge\n'}
+[10.248299] (teamp_serial_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.283044] (-) TimerEvent: {}
+[10.346383] (teamp_navigation) StdoutLine: {'line': b'Copying ../build/teamp_navigation/teamp_navigation.egg-info to /root/teamp_nav_ws/src/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation-1.0.0-py3.10.egg-info\n'}
+[10.351227] (teamp_navigation) StdoutLine: {'line': b'running install_scripts\n'}
+[10.362278] (teamp_serial_bridge) StdoutLine: {'line': b'Copying ../build/teamp_serial_bridge/teamp_serial_bridge.egg-info to /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge-1.0.0-py3.10.egg-info\n'}
+[10.367920] (teamp_serial_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[10.374674] (teamp_lidar_driver) StdoutLine: {'line': b'Copying ../build/teamp_lidar_driver/teamp_lidar_driver.egg-info to /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages/teamp_lidar_driver-1.0.0-py3.10.egg-info\n'}
+[10.381432] (teamp_lidar_driver) StdoutLine: {'line': b'running install_scripts\n'}
+[10.383186] (-) TimerEvent: {}
+[10.458546] (sllidar_ros2) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/src/sllidar_node.cpp.o\x1b[0m\n'}
+[10.459950] (sllidar_ros2) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o\x1b[0m\n'}
+[10.464460] (sllidar_ros2) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o\x1b[0m\n'}
+[10.465643] (sllidar_ros2) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/timer.cpp.o\x1b[0m\n'}
+[10.469788] (sllidar_ros2) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_client.dir/src/sllidar_client.cpp.o\x1b[0m\n'}
+[10.482555] (sllidar_ros2) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o\x1b[0m\n'}
+[10.483515] (-) TimerEvent: {}
+[10.512950] (sllidar_ros2) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o\x1b[0m\n'}
+[10.523952] (sllidar_ros2) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o\x1b[0m\n'}
+[10.583783] (-) TimerEvent: {}
+[10.684891] (-) TimerEvent: {}
+[10.786666] (-) TimerEvent: {}
+[10.888451] (-) TimerEvent: {}
+[10.990184] (-) TimerEvent: {}
+[11.091936] (-) TimerEvent: {}
+[11.193692] (-) TimerEvent: {}
+[11.295471] (-) TimerEvent: {}
+[11.397290] (-) TimerEvent: {}
+[11.440738] (teamp_navigation) StdoutLine: {'line': b'Installing navigation_node script to /root/teamp_nav_ws/src/install/teamp_navigation/lib/teamp_navigation\n'}
+[11.443616] (teamp_serial_bridge) StdoutLine: {'line': b'Installing serial_bridge_node script to /root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/teamp_serial_bridge\n'}
+[11.446215] (teamp_navigation) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_navigation/install.log'\n"}
+[11.447296] (teamp_serial_bridge) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_serial_bridge/install.log'\n"}
+[11.497520] (-) TimerEvent: {}
+[11.593091] (teamp_lidar_driver) StdoutLine: {'line': b'Installing lidar_driver_node script to /root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/teamp_lidar_driver\n'}
+[11.595973] (teamp_lidar_driver) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_lidar_driver/install.log'\n"}
+[11.597765] (-) TimerEvent: {}
+[11.699084] (-) TimerEvent: {}
+[11.761652] (teamp_serial_bridge) CommandEnded: {'returncode': 0}
+[11.801960] (-) TimerEvent: {}
+[11.836163] (teamp_serial_bridge) JobEnded: {'identifier': 'teamp_serial_bridge', 'rc': 0}
+[11.854697] (teamp_navigation) CommandEnded: {'returncode': 0}
+[11.902193] (-) TimerEvent: {}
+[11.906563] (teamp_navigation) JobEnded: {'identifier': 'teamp_navigation', 'rc': 0}
+[11.946893] (teamp_lidar_driver) CommandEnded: {'returncode': 0}
+[11.997782] (teamp_lidar_driver) JobEnded: {'identifier': 'teamp_lidar_driver', 'rc': 0}
+[12.002483] (teamp_bringup) JobStarted: {'identifier': 'teamp_bringup'}
+[12.003503] (-) TimerEvent: {}
+[12.105058] (-) TimerEvent: {}
+[12.206448] (-) TimerEvent: {}
+[12.307573] (-) TimerEvent: {}
+[12.421457] (-) TimerEvent: {}
+[12.531448] (-) TimerEvent: {}
+[12.633323] (-) TimerEvent: {}
+[12.736331] (-) TimerEvent: {}
+[12.840659] (-) TimerEvent: {}
+[12.942985] (-) TimerEvent: {}
+[13.046563] (-) TimerEvent: {}
+[13.148943] (-) TimerEvent: {}
+[13.251472] (-) TimerEvent: {}
+[13.352643] (-) TimerEvent: {}
+[13.454773] (-) TimerEvent: {}
+[13.556098] (-) TimerEvent: {}
+[13.657369] (-) TimerEvent: {}
+[13.758701] (-) TimerEvent: {}
+[13.859950] (-) TimerEvent: {}
+[13.961170] (-) TimerEvent: {}
+[13.971614] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[13.972930] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[13.973622] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[13.974266] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[13.974917] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39\x1b[m\x1b[K:\n'}
+[13.976023] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.976820] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[13.977530] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.978167] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[13.979483] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[13.981368] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[13.982164] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[13.982831] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39\x1b[m\x1b[K:\n'}
+[13.983468] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.984108] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[13.985238] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.061502] (-) TimerEvent: {}
+[14.092244] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[14.093219] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[14.093867] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.094499] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[14.095586] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39\x1b[m\x1b[K:\n'}
+[14.096322] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.096973] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.097608] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.098227] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[14.098857] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[14.099480] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.100098] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[14.100704] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39\x1b[m\x1b[K:\n'}
+[14.101457] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.102110] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.102704] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.161743] (-) TimerEvent: {}
+[14.184105] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[14.185099] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[14.185834] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.186525] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[14.187633] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.188381] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.189069] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.189782] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[14.190462] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[14.191117] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.191907] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[14.192608] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.193325] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.193986] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.261987] (-) TimerEvent: {}
+[14.363894] (-) TimerEvent: {}
+[14.366835] (sllidar_ros2) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o\x1b[0m\n'}
+[14.378169] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[14.379148] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[14.379893] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.380582] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[14.381957] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39\x1b[m\x1b[K:\n'}
+[14.382774] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.383433] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.384056] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.384663] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[14.385283] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[14.385968] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[14.386590] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[14.387213] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39\x1b[m\x1b[K:\n'}
+[14.387822] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[14.388463] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[14.389083] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[14.464177] (-) TimerEvent: {}
+[14.565404] (-) TimerEvent: {}
+[14.666743] (-) TimerEvent: {}
+[14.723151] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/arch_linux.h:42\x1b[m\x1b[K,\n'}
+[14.724137] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:41\x1b[m\x1b[K,\n'}
+[14.724831] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[14.725474] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress*, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[14.726095] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:733:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[14.726716] (sllidar_ros2) StderrLine: {'line': b'  733 |             assert(\x1b[01;35m\x1b[Kans == len\x1b[m\x1b[K);\n'}
+[14.727336] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[14.767038] (-) TimerEvent: {}
+[14.868282] (-) TimerEvent: {}
+[14.970251] (-) TimerEvent: {}
+[15.072251] (-) TimerEvent: {}
+[15.176086] (-) TimerEvent: {}
+[15.222670] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.223802] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:97:74:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.224612] (sllidar_ros2) StderrLine: {'line': b'   97 | bool raw_serial::open(const char * portname, uint32_t baudrate, \x1b[01;35m\x1b[Kuint32_t flags\x1b[m\x1b[K)\n'}
+[15.225361] (sllidar_ros2) StderrLine: {'line': b'      |                                                                 \x1b[01;35m\x1b[K~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[15.230204] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::arch::net::raw_serial::flush(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.234358] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:281:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.235427] (sllidar_ros2) StderrLine: {'line': b'  281 | void raw_serial::flush( \x1b[01;35m\x1b[K_u32 flags\x1b[m\x1b[K)\n'}
+[15.236337] (sllidar_ros2) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~~~~^~~~~\x1b[m\x1b[K\n'}
+[15.237180] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.237978] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:286:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.242638] (sllidar_ros2) StderrLine: {'line': b'  286 | int raw_serial::waitforsent(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[15.243605] (sllidar_ros2) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.246265] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.248103] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:292:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.249320] (sllidar_ros2) StderrLine: {'line': b'  292 | int raw_serial::waitforrecv(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[15.250416] (sllidar_ros2) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.267983] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::arch::net::raw_serial::cancelOperation()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.269553] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:427:5:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvalue computed is not used [\x1b[01;35m\x1b[K-Wunused-value\x1b[m\x1b[K]\n'}
+[15.270930] (sllidar_ros2) StderrLine: {'line': b'  427 |     \x1b[01;35m\x1b[K(int)::write(_selfpipe[1], "x", 1)\x1b[m\x1b[K;\n'}
+[15.272372] (sllidar_ros2) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.276365] (-) TimerEvent: {}
+[15.381408] (-) TimerEvent: {}
+[15.458809] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40\x1b[m\x1b[K:\n'}
+[15.460569] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.462193] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.463148] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[15.464000] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.464776] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.465576] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[15.466353] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.467091] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.467819] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[15.468529] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.469196] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.469921] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[15.470584] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.471369] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.472111] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.472843] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[15.473502] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[15.474183] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.474867] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[15.475522] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.476168] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.476835] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[15.477529] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.502879] (-) TimerEvent: {}
+[15.505011] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.506344] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[15.507267] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.536857] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::_onScanNodeDenseCapsuleData(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.537857] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktype qualifiers ignored on cast result type [\x1b[01;35m\x1b[K-Wignored-qualifiers\x1b[m\x1b[K]\n'}
+[15.538646] (sllidar_ros2) StderrLine: {'line': b'  763 |             const int dist = \x1b[01;35m\x1b[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)\x1b[m\x1b[K;\n'}
+[15.539385] (sllidar_ros2) StderrLine: {'line': b'      |                              \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.590714] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:40\x1b[m\x1b[K:\n'}
+[15.592577] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.594307] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.595176] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[15.598197] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.599194] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.599989] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[15.600739] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.601671] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.602454] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[15.603140] (-) TimerEvent: {}
+[15.603901] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.604838] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.605609] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[15.606344] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.607053] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.607761] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.608470] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[15.609186] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[15.609914] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.610765] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[15.627004] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.627953] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.628729] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[15.629463] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[15.630196] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.630990] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[15.631957] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.703434] (-) TimerEvent: {}
+[15.804667] (-) TimerEvent: {}
+[15.905923] (-) TimerEvent: {}
+[16.007188] (-) TimerEvent: {}
+[16.075614] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40\x1b[m\x1b[K:\n'}
+[16.076647] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.077437] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.078239] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[16.078975] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[16.079672] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.080356] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[16.081007] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.081843] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.082590] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[16.083237] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[16.083878] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.084602] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[16.085272] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[16.086025] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.086791] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.087468] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[16.088098] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[16.088726] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.089437] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[16.090101] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[16.090762] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.111577] (-) TimerEvent: {}
+[16.113227] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[16.114172] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[16.114886] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[16.115580] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[16.116355] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[16.117013] (sllidar_ros2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/hal/thread.cpp.o\x1b[0m\n'}
+[16.139314] (sllidar_ros2) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/rplidar_driver.cpp.o\x1b[0m\n'}
+[16.211857] (-) TimerEvent: {}
+[16.313793] (-) TimerEvent: {}
+[16.415679] (-) TimerEvent: {}
+[16.517485] (-) TimerEvent: {}
+[16.619365] (-) TimerEvent: {}
+[16.720503] (-) TimerEvent: {}
+[16.821657] (-) TimerEvent: {}
+[16.823001] (sllidar_ros2) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_async_transceiver.cpp.o\x1b[0m\n'}
+[16.921920] (-) TimerEvent: {}
+[17.023091] (-) TimerEvent: {}
+[17.062727] (sllidar_ros2) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_crc.cpp.o\x1b[0m\n'}
+[17.123379] (-) TimerEvent: {}
+[17.171053] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[17.172128] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_crc.h:36\x1b[m\x1b[K,\n'}
+[17.172826] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_crc.cpp:33\x1b[m\x1b[K:\n'}
+[17.173508] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[17.174575] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[17.175246] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[17.175885] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_crc.h:36\x1b[m\x1b[K,\n'}
+[17.176536] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_crc.cpp:33\x1b[m\x1b[K:\n'}
+[17.177230] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[17.178128] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[17.178912] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[17.223644] (-) TimerEvent: {}
+[17.309551] (sllidar_ros2) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidar_driver.cpp.o\x1b[0m\n'}
+[17.323920] (-) TimerEvent: {}
+[17.425996] (-) TimerEvent: {}
+[17.445676] (sllidar_ros2) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o\x1b[0m\n'}
+[17.490898] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[17.492137] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[17.493012] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[17.493848] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[17.494652] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39\x1b[m\x1b[K:\n'}
+[17.495389] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[17.496102] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[17.496777] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[17.497962] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[17.498758] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[17.499478] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[17.500118] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[17.500794] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39\x1b[m\x1b[K:\n'}
+[17.501513] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[17.502153] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[17.502744] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[17.526226] (-) TimerEvent: {}
+[17.628060] (-) TimerEvent: {}
+[17.729900] (-) TimerEvent: {}
+[17.831113] (-) TimerEvent: {}
+[17.932367] (-) TimerEvent: {}
+[18.033521] (-) TimerEvent: {}
+[18.135429] (-) TimerEvent: {}
+[18.241255] (-) TimerEvent: {}
+[18.343352] (-) TimerEvent: {}
+[18.445407] (-) TimerEvent: {}
+[18.547448] (-) TimerEvent: {}
+[18.649340] (-) TimerEvent: {}
+[18.751445] (-) TimerEvent: {}
+[18.852690] (-) TimerEvent: {}
+[18.953813] (-) TimerEvent: {}
+[19.055061] (-) TimerEvent: {}
+[19.156410] (-) TimerEvent: {}
+[19.159603] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40\x1b[m\x1b[K:\n'}
+[19.160583] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.161360] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.162114] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[19.162776] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[19.163413] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.164130] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[19.164756] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.165369] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.165983] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[19.166582] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[19.167192] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.167780] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[19.168341] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[19.169587] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.170410] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.171129] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[19.171848] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[19.172464] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.173073] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[19.173658] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[19.174222] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.174833] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[19.175437] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[19.176005] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.176607] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[19.177207] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[19.256669] (-) TimerEvent: {}
+[19.301800] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[19.302913] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[19.303839] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[19.305076] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[19.306162] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[19.306944] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[19.307640] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[19.308328] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[19.309035] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[19.309706] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[19.310337] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[19.310969] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[19.311725] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[19.312354] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[19.356959] (-) TimerEvent: {}
+[19.439403] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[19.440773] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[19.441613] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[19.442338] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[19.443081] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[19.444372] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[19.445085] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[19.445758] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[19.446421] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[19.447085] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[19.447795] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[19.448439] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[19.449081] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[19.449704] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[19.457234] (-) TimerEvent: {}
+[19.558402] (-) TimerEvent: {}
+[19.659700] (-) TimerEvent: {}
+[19.665920] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:43\x1b[m\x1b[K:\n'}
+[19.667346] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.668259] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:52:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcast between incompatible function types from \xe2\x80\x98\x1b[01m\x1b[Kthread_proc_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int (*)(void*)\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kvoid* (*)(void*)\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wcast-function-type\x1b[m\x1b[K]\n'}
+[19.669083] (sllidar_ros2) StderrLine: {'line': b'   52 |     pthread_create((pthread_t *)&newborn._handle, NULL, \x1b[01;35m\x1b[K(void * (*)(void *))proc\x1b[m\x1b[K, data);\n'}
+[19.669871] (sllidar_ros2) StderrLine: {'line': b'      |                                                         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.672120] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::hal::Thread::join(long unsigned int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.673278] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:176:37:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[19.674055] (sllidar_ros2) StderrLine: {'line': b'  176 | u_result Thread::join(\x1b[01;35m\x1b[Kunsigned long timeout\x1b[m\x1b[K)\n'}
+[19.674738] (sllidar_ros2) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[19.759998] (-) TimerEvent: {}
+[19.861249] (-) TimerEvent: {}
+[19.962411] (-) TimerEvent: {}
+[20.063827] (-) TimerEvent: {}
+[20.074875] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[20.076344] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[20.077127] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.077783] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35\x1b[m\x1b[K:\n'}
+[20.078446] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.079757] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.080592] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.081414] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[20.082152] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[20.082811] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.083432] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35\x1b[m\x1b[K:\n'}
+[20.084020] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.086703] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.087421] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.161396] (sllidar_ros2) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o\x1b[0m\n'}
+[20.164152] (-) TimerEvent: {}
+[20.226817] (sllidar_ros2) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_tcp_channel.cpp.o\x1b[0m\n'}
+[20.264454] (-) TimerEvent: {}
+[20.365875] (-) TimerEvent: {}
+[20.392566] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[20.393869] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[20.394616] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.395323] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[20.396023] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.396679] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.397362] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.401416] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[20.402636] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[20.403323] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.404022] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[20.404682] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.405326] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.405965] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.457393] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[20.458991] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[20.459931] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.460737] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35\x1b[m\x1b[K:\n'}
+[20.462333] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.463209] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.463919] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.464592] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[20.465238] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[20.465850] (-) TimerEvent: {}
+[20.466523] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[20.467262] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35\x1b[m\x1b[K:\n'}
+[20.467923] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[20.468745] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[20.469435] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[20.566193] (-) TimerEvent: {}
+[20.668213] (-) TimerEvent: {}
+[20.770109] (-) TimerEvent: {}
+[20.872315] (-) TimerEvent: {}
+[20.887053] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::connect(const char*, _u32, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[20.888611] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:67:77:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[20.889924] (sllidar_ros2) StderrLine: {'line': b'   67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, \x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K)\n'}
+[20.891473] (sllidar_ros2) StderrLine: {'line': b'      |                                                                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[20.894375] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::reset(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[20.895813] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:101:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[20.897070] (sllidar_ros2) StderrLine: {'line': b'  101 |     u_result RPlidarDriver::reset(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[20.898272] (sllidar_ros2) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[20.905387] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t*, size_t&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[20.906884] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Knodebuffer\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[20.908140] (sllidar_ros2) StderrLine: {'line': b'  180 |     u_result RPlidarDriver::getScanDataWithInterval(\x1b[01;35m\x1b[Krplidar_response_measurement_node_t * nodebuffer\x1b[m\x1b[K, size_t & count)\n'}
+[20.909468] (sllidar_ros2) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[20.910922] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:44\x1b[m\x1b[K:\n'}
+[20.912418] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[20.913770] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[20.915180] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[20.916617] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[20.918025] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:112:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kcount\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[20.919002] (sllidar_ros2) StderrLine: {'line': b'  180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, \x1b[01;35m\x1b[Ksize_t & count\x1b[m\x1b[K)\n'}
+[20.919797] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[20.972620] (-) TimerEvent: {}
+[20.988870] (teamp_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/teamp_bringup', 'build', '--build-base', '/root/teamp_nav_ws/src/build/teamp_bringup/build', 'install', '--record', '/root/teamp_nav_ws/src/build/teamp_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/teamp_nav_ws/src/teamp_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.31.232 63196 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root/teamp_nav_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'DEBUGINFOD_URLS': '', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1512', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/root/teamp_nav_ws/src/install/teamp_serial_bridge:/root/teamp_nav_ws/src/install/teamp_lidar_driver:/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/src/build/teamp_bringup', 'SSH_CONNECTION': '192.168.31.232 63196 192.168.31.17 22', 'PYTHONPATH': '/root/teamp_nav_ws/src/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/src/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[21.073701] (-) TimerEvent: {}
+[21.174982] (-) TimerEvent: {}
+[21.278474] (-) TimerEvent: {}
+[21.379851] (-) TimerEvent: {}
+[21.481140] (-) TimerEvent: {}
+[21.582506] (-) TimerEvent: {}
+[21.683897] (-) TimerEvent: {}
+[21.785106] (-) TimerEvent: {}
+[21.827091] (sllidar_ros2) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_udp_channel.cpp.o\x1b[0m\n'}
+[21.885956] (-) TimerEvent: {}
+[21.987156] (-) TimerEvent: {}
+[22.088292] (-) TimerEvent: {}
+[22.189389] (-) TimerEvent: {}
+[22.270140] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[22.272364] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[22.273253] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33\x1b[m\x1b[K:\n'}
+[22.274166] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[22.275189] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[22.275870] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[22.276516] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[22.277157] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33\x1b[m\x1b[K:\n'}
+[22.277798] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[22.280929] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[22.281765] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[22.289665] (-) TimerEvent: {}
+[22.390756] (-) TimerEvent: {}
+[22.438566] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:50\x1b[m\x1b[K:\n'}
+[22.441735] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.442560] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.443304] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[22.444048] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[22.444791] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.445611] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[22.446322] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.447013] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.447719] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[22.448412] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[22.449087] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.449820] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[22.450542] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[22.451314] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.452114] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.452863] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[22.453572] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[22.454273] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.454977] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[22.455719] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[22.456426] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.457129] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[22.457881] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[22.458551] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.459203] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[22.459839] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[22.489854] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[22.491134] (-) TimerEvent: {}
+[22.491916] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[22.492756] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[22.493405] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[22.494013] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[22.494600] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[22.495739] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[22.496522] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[22.497210] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[22.497905] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[22.498561] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[22.506827] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:51\x1b[m\x1b[K:\n'}
+[22.507823] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.508547] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.509227] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[22.509867] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[22.515164] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:49\x1b[m\x1b[K:\n'}
+[22.516513] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.517272] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.518008] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[22.518704] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[22.524472] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::TcpChannel::setStatus(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.525750] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:109:29:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.527828] (sllidar_ros2) StderrLine: {'line': b'  109 |         void setStatus(\x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K){}\n'}
+[22.528646] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[22.591444] (-) TimerEvent: {}
+[22.676143] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::reset(sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.677077] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:511:32:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.677797] (sllidar_ros2) StderrLine: {'line': b'  511 |         sl_result reset(\x1b[01;35m\x1b[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[22.678449] (sllidar_ros2) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.691666] (-) TimerEvent: {}
+[22.707088] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::startScan(bool, bool, sl_u32, sl::LidarScanMode*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.708061] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:586:69:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Koptions\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.708792] (sllidar_ros2) StderrLine: {'line': b'  586 |         sl_result startScan(bool force, bool useTypicalScan, \x1b[01;35m\x1b[Ksl_u32 options = 0\x1b[m\x1b[K, LidarScanMode* outUsedScanMode = nullptr)\n'}
+[22.709441] (sllidar_ros2) StderrLine: {'line': b'      |                                                              \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.720606] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::stop(sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.721743] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:763:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.722509] (sllidar_ros2) StderrLine: {'line': b'  763 |         sl_result stop(\x1b[01;35m\x1b[Ksl_u32 timeout = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[22.723125] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.733735] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::getFrequency(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.734784] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:880:110:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Knodes\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.735589] (sllidar_ros2) StderrLine: {'line': b'  880 |         sl_result getFrequency(const LidarScanMode& scanMode, \x1b[01;35m\x1b[Kconst sl_lidar_response_measurement_node_hq_t* nodes\x1b[m\x1b[K, size_t count, float& frequency)\n'}
+[22.736318] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[22.754540] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::getMotorInfo(sl::LidarMotorInfo&, sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.755608] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1023:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.756436] (sllidar_ros2) StderrLine: {'line': b' 1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, \x1b[01;35m\x1b[Ksl_u32 timeoutInMs\x1b[m\x1b[K)\n'}
+[22.757194] (sllidar_ros2) StderrLine: {'line': b'      |                                                           \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.766581] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result sl::SlamtecLidarDriver::getScanModeCount(sl_u16&, sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[22.767668] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1199:61:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[22.768568] (sllidar_ros2) StderrLine: {'line': b' 1199 |         u_result getScanModeCount(sl_u16& modeCount, \x1b[01;35m\x1b[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[22.769345] (sllidar_ros2) StderrLine: {'line': b'      |                                                      \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[22.791895] (-) TimerEvent: {}
+[22.892917] (-) TimerEvent: {}
+[22.993900] (-) TimerEvent: {}
+[23.090794] (sllidar_ros2) StderrLine: {'line': b'/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::RawSampleNodeHolder<T>::pushNode(_u64, const T*) [with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[23.091956] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1648:42:\x1b[m\x1b[K   required from here\n'}
+[23.092832] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:202:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimestamp_uS\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[23.093635] (sllidar_ros2) StderrLine: {'line': b'  202 |         void pushNode(\x1b[01;35m\x1b[K_u64 timestamp_uS\x1b[m\x1b[K, const T* node)\n'}
+[23.094307] (-) TimerEvent: {}
+[23.095966] (sllidar_ros2) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[23.194553] (-) TimerEvent: {}
+[23.296347] (-) TimerEvent: {}
+[23.398312] (-) TimerEvent: {}
+[23.418083] (teamp_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[23.498539] (-) TimerEvent: {}
+[23.529902] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[23.530774] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[23.531498] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[23.532122] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[23.532778] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[23.533633] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[23.534161] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[23.534831] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[23.535372] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[23.535876] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[23.536365] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[23.538660] (teamp_bringup) StdoutLine: {'line': b'creating ../build/teamp_bringup/teamp_bringup.egg-info\n'}
+[23.540475] (teamp_bringup) StdoutLine: {'line': b'writing ../build/teamp_bringup/teamp_bringup.egg-info/PKG-INFO\n'}
+[23.543997] (teamp_bringup) StdoutLine: {'line': b'writing dependency_links to ../build/teamp_bringup/teamp_bringup.egg-info/dependency_links.txt\n'}
+[23.546611] (teamp_bringup) StdoutLine: {'line': b'writing requirements to ../build/teamp_bringup/teamp_bringup.egg-info/requires.txt\n'}
+[23.547689] (teamp_bringup) StdoutLine: {'line': b'writing top-level names to ../build/teamp_bringup/teamp_bringup.egg-info/top_level.txt\n'}
+[23.548671] (teamp_bringup) StdoutLine: {'line': b"writing manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'\n"}
+[23.559551] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::UdpChannel::setStatus(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[23.560450] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:112:29:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[23.561294] (sllidar_ros2) StderrLine: {'line': b'  112 |         void setStatus(\x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K){}\n'}
+[23.561994] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[23.598757] (-) TimerEvent: {}
+[23.700526] (-) TimerEvent: {}
+[23.802351] (-) TimerEvent: {}
+[23.807754] (teamp_bringup) StdoutLine: {'line': b"reading manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'\n"}
+[23.815633] (teamp_bringup) StdoutLine: {'line': b"writing manifest file '../build/teamp_bringup/teamp_bringup.egg-info/SOURCES.txt'\n"}
+[23.816721] (teamp_bringup) StdoutLine: {'line': b'running build\n'}
+[23.817645] (teamp_bringup) StdoutLine: {'line': b'running build_py\n'}
+[23.818515] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup\n'}
+[23.819803] (teamp_bringup) StdoutLine: {'line': b'copying teamp_bringup/__init__.py -> /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup\n'}
+[23.822026] (teamp_bringup) StdoutLine: {'line': b'running install\n'}
+[23.826014] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K At global scope:\n'}
+[23.826845] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:83:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::convert(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K-Wunused-function\x1b[m\x1b[K]\n'}
+[23.827376] (sllidar_ros2) StderrLine: {'line': b'   83 |     static void \x1b[01;35m\x1b[Kconvert\x1b[m\x1b[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)\n'}
+[23.827866] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[23.828331] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:75:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::convert(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K-Wunused-function\x1b[m\x1b[K]\n'}
+[23.828791] (sllidar_ros2) StderrLine: {'line': b'   75 |     static void \x1b[01;35m\x1b[Kconvert\x1b[m\x1b[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)\n'}
+[23.829294] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[23.829743] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:70:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::printDeprecationWarn(const char*, const char*)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K-Wunused-function\x1b[m\x1b[K]\n'}
+[23.830185] (sllidar_ros2) StderrLine: {'line': b'   70 |     static void \x1b[01;35m\x1b[KprintDeprecationWarn\x1b[m\x1b[K(const char* fn, const char* replacement)\n'}
+[23.830611] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[23.855533] (teamp_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[23.902536] (-) TimerEvent: {}
+[23.965053] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup\n'}
+[23.966008] (teamp_bringup) StdoutLine: {'line': b'copying /root/teamp_nav_ws/src/build/teamp_bringup/build/lib/teamp_bringup/__init__.py -> /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup\n'}
+[23.969500] (teamp_bringup) StdoutLine: {'line': b'byte-compiling /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup/__init__.py to __init__.cpython-310.pyc\n'}
+[23.971049] (teamp_bringup) StdoutLine: {'line': b'running install_data\n'}
+[23.972776] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_bringup/share/ament_index/resource_index/packages\n'}
+[23.974181] (teamp_bringup) StdoutLine: {'line': b'copying resource/teamp_bringup -> /root/teamp_nav_ws/src/install/teamp_bringup/share/ament_index/resource_index/packages\n'}
+[23.975745] (teamp_bringup) StdoutLine: {'line': b'copying package.xml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup\n'}
+[23.977041] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[23.977986] (teamp_bringup) StdoutLine: {'line': b'copying launch/rdk_nav_bringup.launch.py -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[23.980853] (teamp_bringup) StdoutLine: {'line': b'copying launch/rdk_nav_bringup_custom.launch.py -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/launch\n'}
+[23.982961] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/rviz\n'}
+[23.984081] (teamp_bringup) StdoutLine: {'line': b'copying rviz/teamp_nav.rviz -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/rviz\n'}
+[23.986242] (teamp_bringup) StdoutLine: {'line': b'creating /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config\n'}
+[23.987229] (teamp_bringup) StdoutLine: {'line': b'copying config/nav2_params.yaml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config\n'}
+[23.989659] (teamp_bringup) StdoutLine: {'line': b'copying config/slam_toolbox_params.yaml -> /root/teamp_nav_ws/src/install/teamp_bringup/share/teamp_bringup/config\n'}
+[23.990557] (teamp_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[24.002763] (-) TimerEvent: {}
+[24.105515] (-) TimerEvent: {}
+[24.145487] (teamp_bringup) StdoutLine: {'line': b'Copying ../build/teamp_bringup/teamp_bringup.egg-info to /root/teamp_nav_ws/src/install/teamp_bringup/lib/python3.10/site-packages/teamp_bringup-1.0.0-py3.10.egg-info\n'}
+[24.151342] (teamp_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[24.205735] (-) TimerEvent: {}
+[24.306692] (-) TimerEvent: {}
+[24.407629] (-) TimerEvent: {}
+[24.508600] (-) TimerEvent: {}
+[24.609559] (-) TimerEvent: {}
+[24.710504] (-) TimerEvent: {}
+[24.811478] (-) TimerEvent: {}
+[24.912408] (-) TimerEvent: {}
+[25.013404] (-) TimerEvent: {}
+[25.114377] (-) TimerEvent: {}
+[25.215520] (-) TimerEvent: {}
+[25.284632] (teamp_bringup) StdoutLine: {'line': b"writing list of installed files to '/root/teamp_nav_ws/src/build/teamp_bringup/install.log'\n"}
+[25.371557] (-) TimerEvent: {}
+[25.472472] (-) TimerEvent: {}
+[25.573545] (-) TimerEvent: {}
+[25.642986] (teamp_bringup) CommandEnded: {'returncode': 0}
+[25.673719] (-) TimerEvent: {}
+[25.689555] (teamp_bringup) JobEnded: {'identifier': 'teamp_bringup', 'rc': 0}
+[25.773976] (-) TimerEvent: {}
+[25.874943] (-) TimerEvent: {}
+[25.975913] (-) TimerEvent: {}
+[26.077002] (-) TimerEvent: {}
+[26.177963] (-) TimerEvent: {}
+[26.279118] (-) TimerEvent: {}
+[26.380120] (-) TimerEvent: {}
+[26.481072] (-) TimerEvent: {}
+[26.582070] (-) TimerEvent: {}
+[26.683012] (-) TimerEvent: {}
+[26.783950] (-) TimerEvent: {}
+[26.885044] (-) TimerEvent: {}
+[26.986011] (-) TimerEvent: {}
+[27.087048] (-) TimerEvent: {}
+[27.188066] (-) TimerEvent: {}
+[27.289024] (-) TimerEvent: {}
+[27.389991] (-) TimerEvent: {}
+[27.490952] (-) TimerEvent: {}
+[27.591967] (-) TimerEvent: {}
+[27.692923] (-) TimerEvent: {}
+[27.793877] (-) TimerEvent: {}
+[27.894836] (-) TimerEvent: {}
+[27.995786] (-) TimerEvent: {}
+[28.096733] (-) TimerEvent: {}
+[28.197676] (-) TimerEvent: {}
+[28.298616] (-) TimerEvent: {}
+[28.399595] (-) TimerEvent: {}
+[28.500584] (-) TimerEvent: {}
+[28.601559] (-) TimerEvent: {}
+[28.702520] (-) TimerEvent: {}
+[28.803550] (-) TimerEvent: {}
+[28.904507] (-) TimerEvent: {}
+[29.005503] (-) TimerEvent: {}
+[29.106430] (-) TimerEvent: {}
+[29.207360] (-) TimerEvent: {}
+[29.308324] (-) TimerEvent: {}
+[29.409254] (-) TimerEvent: {}
+[29.510196] (-) TimerEvent: {}
+[29.611169] (-) TimerEvent: {}
+[29.712139] (-) TimerEvent: {}
+[29.813091] (-) TimerEvent: {}
+[29.914043] (-) TimerEvent: {}
+[30.015044] (-) TimerEvent: {}
+[30.116266] (-) TimerEvent: {}
+[30.217212] (-) TimerEvent: {}
+[30.318203] (-) TimerEvent: {}
+[30.419196] (-) TimerEvent: {}
+[30.520199] (-) TimerEvent: {}
+[30.621310] (-) TimerEvent: {}
+[30.722244] (-) TimerEvent: {}
+[30.823207] (-) TimerEvent: {}
+[30.924162] (-) TimerEvent: {}
+[31.025166] (-) TimerEvent: {}
+[31.126149] (-) TimerEvent: {}
+[31.227121] (-) TimerEvent: {}
+[31.293293] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[31.294167] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[31.294654] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar.h:36\x1b[m\x1b[K,\n'}
+[31.295092] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/src/sllidar_node.cpp:38\x1b[m\x1b[K:\n'}
+[31.295737] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[31.296196] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[31.296623] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[31.297072] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[31.297503] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar.h:36\x1b[m\x1b[K,\n'}
+[31.298001] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/src/sllidar_node.cpp:38\x1b[m\x1b[K:\n'}
+[31.298422] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[31.298850] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[31.299266] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[31.327342] (-) TimerEvent: {}
+[31.428330] (-) TimerEvent: {}
+[31.529295] (-) TimerEvent: {}
+[31.630249] (-) TimerEvent: {}
+[31.731227] (-) TimerEvent: {}
+[31.832179] (-) TimerEvent: {}
+[31.933128] (-) TimerEvent: {}
+[32.034085] (-) TimerEvent: {}
+[32.135035] (-) TimerEvent: {}
+[32.235996] (-) TimerEvent: {}
+[32.336956] (-) TimerEvent: {}
+[32.437930] (-) TimerEvent: {}
+[32.538888] (-) TimerEvent: {}
+[32.640256] (-) TimerEvent: {}
+[32.741269] (-) TimerEvent: {}
+[32.842220] (-) TimerEvent: {}
+[32.943164] (-) TimerEvent: {}
+[33.044118] (-) TimerEvent: {}
+[33.145102] (-) TimerEvent: {}
+[33.246060] (-) TimerEvent: {}
+[33.347013] (-) TimerEvent: {}
+[33.447975] (-) TimerEvent: {}
+[33.548947] (-) TimerEvent: {}
+[33.649914] (-) TimerEvent: {}
+[33.750869] (-) TimerEvent: {}
+[33.851884] (-) TimerEvent: {}
+[33.952836] (-) TimerEvent: {}
+[34.053801] (-) TimerEvent: {}
+[34.154772] (-) TimerEvent: {}
+[34.255723] (-) TimerEvent: {}
+[34.356683] (-) TimerEvent: {}
+[34.457642] (-) TimerEvent: {}
+[34.558600] (-) TimerEvent: {}
+[34.659561] (-) TimerEvent: {}
+[34.760517] (-) TimerEvent: {}
+[34.861503] (-) TimerEvent: {}
+[34.962494] (-) TimerEvent: {}
+[35.063443] (-) TimerEvent: {}
+[35.164414] (-) TimerEvent: {}
+[35.265369] (-) TimerEvent: {}
+[35.366332] (-) TimerEvent: {}
+[35.467285] (-) TimerEvent: {}
+[35.568265] (-) TimerEvent: {}
+[35.669238] (-) TimerEvent: {}
+[35.770193] (-) TimerEvent: {}
+[35.871146] (-) TimerEvent: {}
+[35.972146] (-) TimerEvent: {}
+[36.073077] (-) TimerEvent: {}
+[36.174091] (-) TimerEvent: {}
+[36.275133] (-) TimerEvent: {}
+[36.376112] (-) TimerEvent: {}
+[36.477096] (-) TimerEvent: {}
+[36.578034] (-) TimerEvent: {}
+[36.679045] (-) TimerEvent: {}
+[36.779969] (-) TimerEvent: {}
+[36.880883] (-) TimerEvent: {}
+[36.981856] (-) TimerEvent: {}
+[37.082788] (-) TimerEvent: {}
+[37.183718] (-) TimerEvent: {}
+[37.284702] (-) TimerEvent: {}
+[37.385633] (-) TimerEvent: {}
+[37.486583] (-) TimerEvent: {}
+[37.587525] (-) TimerEvent: {}
+[37.688452] (-) TimerEvent: {}
+[37.789370] (-) TimerEvent: {}
+[37.890296] (-) TimerEvent: {}
+[37.991278] (-) TimerEvent: {}
+[38.092209] (-) TimerEvent: {}
+[38.193148] (-) TimerEvent: {}
+[38.294084] (-) TimerEvent: {}
+[38.395006] (-) TimerEvent: {}
+[38.495951] (-) TimerEvent: {}
+[38.596908] (-) TimerEvent: {}
+[38.697846] (-) TimerEvent: {}
+[38.798753] (-) TimerEvent: {}
+[38.899666] (-) TimerEvent: {}
+[39.000622] (-) TimerEvent: {}
+[39.101575] (-) TimerEvent: {}
+[39.202530] (-) TimerEvent: {}
+[39.303454] (-) TimerEvent: {}
+[39.404450] (-) TimerEvent: {}
+[39.505333] (-) TimerEvent: {}
+[39.606259] (-) TimerEvent: {}
+[39.707173] (-) TimerEvent: {}
+[39.808203] (-) TimerEvent: {}
+[39.909210] (-) TimerEvent: {}
+[40.010222] (-) TimerEvent: {}
+[40.111254] (-) TimerEvent: {}
+[40.212247] (-) TimerEvent: {}
+[40.313240] (-) TimerEvent: {}
+[40.414252] (-) TimerEvent: {}
+[40.515245] (-) TimerEvent: {}
+[40.616247] (-) TimerEvent: {}
+[40.717275] (-) TimerEvent: {}
+[40.818294] (-) TimerEvent: {}
+[40.919321] (-) TimerEvent: {}
+[41.020328] (-) TimerEvent: {}
+[41.121368] (-) TimerEvent: {}
+[41.222373] (-) TimerEvent: {}
+[41.323389] (-) TimerEvent: {}
+[41.424371] (-) TimerEvent: {}
+[41.525485] (-) TimerEvent: {}
+[41.626506] (-) TimerEvent: {}
+[41.727533] (-) TimerEvent: {}
+[41.828560] (-) TimerEvent: {}
+[41.929617] (-) TimerEvent: {}
+[42.030671] (-) TimerEvent: {}
+[42.131901] (-) TimerEvent: {}
+[42.232832] (-) TimerEvent: {}
+[42.333764] (-) TimerEvent: {}
+[42.434690] (-) TimerEvent: {}
+[42.535632] (-) TimerEvent: {}
+[42.636567] (-) TimerEvent: {}
+[42.737498] (-) TimerEvent: {}
+[42.838435] (-) TimerEvent: {}
+[42.939650] (-) TimerEvent: {}
+[43.040601] (-) TimerEvent: {}
+[43.141586] (-) TimerEvent: {}
+[43.242495] (-) TimerEvent: {}
+[43.343421] (-) TimerEvent: {}
+[43.444371] (-) TimerEvent: {}
+[43.545336] (-) TimerEvent: {}
+[43.646276] (-) TimerEvent: {}
+[43.747226] (-) TimerEvent: {}
+[43.849834] (-) TimerEvent: {}
+[43.950781] (-) TimerEvent: {}
+[44.051796] (-) TimerEvent: {}
+[44.152770] (-) TimerEvent: {}
+[44.253688] (-) TimerEvent: {}
+[44.354620] (-) TimerEvent: {}
+[44.455511] (-) TimerEvent: {}
+[44.556434] (-) TimerEvent: {}
+[44.657347] (-) TimerEvent: {}
+[44.758253] (-) TimerEvent: {}
+[44.859183] (-) TimerEvent: {}
+[44.960084] (-) TimerEvent: {}
+[45.061036] (-) TimerEvent: {}
+[45.162127] (-) TimerEvent: {}
+[45.263105] (-) TimerEvent: {}
+[45.364016] (-) TimerEvent: {}
+[45.464977] (-) TimerEvent: {}
+[45.565893] (-) TimerEvent: {}
+[45.669489] (-) TimerEvent: {}
+[45.770414] (-) TimerEvent: {}
+[45.871364] (-) TimerEvent: {}
+[45.972280] (-) TimerEvent: {}
+[46.073230] (-) TimerEvent: {}
+[46.174143] (-) TimerEvent: {}
+[46.275050] (-) TimerEvent: {}
+[46.375952] (-) TimerEvent: {}
+[46.476844] (-) TimerEvent: {}
+[46.577745] (-) TimerEvent: {}
+[46.678724] (-) TimerEvent: {}
+[46.779660] (-) TimerEvent: {}
+[46.880583] (-) TimerEvent: {}
+[46.981519] (-) TimerEvent: {}
+[47.082423] (-) TimerEvent: {}
+[47.183324] (-) TimerEvent: {}
+[47.284248] (-) TimerEvent: {}
+[47.385260] (-) TimerEvent: {}
+[47.486210] (-) TimerEvent: {}
+[47.587108] (-) TimerEvent: {}
+[47.688028] (-) TimerEvent: {}
+[47.789019] (-) TimerEvent: {}
+[47.826027] (sllidar_ros2) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable sllidar_node\x1b[0m\n'}
+[47.889257] (-) TimerEvent: {}
+[47.990295] (-) TimerEvent: {}
+[48.091327] (-) TimerEvent: {}
+[48.192391] (-) TimerEvent: {}
+[48.293312] (-) TimerEvent: {}
+[48.394305] (-) TimerEvent: {}
+[48.495245] (-) TimerEvent: {}
+[48.596195] (-) TimerEvent: {}
+[48.697163] (-) TimerEvent: {}
+[48.798140] (-) TimerEvent: {}
+[48.899077] (-) TimerEvent: {}
+[49.000056] (-) TimerEvent: {}
+[49.100997] (-) TimerEvent: {}
+[49.201966] (-) TimerEvent: {}
+[49.302870] (-) TimerEvent: {}
+[49.403782] (-) TimerEvent: {}
+[49.504660] (-) TimerEvent: {}
+[49.605572] (-) TimerEvent: {}
+[49.706535] (-) TimerEvent: {}
+[49.807480] (-) TimerEvent: {}
+[49.908394] (-) TimerEvent: {}
+[50.009304] (-) TimerEvent: {}
+[50.110189] (-) TimerEvent: {}
+[50.193772] (sllidar_ros2) StdoutLine: {'line': b'[ 95%] Built target sllidar_node\n'}
+[50.210381] (-) TimerEvent: {}
+[50.311298] (-) TimerEvent: {}
+[50.412196] (-) TimerEvent: {}
+[50.513112] (-) TimerEvent: {}
+[50.614008] (-) TimerEvent: {}
+[50.714907] (-) TimerEvent: {}
+[50.815813] (-) TimerEvent: {}
+[50.916721] (-) TimerEvent: {}
+[51.017654] (-) TimerEvent: {}
+[51.118695] (-) TimerEvent: {}
+[51.219605] (-) TimerEvent: {}
+[51.320490] (-) TimerEvent: {}
+[51.421385] (-) TimerEvent: {}
+[51.522259] (-) TimerEvent: {}
+[51.623146] (-) TimerEvent: {}
+[51.724050] (-) TimerEvent: {}
+[51.824953] (-) TimerEvent: {}
+[51.925882] (-) TimerEvent: {}
+[52.026763] (-) TimerEvent: {}
+[52.127665] (-) TimerEvent: {}
+[52.228553] (-) TimerEvent: {}
+[52.329416] (-) TimerEvent: {}
+[52.430305] (-) TimerEvent: {}
+[52.535054] (-) TimerEvent: {}
+[52.635972] (-) TimerEvent: {}
+[52.736883] (-) TimerEvent: {}
+[52.837779] (-) TimerEvent: {}
+[52.938659] (-) TimerEvent: {}
+[53.039631] (-) TimerEvent: {}
+[53.140526] (-) TimerEvent: {}
+[53.241427] (-) TimerEvent: {}
+[53.342287] (-) TimerEvent: {}
+[53.443151] (-) TimerEvent: {}
+[53.544036] (-) TimerEvent: {}
+[53.644948] (-) TimerEvent: {}
+[53.745801] (-) TimerEvent: {}
+[53.846724] (-) TimerEvent: {}
+[53.947614] (-) TimerEvent: {}
+[54.048503] (-) TimerEvent: {}
+[54.149453] (-) TimerEvent: {}
+[54.250356] (-) TimerEvent: {}
+[54.351306] (-) TimerEvent: {}
+[54.452166] (-) TimerEvent: {}
+[54.553094] (-) TimerEvent: {}
+[54.653969] (-) TimerEvent: {}
+[54.754863] (-) TimerEvent: {}
+[54.855751] (-) TimerEvent: {}
+[54.956643] (-) TimerEvent: {}
+[55.057528] (-) TimerEvent: {}
+[55.158417] (-) TimerEvent: {}
+[55.259317] (-) TimerEvent: {}
+[55.360216] (-) TimerEvent: {}
+[55.461113] (-) TimerEvent: {}
+[55.562093] (-) TimerEvent: {}
+[55.662974] (-) TimerEvent: {}
+[55.714353] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffff7f2c49d0>) ParallelStatus: {'processing': ('sllidar_ros2',)}
+[55.763182] (-) TimerEvent: {}
+[55.864032] (-) TimerEvent: {}
+[55.964914] (-) TimerEvent: {}
+[56.065778] (-) TimerEvent: {}
+[56.166687] (-) TimerEvent: {}
+[56.267586] (-) TimerEvent: {}
+[56.368468] (-) TimerEvent: {}
+[56.469375] (-) TimerEvent: {}
+[56.570313] (-) TimerEvent: {}
+[56.671302] (-) TimerEvent: {}
+[56.772186] (-) TimerEvent: {}
+[56.873060] (-) TimerEvent: {}
+[56.973936] (-) TimerEvent: {}
+[57.074837] (-) TimerEvent: {}
+[57.175764] (-) TimerEvent: {}
+[57.276632] (-) TimerEvent: {}
+[57.377563] (-) TimerEvent: {}
+[57.478476] (-) TimerEvent: {}
+[57.579446] (-) TimerEvent: {}
+[57.680382] (-) TimerEvent: {}
+[57.781313] (-) TimerEvent: {}
+[57.882203] (-) TimerEvent: {}
+[57.983095] (-) TimerEvent: {}
+[58.083973] (-) TimerEvent: {}
+[58.184923] (-) TimerEvent: {}
+[58.286189] (-) TimerEvent: {}
+[58.387134] (-) TimerEvent: {}
+[58.488085] (-) TimerEvent: {}
+[58.589035] (-) TimerEvent: {}
+[58.690065] (-) TimerEvent: {}
+[58.791013] (-) TimerEvent: {}
+[58.892053] (-) TimerEvent: {}
+[58.993037] (-) TimerEvent: {}
+[59.094002] (-) TimerEvent: {}
+[59.194916] (-) TimerEvent: {}
+[59.295806] (-) TimerEvent: {}
+[59.396704] (-) TimerEvent: {}
+[59.497594] (-) TimerEvent: {}
+[59.598544] (-) TimerEvent: {}
+[59.699520] (-) TimerEvent: {}
+[59.800501] (-) TimerEvent: {}
+[59.901521] (-) TimerEvent: {}
+[60.002525] (-) TimerEvent: {}
+[60.103672] (-) TimerEvent: {}
+[60.204718] (-) TimerEvent: {}
+[60.305625] (-) TimerEvent: {}
+[60.406551] (-) TimerEvent: {}
+[60.507530] (-) TimerEvent: {}
+[60.608460] (-) TimerEvent: {}
+[60.709352] (-) TimerEvent: {}
+[60.810270] (-) TimerEvent: {}
+[60.911211] (-) TimerEvent: {}
+[61.012118] (-) TimerEvent: {}
+[61.113007] (-) TimerEvent: {}
+[61.213894] (-) TimerEvent: {}
+[61.314794] (-) TimerEvent: {}
+[61.415714] (-) TimerEvent: {}
+[61.516619] (-) TimerEvent: {}
+[61.617567] (-) TimerEvent: {}
+[61.718454] (-) TimerEvent: {}
+[61.819361] (-) TimerEvent: {}
+[61.920287] (-) TimerEvent: {}
+[62.021223] (-) TimerEvent: {}
+[62.122140] (-) TimerEvent: {}
+[62.223072] (-) TimerEvent: {}
+[62.323980] (-) TimerEvent: {}
+[62.424865] (-) TimerEvent: {}
+[62.525788] (-) TimerEvent: {}
+[62.626697] (-) TimerEvent: {}
+[62.727666] (-) TimerEvent: {}
+[62.828565] (-) TimerEvent: {}
+[62.929465] (-) TimerEvent: {}
+[63.030407] (-) TimerEvent: {}
+[63.131469] (-) TimerEvent: {}
+[63.232369] (-) TimerEvent: {}
+[63.333254] (-) TimerEvent: {}
+[63.434132] (-) TimerEvent: {}
+[63.535014] (-) TimerEvent: {}
+[63.635898] (-) TimerEvent: {}
+[63.736781] (-) TimerEvent: {}
+[63.837671] (-) TimerEvent: {}
+[63.938574] (-) TimerEvent: {}
+[64.039525] (-) TimerEvent: {}
+[64.140419] (-) TimerEvent: {}
+[64.241341] (-) TimerEvent: {}
+[64.342233] (-) TimerEvent: {}
+[64.443119] (-) TimerEvent: {}
+[64.544006] (-) TimerEvent: {}
+[64.644894] (-) TimerEvent: {}
+[64.745779] (-) TimerEvent: {}
+[64.846667] (-) TimerEvent: {}
+[64.947548] (-) TimerEvent: {}
+[65.048428] (-) TimerEvent: {}
+[65.149315] (-) TimerEvent: {}
+[65.250191] (-) TimerEvent: {}
+[65.351073] (-) TimerEvent: {}
+[65.452004] (-) TimerEvent: {}
+[65.552889] (-) TimerEvent: {}
+[65.653767] (-) TimerEvent: {}
+[65.754640] (-) TimerEvent: {}
+[65.855519] (-) TimerEvent: {}
+[65.956407] (-) TimerEvent: {}
+[66.057333] (-) TimerEvent: {}
+[66.158344] (-) TimerEvent: {}
+[66.259269] (-) TimerEvent: {}
+[66.360171] (-) TimerEvent: {}
+[66.461045] (-) TimerEvent: {}
+[66.561948] (-) TimerEvent: {}
+[66.662814] (-) TimerEvent: {}
+[66.763712] (-) TimerEvent: {}
+[66.864651] (-) TimerEvent: {}
+[66.965562] (-) TimerEvent: {}
+[67.066477] (-) TimerEvent: {}
+[67.167391] (-) TimerEvent: {}
+[67.268263] (-) TimerEvent: {}
+[67.369326] (-) TimerEvent: {}
+[67.442652] (sllidar_ros2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable sllidar_client\x1b[0m\n'}
+[67.469489] (-) TimerEvent: {}
+[67.570450] (-) TimerEvent: {}
+[67.671371] (-) TimerEvent: {}
+[67.772279] (-) TimerEvent: {}
+[67.873224] (-) TimerEvent: {}
+[67.974178] (-) TimerEvent: {}
+[68.075195] (-) TimerEvent: {}
+[68.176137] (-) TimerEvent: {}
+[68.277127] (-) TimerEvent: {}
+[68.378089] (-) TimerEvent: {}
+[68.479152] (-) TimerEvent: {}
+[68.580111] (-) TimerEvent: {}
+[68.681031] (-) TimerEvent: {}
+[68.782067] (-) TimerEvent: {}
+[68.883027] (-) TimerEvent: {}
+[68.983946] (-) TimerEvent: {}
+[69.085126] (-) TimerEvent: {}
+[69.186089] (-) TimerEvent: {}
+[69.287020] (-) TimerEvent: {}
+[69.387913] (-) TimerEvent: {}
+[69.488799] (-) TimerEvent: {}
+[69.589710] (-) TimerEvent: {}
+[69.690621] (-) TimerEvent: {}
+[69.791570] (-) TimerEvent: {}
+[69.892535] (-) TimerEvent: {}
+[69.993425] (-) TimerEvent: {}
+[70.094316] (-) TimerEvent: {}
+[70.195216] (-) TimerEvent: {}
+[70.296132] (-) TimerEvent: {}
+[70.397029] (-) TimerEvent: {}
+[70.497985] (-) TimerEvent: {}
+[70.598834] (-) TimerEvent: {}
+[70.699707] (-) TimerEvent: {}
+[70.800601] (-) TimerEvent: {}
+[70.855970] (sllidar_ros2) StdoutLine: {'line': b'[100%] Built target sllidar_client\n'}
+[70.900876] (-) TimerEvent: {}
+[70.914992] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[70.917512] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'install'}
+[70.969494] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/teamp_nav_ws/src/build/sllidar_ros2'], 'cwd': '/root/teamp_nav_ws/src/build/sllidar_ros2', 'env': OrderedDict([('LANGUAGE', 'en_US.UTF-8'), ('USER', 'root'), ('SSH_CLIENT', '192.168.31.232 63196 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/teamp_nav_ws'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1512'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:11.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/root/teamp_nav_ws/src/build/sllidar_ros2'), ('SSH_CONNECTION', '192.168.31.232 63196 192.168.31.17 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[71.001093] (-) TimerEvent: {}
+[71.008901] (sllidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[71.009766] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch\n'}
+[71.010280] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py\n'}
+[71.010976] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py\n'}
+[71.011779] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py\n'}
+[71.012597] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py\n'}
+[71.013378] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py\n'}
+[71.014071] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py\n'}
+[71.014817] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py\n'}
+[71.015585] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py\n'}
+[71.016330] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py\n'}
+[71.017067] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py\n'}
+[71.017842] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py\n'}
+[71.018566] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py\n'}
+[71.019264] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py\n'}
+[71.019985] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py\n'}
+[71.020731] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py\n'}
+[71.022154] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py\n'}
+[71.022912] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py\n'}
+[71.023663] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py\n'}
+[71.024393] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py\n'}
+[71.025300] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py\n'}
+[71.026133] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py\n'}
+[71.026841] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py\n'}
+[71.027608] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py\n'}
+[71.028336] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py\n'}
+[71.029060] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/rviz\n'}
+[71.029569] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz\n'}
+[71.030772] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node\n'}
+[71.043019] (sllidar_ros2) StdoutLine: {'line': b'-- Set runtime path of "/root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node" to ""\n'}
+[71.043822] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client\n'}
+[71.065522] (sllidar_ros2) StdoutLine: {'line': b'-- Set runtime path of "/root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client" to ""\n'}
+[71.066335] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2\n'}
+[71.066908] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2\n'}
+[71.067541] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh\n'}
+[71.068136] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv\n'}
+[71.068690] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh\n'}
+[71.069245] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv\n'}
+[71.069790] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash\n'}
+[71.070347] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh\n'}
+[71.070849] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh\n'}
+[71.071416] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv\n'}
+[71.071930] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/package.dsv\n'}
+[71.072641] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2\n'}
+[71.073314] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[71.073865] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[71.074418] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake\n'}
+[71.074925] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake\n'}
+[71.075419] (sllidar_ros2) StdoutLine: {'line': b'-- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/package.xml\n'}
+[71.085162] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[71.101338] (-) TimerEvent: {}
+[71.182413] (sllidar_ros2) JobEnded: {'identifier': 'sllidar_ros2', 'rc': 0}
+[71.202554] (-) TimerEvent: {}
+[71.202985] (-) EventReactorShutdown: {}

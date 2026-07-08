@@ -1,0 +1,557 @@
+[2.720s] Invoking command in '/root/teamp_nav_ws/src/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2
+[4.094s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.249s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.941s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[6.239s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.274s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.341s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.440s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.568s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.913s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.931s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.402s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[7.545s] -- Found FastRTPS: /opt/ros/humble/include  
+[7.752s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.824s] -- Looking for pthread.h
+[8.278s] -- Looking for pthread.h - found
+[8.279s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.695s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.701s] -- Found Threads: TRUE  
+[9.123s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[9.385s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[9.956s] -- Configuring done
+[10.042s] -- Generating done
+[10.084s] -- Build files have been written to: /root/teamp_nav_ws/src/build/sllidar_ros2
+[10.146s] Invoked command in '/root/teamp_nav_ws/src/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2
+[10.158s] Invoking command in '/root/teamp_nav_ws/src/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/src/build/sllidar_ros2 -- -j8 -l8
+[10.389s] [ 15%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/src/sllidar_node.cpp.o[0m
+[10.391s] [ 15%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[10.395s] [ 15%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[10.396s] [ 20%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/timer.cpp.o[0m
+[10.401s] [ 25%] [32mBuilding CXX object CMakeFiles/sllidar_client.dir/src/sllidar_client.cpp.o[0m
+[10.413s] [ 30%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[10.444s] [ 35%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[10.455s] [ 40%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[13.903s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[13.904s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[13.904s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[13.905s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[13.906s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[13.907s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.907s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[13.908s]       |                [01;35m[K^[m[K
+[13.909s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[13.911s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[13.912s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[13.913s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[13.913s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[13.914s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.915s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[13.916s]       |                    [01;35m[K^[m[K
+[14.023s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[14.024s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[14.024s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.025s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[14.026s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[14.027s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.028s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[14.028s]       |                [01;35m[K^[m[K
+[14.029s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[14.029s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[14.030s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.031s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[14.031s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[14.032s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.033s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[14.033s]       |                    [01;35m[K^[m[K
+[14.115s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[14.116s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[14.116s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.118s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.118s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.119s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[14.120s]       |                [01;35m[K^[m[K
+[14.120s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[14.121s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[14.122s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.123s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.123s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.124s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[14.125s]       |                    [01;35m[K^[m[K
+[14.298s] [ 45%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+[14.309s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[14.310s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[14.311s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.312s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[14.313s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[14.313s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.314s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[14.315s]       |                [01;35m[K^[m[K
+[14.315s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[14.316s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[14.317s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[14.317s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[14.318s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[14.318s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[14.319s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[14.320s]       |                    [01;35m[K^[m[K
+[14.654s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/arch_linux.h:42[m[K,
+[14.655s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:41[m[K,
+[14.655s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.656s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:[m[K In member function ‘[01m[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress*, const void*, size_t)[m[K’:
+[14.657s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:733:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[14.657s]   733 |             assert([01;35m[Kans == len[m[K);
+[14.658s]       |                    [01;35m[K~~~~^~~~~~[m[K
+[15.154s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)[m[K’:
+[15.155s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.155s]    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
+[15.156s]       |                                                                 [01;35m[K~~~~~~~~~^~~~~[m[K
+[15.164s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::flush(_u32)[m[K’:
+[15.165s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:281:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.166s]   281 | void raw_serial::flush( [01;35m[K_u32 flags[m[K)
+[15.167s]       |                         [01;35m[K~~~~~^~~~~[m[K
+[15.168s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)[m[K’:
+[15.169s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:286:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.174s]   286 | int raw_serial::waitforsent([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[15.174s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[15.177s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)[m[K’:
+[15.179s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:292:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.180s]   292 | int raw_serial::waitforrecv([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[15.181s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[15.199s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::cancelOperation()[m[K’:
+[15.200s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K-Wunused-value[m[K]
+[15.202s]   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
+[15.203s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[15.390s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
+[15.392s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[15.393s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.394s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[15.395s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[15.395s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.396s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[15.397s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[15.398s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.398s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[15.399s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[15.400s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.401s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[15.401s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[15.402s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[15.403s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.403s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[15.404s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[15.405s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.405s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[15.406s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[15.407s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.407s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[15.433s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[15.436s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.437s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[15.438s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[15.468s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:[m[K In member function ‘[01m[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::_onScanNodeDenseCapsuleData(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)[m[K’:
+[15.469s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on cast result type [[01;35m[K-Wignored-qualifiers[m[K]
+[15.469s]   763 |             const int dist = [01;35m[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)[m[K;
+[15.471s]       |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[15.522s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
+[15.524s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[15.525s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.526s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[15.529s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[15.530s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.531s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[15.532s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[15.532s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.533s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[15.535s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[15.536s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.536s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[15.537s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[15.538s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[15.538s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.539s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[15.540s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[15.541s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.557s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[15.558s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[15.559s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.559s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[15.560s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[15.561s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[15.562s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[15.563s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[16.007s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
+[16.007s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[16.008s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.009s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[16.010s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[16.010s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.011s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[16.012s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[16.013s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.013s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[16.014s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[16.015s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.015s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[16.016s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[16.017s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[16.017s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.018s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[16.019s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[16.019s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.020s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[16.021s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[16.021s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.044s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[16.045s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[16.046s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[16.046s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[16.047s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[16.048s] [ 50%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/hal/thread.cpp.o[0m
+[16.070s] [ 55%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/rplidar_driver.cpp.o[0m
+[16.754s] [ 60%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_async_transceiver.cpp.o[0m
+[16.994s] [ 65%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_crc.cpp.o[0m
+[17.102s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
+[17.103s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_crc.h:36[m[K,
+[17.103s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_crc.cpp:33[m[K:
+[17.105s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.105s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[17.106s]       |                [01;35m[K^[m[K
+[17.106s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_crc.h:36[m[K,
+[17.107s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_crc.cpp:33[m[K:
+[17.108s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.109s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[17.110s]       |                    [01;35m[K^[m[K
+[17.241s] [ 70%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+[17.377s] [ 75%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[17.422s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[17.423s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[17.424s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[17.425s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[17.425s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[17.426s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.427s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[17.427s]       |                [01;35m[K^[m[K
+[17.429s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[17.429s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[17.430s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[17.431s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[17.431s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[17.432s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.433s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[17.433s]       |                    [01;35m[K^[m[K
+[19.090s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
+[19.091s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[19.092s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.093s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[19.093s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[19.094s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.095s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[19.095s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[19.096s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.097s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[19.097s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[19.098s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.098s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[19.099s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[19.100s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[19.101s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.102s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[19.102s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[19.103s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.104s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[19.104s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[19.105s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.105s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[19.106s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[19.107s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.107s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[19.108s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[19.233s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[19.234s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[19.235s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[19.236s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:35[m[K:
+[19.237s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[19.238s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[19.238s]       |                [01;35m[K^[m[K
+[19.239s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[19.240s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[19.240s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
+[19.241s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:35[m[K:
+[19.242s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[19.242s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[19.243s]       |                    [01;35m[K^[m[K
+[19.371s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[19.372s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[19.372s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[19.373s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33[m[K:
+[19.374s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[19.375s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[19.376s]       |                [01;35m[K^[m[K
+[19.376s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[19.377s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[19.378s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[19.378s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33[m[K:
+[19.379s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[19.380s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[19.380s]       |                    [01;35m[K^[m[K
+[19.597s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/hal/thread.cpp:43[m[K:
+[19.598s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:[m[K In static member function ‘[01m[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)[m[K’:
+[19.599s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:52:57:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K-Wcast-function-type[m[K]
+[19.600s]    52 |     pthread_create((pthread_t *)&newborn._handle, NULL, [01;35m[K(void * (*)(void *))proc[m[K, data);
+[19.601s]       |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[19.603s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:[m[K In member function ‘[01m[Ku_result rp::hal::Thread::join(long unsigned int)[m[K’:
+[19.604s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.605s]   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
+[19.605s]       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+[20.006s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[20.007s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[20.008s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.008s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[20.010s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.011s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[20.011s]       |                [01;35m[K^[m[K
+[20.012s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[20.013s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[20.013s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.014s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[20.017s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.017s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[20.018s]       |                    [01;35m[K^[m[K
+[20.092s] [ 80%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
+[20.158s] [ 85%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_tcp_channel.cpp.o[0m
+[20.324s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[20.325s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[20.325s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.326s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[20.327s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.327s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[20.328s]       |                [01;35m[K^[m[K
+[20.333s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[20.333s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[20.334s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.335s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[20.335s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.336s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[20.337s]       |                    [01;35m[K^[m[K
+[20.389s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
+[20.390s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
+[20.391s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.392s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[20.393s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.394s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[20.395s]       |                [01;35m[K^[m[K
+[20.395s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36[m[K,
+[20.396s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/rplidar.h:40[m[K,
+[20.397s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
+[20.398s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[20.399s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.399s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[20.400s]       |                    [01;35m[K^[m[K
+[20.818s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::connect(const char*, _u32, _u32)[m[K’:
+[20.819s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[20.821s]    67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
+[20.822s]       |                                                                        [01;35m[K~~~~~^~~~[m[K
+[20.825s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::reset(_u32)[m[K’:
+[20.827s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:101:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[20.828s]   101 |     u_result RPlidarDriver::reset([01;35m[K_u32 timeout[m[K)
+[20.829s]       |                                   [01;35m[K~~~~~^~~~~~~[m[K
+[20.836s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t*, size_t&)[m[K’:
+[20.838s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodebuffer[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[20.839s]   180 |     u_result RPlidarDriver::getScanDataWithInterval([01;35m[Krplidar_response_measurement_node_t * nodebuffer[m[K, size_t & count)
+[20.840s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[20.842s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:44[m[K:
+[20.843s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[20.845s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[20.846s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[20.847s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[20.849s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcount[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[20.850s]   180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, [01;35m[Ksize_t & count[m[K)
+[20.850s]       |                                                                                                       [01;35m[K~~~~~~~~~^~~~~[m[K
+[21.758s] [ 90%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_udp_channel.cpp.o[0m
+[22.201s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
+[22.203s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[22.204s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33[m[K:
+[22.205s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[22.206s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[22.206s]       |                [01;35m[K^[m[K
+[22.207s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[22.208s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33[m[K:
+[22.211s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[22.212s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[22.212s]       |                    [01;35m[K^[m[K
+[22.372s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:50[m[K:
+[22.372s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[22.373s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.374s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[22.375s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[22.376s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.376s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[22.377s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[22.378s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.378s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[22.379s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[22.380s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.380s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[22.381s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[22.382s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[22.383s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.384s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[22.384s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[22.385s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.386s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[22.386s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[22.387s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.388s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[22.389s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[22.389s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.390s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[22.390s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[22.421s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
+[22.423s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[22.423s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[22.424s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[22.425s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[22.425s]       |                [01;35m[K^[m[K
+[22.426s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[22.427s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[22.428s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[22.429s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[22.429s]       |                    [01;35m[K^[m[K
+[22.438s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:51[m[K:
+[22.438s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[22.439s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.440s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[22.440s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[22.446s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
+[22.447s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[22.448s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.449s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[22.449s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[22.456s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::TcpChannel::setStatus(_u32)[m[K’:
+[22.458s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:109:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.459s]   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[22.459s]       |                        [01;35m[K~~~~~^~~~[m[K
+[22.607s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::reset(sl_u32)[m[K’:
+[22.608s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:511:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.608s]   511 |         sl_result reset([01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[22.609s]       |                         [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[22.638s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::startScan(bool, bool, sl_u32, sl::LidarScanMode*)[m[K’:
+[22.639s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:586:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.639s]   586 |         sl_result startScan(bool force, bool useTypicalScan, [01;35m[Ksl_u32 options = 0[m[K, LidarScanMode* outUsedScanMode = nullptr)
+[22.640s]       |                                                              [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[22.652s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::stop(sl_u32)[m[K’:
+[22.652s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:763:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.653s]   763 |         sl_result stop([01;35m[Ksl_u32 timeout = DEFAULT_TIMEOUT[m[K)
+[22.654s]       |                        [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[22.665s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getFrequency(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)[m[K’:
+[22.666s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:880:110:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodes[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.666s]   880 |         sl_result getFrequency(const LidarScanMode& scanMode, [01;35m[Kconst sl_lidar_response_measurement_node_hq_t* nodes[m[K, size_t count, float& frequency)
+[22.667s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[22.685s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getMotorInfo(sl::LidarMotorInfo&, sl_u32)[m[K’:
+[22.686s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1023:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.687s]  1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, [01;35m[Ksl_u32 timeoutInMs[m[K)
+[22.688s]       |                                                           [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[22.698s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Ku_result sl::SlamtecLidarDriver::getScanModeCount(sl_u16&, sl_u32)[m[K’:
+[22.698s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1199:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[22.699s]  1199 |         u_result getScanModeCount(sl_u16& modeCount, [01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[22.700s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[23.022s] /root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp: In instantiation of ‘[01m[Kvoid sl::RawSampleNodeHolder<T>::pushNode(_u64, const T*) [with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int][m[K’:
+[23.023s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1648:42:[m[K   required from here
+[23.024s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:202:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp_uS[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[23.024s]   202 |         void pushNode([01;35m[K_u64 timestamp_uS[m[K, const T* node)
+[23.027s]       |                       [01;35m[K~~~~~^~~~~~~~~~~~[m[K
+[23.461s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
+[23.461s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[23.462s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33[m[K:
+[23.463s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[23.464s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[23.464s]       |                [01;35m[K^[m[K
+[23.465s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[23.465s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33[m[K:
+[23.466s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[23.466s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[23.467s]       |                    [01;35m[K^[m[K
+[23.490s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::UdpChannel::setStatus(_u32)[m[K’:
+[23.491s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:112:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[23.492s]   112 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[23.493s]       |                        [01;35m[K~~~~~^~~~[m[K
+[23.757s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:[m[K At global scope:
+[23.757s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:83:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)[m[K’ defined but not used [[01;35m[K-Wunused-function[m[K]
+[23.758s]    83 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)
+[23.758s]       |                 [01;35m[K^~~~~~~[m[K
+[23.759s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:75:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)[m[K’ defined but not used [[01;35m[K-Wunused-function[m[K]
+[23.759s]    75 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)
+[23.760s]       |                 [01;35m[K^~~~~~~[m[K
+[23.760s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:70:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::printDeprecationWarn(const char*, const char*)[m[K’ defined but not used [[01;35m[K-Wunused-function[m[K]
+[23.761s]    70 |     static void [01;35m[KprintDeprecationWarn[m[K(const char* fn, const char* replacement)
+[23.761s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[31.224s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
+[31.225s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[31.225s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar.h:36[m[K,
+[31.226s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/src/sllidar_node.cpp:38[m[K:
+[31.226s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K-Wpedantic[m[K]
+[31.227s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[31.227s]       |                [01;35m[K^[m[K
+[31.228s] In file included from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
+[31.228s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar.h:36[m[K,
+[31.229s]                  from [01m[K/root/teamp_nav_ws/src/sllidar_ros2/src/sllidar_node.cpp:38[m[K:
+[31.229s] [01m[K/root/teamp_nav_ws/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K-Wpedantic[m[K]
+[31.229s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[31.230s]       |                    [01;35m[K^[m[K
+[47.757s] [ 95%] [32m[1mLinking CXX executable sllidar_node[0m
+[50.125s] [ 95%] Built target sllidar_node
+[67.373s] [100%] [32m[1mLinking CXX executable sllidar_client[0m
+[70.787s] [100%] Built target sllidar_client
+[70.846s] Invoked command in '/root/teamp_nav_ws/src/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/teamp_nav_ws/src/build/sllidar_ros2 -- -j8 -l8
+[70.904s] Invoking command in '/root/teamp_nav_ws/src/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/src/build/sllidar_ros2
+[70.940s] -- Install configuration: ""
+[70.940s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch
+[70.941s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py
+[70.942s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py
+[70.942s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py
+[70.943s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py
+[70.944s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py
+[70.945s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py
+[70.945s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py
+[70.946s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py
+[70.947s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py
+[70.948s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py
+[70.948s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py
+[70.949s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py
+[70.950s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py
+[70.951s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py
+[70.951s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py
+[70.953s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py
+[70.953s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py
+[70.954s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py
+[70.955s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py
+[70.956s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py
+[70.957s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py
+[70.957s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py
+[70.958s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py
+[70.959s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py
+[70.960s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/rviz
+[70.960s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz
+[70.961s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node
+[70.974s] -- Set runtime path of "/root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node" to ""
+[70.974s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client
+[70.996s] -- Set runtime path of "/root/teamp_nav_ws/src/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client" to ""
+[70.997s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2
+[70.997s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2
+[70.998s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh
+[70.999s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv
+[70.999s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh
+[71.000s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv
+[71.000s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash
+[71.001s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh
+[71.001s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh
+[71.002s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv
+[71.002s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/package.dsv
+[71.003s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2
+[71.004s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+[71.004s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[71.005s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake
+[71.005s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake
+[71.006s] -- Installing: /root/teamp_nav_ws/src/install/sllidar_ros2/share/sllidar_ros2/package.xml
+[71.023s] Invoked command in '/root/teamp_nav_ws/src/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/teamp_nav_ws/src/build/sllidar_ros2

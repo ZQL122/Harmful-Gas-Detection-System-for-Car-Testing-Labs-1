@@ -1,0 +1,5 @@
+  File "/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/serial_bridge_node.py", line 538
+    self.serial.write(frame)
+    ^^^^
+SyntaxError: expected 'except' or 'finally' block
+

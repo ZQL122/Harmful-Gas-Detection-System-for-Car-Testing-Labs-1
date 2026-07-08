@@ -1,0 +1,131 @@
+[0.000000] (-) TimerEvent: {}
+[0.000534] (-) JobUnselected: {'identifier': 'lslidar_driver'}
+[0.001364] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.002620] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.003490] (-) JobUnselected: {'identifier': 'teamp_lidar_driver'}
+[0.004369] (-) JobUnselected: {'identifier': 'teamp_navigation'}
+[0.004604] (-) JobUnselected: {'identifier': 'teamp_serial_bridge'}
+[0.004829] (teamp_bringup) JobQueued: {'identifier': 'teamp_bringup', 'dependencies': OrderedDict([('teamp_lidar_driver', '/root/teamp_nav_ws/install/teamp_lidar_driver'), ('teamp_serial_bridge', '/root/teamp_nav_ws/install/teamp_serial_bridge')])}
+[0.004982] (teamp_bringup) JobStarted: {'identifier': 'teamp_bringup'}
+[0.098809] (-) TimerEvent: {}
+[0.199506] (-) TimerEvent: {}
+[0.300004] (-) TimerEvent: {}
+[0.400522] (-) TimerEvent: {}
+[0.501007] (-) TimerEvent: {}
+[0.601477] (-) TimerEvent: {}
+[0.701935] (-) TimerEvent: {}
+[0.802396] (-) TimerEvent: {}
+[0.902843] (-) TimerEvent: {}
+[1.003289] (-) TimerEvent: {}
+[1.103737] (-) TimerEvent: {}
+[1.204179] (-) TimerEvent: {}
+[1.304623] (-) TimerEvent: {}
+[1.405126] (-) TimerEvent: {}
+[1.505676] (-) TimerEvent: {}
+[1.606194] (-) TimerEvent: {}
+[1.706661] (-) TimerEvent: {}
+[1.807117] (-) TimerEvent: {}
+[1.907569] (-) TimerEvent: {}
+[2.008008] (-) TimerEvent: {}
+[2.108475] (-) TimerEvent: {}
+[2.208934] (-) TimerEvent: {}
+[2.310541] (-) TimerEvent: {}
+[2.411011] (-) TimerEvent: {}
+[2.511459] (-) TimerEvent: {}
+[2.611898] (-) TimerEvent: {}
+[2.712346] (-) TimerEvent: {}
+[2.812811] (-) TimerEvent: {}
+[2.913253] (-) TimerEvent: {}
+[3.013686] (-) TimerEvent: {}
+[3.114124] (-) TimerEvent: {}
+[3.214560] (-) TimerEvent: {}
+[3.315016] (-) TimerEvent: {}
+[3.415518] (-) TimerEvent: {}
+[3.515969] (-) TimerEvent: {}
+[3.616418] (-) TimerEvent: {}
+[3.716869] (-) TimerEvent: {}
+[3.817309] (-) TimerEvent: {}
+[3.917746] (-) TimerEvent: {}
+[4.018178] (-) TimerEvent: {}
+[4.118617] (-) TimerEvent: {}
+[4.219054] (-) TimerEvent: {}
+[4.319520] (-) TimerEvent: {}
+[4.419979] (-) TimerEvent: {}
+[4.520401] (-) TimerEvent: {}
+[4.620817] (-) TimerEvent: {}
+[4.721236] (-) TimerEvent: {}
+[4.821644] (-) TimerEvent: {}
+[4.922073] (-) TimerEvent: {}
+[5.022518] (-) TimerEvent: {}
+[5.122952] (-) TimerEvent: {}
+[5.223385] (-) TimerEvent: {}
+[5.323833] (-) TimerEvent: {}
+[5.424303] (-) TimerEvent: {}
+[5.524751] (-) TimerEvent: {}
+[5.625229] (-) TimerEvent: {}
+[5.725974] (-) TimerEvent: {}
+[5.826464] (-) TimerEvent: {}
+[5.906369] (teamp_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/teamp_nav_ws/build/teamp_bringup/build', '--no-deps', 'symlink_data'], 'cwd': '/root/teamp_nav_ws/build/teamp_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'root', 'SSH_CLIENT': '192.168.128.100 59638 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'OLDPWD': '/root', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'PS1': '', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', 'DEBUGINFOD_URLS': '', 'TROS_DISTRO': 'humble', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '541', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/tros/humble/bin:/opt/ros/humble/bin:/usr/bin:/root/.npm-global/bin:/root/.local/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/root/teamp_nav_ws/install/teamp_serial_bridge:/root/teamp_nav_ws/install/teamp_lidar_driver:/opt/tros/humble:/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/root/teamp_nav_ws/build/teamp_bringup', 'SSH_CONNECTION': '192.168.128.100 59638 192.168.128.10 22', 'PYTHONPATH': '/root/teamp_nav_ws/build/teamp_bringup/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:/root/teamp_nav_ws/build/teamp_lidar_driver:/root/teamp_nav_ws/install/teamp_lidar_driver/lib/python3.10/site-packages:/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/tros/humble'}, 'shell': False}
+[5.926641] (-) TimerEvent: {}
+[6.027099] (-) TimerEvent: {}
+[6.127539] (-) TimerEvent: {}
+[6.227975] (-) TimerEvent: {}
+[6.328414] (-) TimerEvent: {}
+[6.428859] (-) TimerEvent: {}
+[6.529297] (-) TimerEvent: {}
+[6.629745] (-) TimerEvent: {}
+[6.730183] (-) TimerEvent: {}
+[6.830616] (-) TimerEvent: {}
+[6.931052] (-) TimerEvent: {}
+[7.031483] (-) TimerEvent: {}
+[7.131914] (-) TimerEvent: {}
+[7.232351] (-) TimerEvent: {}
+[7.332822] (-) TimerEvent: {}
+[7.433289] (-) TimerEvent: {}
+[7.533725] (-) TimerEvent: {}
+[7.634161] (-) TimerEvent: {}
+[7.734596] (-) TimerEvent: {}
+[7.835039] (-) TimerEvent: {}
+[7.935526] (-) TimerEvent: {}
+[8.035959] (-) TimerEvent: {}
+[8.068904] (teamp_bringup) StdoutLine: {'line': b'running develop\n'}
+[8.136147] (-) TimerEvent: {}
+[8.236593] (-) TimerEvent: {}
+[8.337058] (-) TimerEvent: {}
+[8.437538] (-) TimerEvent: {}
+[8.538020] (-) TimerEvent: {}
+[8.638458] (-) TimerEvent: {}
+[8.738887] (-) TimerEvent: {}
+[8.839322] (-) TimerEvent: {}
+[8.939761] (-) TimerEvent: {}
+[9.040203] (-) TimerEvent: {}
+[9.140643] (-) TimerEvent: {}
+[9.241078] (-) TimerEvent: {}
+[9.341519] (-) TimerEvent: {}
+[9.441952] (-) TimerEvent: {}
+[9.542387] (-) TimerEvent: {}
+[9.580385] (teamp_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[9.642589] (-) TimerEvent: {}
+[9.686971] (teamp_bringup) StdoutLine: {'line': b'writing teamp_bringup.egg-info/PKG-INFO\n'}
+[9.690335] (teamp_bringup) StdoutLine: {'line': b'writing dependency_links to teamp_bringup.egg-info/dependency_links.txt\n'}
+[9.692616] (teamp_bringup) StdoutLine: {'line': b'writing requirements to teamp_bringup.egg-info/requires.txt\n'}
+[9.693595] (teamp_bringup) StdoutLine: {'line': b'writing top-level names to teamp_bringup.egg-info/top_level.txt\n'}
+[9.742780] (-) TimerEvent: {}
+[9.843287] (-) TimerEvent: {}
+[9.922142] (teamp_bringup) StdoutLine: {'line': b"reading manifest file 'teamp_bringup.egg-info/SOURCES.txt'\n"}
+[9.932309] (teamp_bringup) StdoutLine: {'line': b"writing manifest file 'teamp_bringup.egg-info/SOURCES.txt'\n"}
+[9.943450] (-) TimerEvent: {}
+[10.043891] (-) TimerEvent: {}
+[10.048770] (teamp_bringup) StdoutLine: {'line': b'running build_ext\n'}
+[10.049909] (teamp_bringup) StdoutLine: {'line': b'Creating /root/teamp_nav_ws/install/teamp_bringup/lib/python3.10/site-packages/teamp-bringup.egg-link (link to .)\n'}
+[10.054679] (teamp_bringup) StdoutLine: {'line': b'\n'}
+[10.055348] (teamp_bringup) StdoutLine: {'line': b'Installed /root/teamp_nav_ws/build/teamp_bringup\n'}
+[10.055874] (teamp_bringup) StdoutLine: {'line': b'running symlink_data\n'}
+[10.059124] (teamp_bringup) StdoutLine: {'line': b'symbolically linking /root/teamp_nav_ws/build/teamp_bringup/config/nav2_params.yaml -> /root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config\n'}
+[10.059992] (teamp_bringup) StderrLine: {'line': b"error: [Errno 17] File exists: '/root/teamp_nav_ws/build/teamp_bringup/config/nav2_params.yaml' -> '/root/teamp_nav_ws/install/teamp_bringup/share/teamp_bringup/config/nav2_params.yaml'\n"}
+[10.144083] (-) TimerEvent: {}
+[10.244559] (-) TimerEvent: {}
+[10.341684] (teamp_bringup) CommandEnded: {'returncode': 1}
+[10.344680] (-) TimerEvent: {}
+[10.344969] (teamp_bringup) JobEnded: {'identifier': 'teamp_bringup', 'rc': 1}
+[10.353444] (-) EventReactorShutdown: {}

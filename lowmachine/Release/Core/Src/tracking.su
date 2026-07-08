@@ -1,0 +1,6 @@
+../Core/Src/tracking.c:48:6:Tracking_ReadSensors	16	static
+../Core/Src/tracking.c:57:6:Tracking_Process	24	static
+../Core/Src/tracking.c:122:6:Tracking_Init	0	static
+../Core/Src/tracking.c:133:6:Tracking_Enable	16	static
+../Core/Src/tracking.c:150:6:Tracking_Disable	16	static
+../Core/Src/tracking.c:164:6:Tracking_CheckSwitch	24	static

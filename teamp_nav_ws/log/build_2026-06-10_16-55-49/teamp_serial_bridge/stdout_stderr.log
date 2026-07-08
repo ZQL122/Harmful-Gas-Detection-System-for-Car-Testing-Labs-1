@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing teamp_serial_bridge.egg-info/PKG-INFO
+writing dependency_links to teamp_serial_bridge.egg-info/dependency_links.txt
+writing entry points to teamp_serial_bridge.egg-info/entry_points.txt
+writing requirements to teamp_serial_bridge.egg-info/requires.txt
+writing top-level names to teamp_serial_bridge.egg-info/top_level.txt
+reading manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)
+Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge
+
+Installed /root/teamp_nav_ws/build/teamp_serial_bridge
+running symlink_data
+symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages
+symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge

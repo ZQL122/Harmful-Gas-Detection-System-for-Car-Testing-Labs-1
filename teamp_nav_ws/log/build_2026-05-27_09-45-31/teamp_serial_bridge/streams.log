@@ -1,0 +1,19 @@
+[7.966s] Invoking command in '/root/teamp_nav_ws/build/teamp_serial_bridge': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build --no-deps symlink_data --force
+[10.010s] running develop
+[11.318s] running egg_info
+[11.423s] writing teamp_serial_bridge.egg-info/PKG-INFO
+[11.427s] writing dependency_links to teamp_serial_bridge.egg-info/dependency_links.txt
+[11.429s] writing entry points to teamp_serial_bridge.egg-info/entry_points.txt
+[11.431s] writing requirements to teamp_serial_bridge.egg-info/requires.txt
+[11.432s] writing top-level names to teamp_serial_bridge.egg-info/top_level.txt
+[11.652s] reading manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+[11.663s] writing manifest file 'teamp_serial_bridge.egg-info/SOURCES.txt'
+[11.779s] running build_ext
+[11.780s] Creating /root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp-serial-bridge.egg-link (link to .)
+[11.784s] Installing serial_bridge_node script to /root/teamp_nav_ws/install/teamp_serial_bridge/lib/teamp_serial_bridge
+[11.786s] 
+[11.787s] Installed /root/teamp_nav_ws/build/teamp_serial_bridge
+[11.787s] running symlink_data
+[11.789s] symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/resource/teamp_serial_bridge -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/ament_index/resource_index/packages
+[11.790s] symbolically linking /root/teamp_nav_ws/build/teamp_serial_bridge/package.xml -> /root/teamp_nav_ws/install/teamp_serial_bridge/share/teamp_serial_bridge
+[12.091s] Invoked command in '/root/teamp_nav_ws/build/teamp_serial_bridge' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_serial_bridge/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/teamp_nav_ws/build/teamp_serial_bridge/build --no-deps symlink_data --force

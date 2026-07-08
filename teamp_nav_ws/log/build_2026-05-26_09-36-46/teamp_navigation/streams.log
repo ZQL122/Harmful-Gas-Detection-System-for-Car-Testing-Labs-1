@@ -1,0 +1,105 @@
+[8.117s] Invoking command in '/root/teamp_nav_ws/build/teamp_navigation': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_navigation/build
+[8.966s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[8.966s] !!
+[8.967s] 
+[8.968s]         ********************************************************************************
+[8.968s]         Usage of dash-separated 'script-dir' will not be supported in future
+[8.968s]         versions. Please use the underscore name 'script_dir' instead.
+[8.969s] 
+[8.969s]         This deprecation is overdue, please update your project and remove deprecated
+[8.970s]         calls to avoid build errors in the future.
+[8.970s] 
+[8.971s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[8.971s]         ********************************************************************************
+[8.972s] 
+[8.972s] !!
+[8.973s]   opt = self._enforce_underscore(opt, section)
+[9.282s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[9.282s] !!
+[9.283s] 
+[9.284s]         ********************************************************************************
+[9.284s]         Usage of dash-separated 'script-dir' will not be supported in future
+[9.285s]         versions. Please use the underscore name 'script_dir' instead.
+[9.285s]         (Affected: teamp_navigation).
+[9.286s] 
+[9.286s]         This deprecation is overdue, please update your project and remove deprecated
+[9.287s]         calls to avoid build errors in the future.
+[9.287s] 
+[9.288s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[9.288s]         ********************************************************************************
+[9.289s] 
+[9.289s] !!
+[9.290s]   opt = self._enforce_underscore(opt, section)
+[10.000s] running develop
+[11.316s] Removing /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp-navigation.egg-link (link to .)
+[11.987s] Invoked command in '/root/teamp_nav_ws/build/teamp_navigation' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/teamp_nav_ws/build/teamp_navigation/build
+[11.988s] Invoking command in '/root/teamp_nav_ws/src/teamp_navigation': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_navigation build --build-base /root/teamp_nav_ws/build/teamp_navigation/build install --record /root/teamp_nav_ws/build/teamp_navigation/install.log --install-scripts $base/lib/teamp_navigation --single-version-externally-managed install_data --force
+[12.600s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[12.600s] !!
+[12.601s] 
+[12.601s]         ********************************************************************************
+[12.602s]         Usage of dash-separated 'script-dir' will not be supported in future
+[12.602s]         versions. Please use the underscore name 'script_dir' instead.
+[12.602s] 
+[12.603s]         This deprecation is overdue, please update your project and remove deprecated
+[12.603s]         calls to avoid build errors in the future.
+[12.604s] 
+[12.604s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[12.605s]         ********************************************************************************
+[12.605s] 
+[12.605s] !!
+[12.606s]   opt = self._enforce_underscore(opt, section)
+[13.028s] /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[13.028s] !!
+[13.029s] 
+[13.030s]         ********************************************************************************
+[13.031s]         Usage of dash-separated 'script-dir' will not be supported in future
+[13.031s]         versions. Please use the underscore name 'script_dir' instead.
+[13.032s]         (Affected: teamp_navigation).
+[13.033s] 
+[13.033s]         This deprecation is overdue, please update your project and remove deprecated
+[13.034s]         calls to avoid build errors in the future.
+[13.035s] 
+[13.035s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[13.036s]         ********************************************************************************
+[13.037s] 
+[13.037s] !!
+[13.038s]   opt = self._enforce_underscore(opt, section)
+[13.488s] running egg_info
+[13.598s] writing ../../build/teamp_navigation/teamp_navigation.egg-info/PKG-INFO
+[13.601s] writing dependency_links to ../../build/teamp_navigation/teamp_navigation.egg-info/dependency_links.txt
+[13.603s] writing entry points to ../../build/teamp_navigation/teamp_navigation.egg-info/entry_points.txt
+[13.605s] writing requirements to ../../build/teamp_navigation/teamp_navigation.egg-info/requires.txt
+[13.606s] writing top-level names to ../../build/teamp_navigation/teamp_navigation.egg-info/top_level.txt
+[13.815s] reading manifest file '../../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'
+[13.825s] writing manifest file '../../build/teamp_navigation/teamp_navigation.egg-info/SOURCES.txt'
+[13.826s] running build
+[13.826s] running build_py
+[13.827s] creating /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.828s] copying teamp_navigation/__init__.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.829s] copying teamp_navigation/costmap.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.831s] copying teamp_navigation/global_planner.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.832s] copying teamp_navigation/local_planner.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.833s] copying teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation
+[13.836s] running install
+[13.866s] running install_lib
+[13.967s] creating /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.967s] copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/__init__.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.968s] copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/costmap.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.969s] copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/global_planner.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.970s] copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/local_planner.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.971s] copying /root/teamp_nav_ws/build/teamp_navigation/build/lib/teamp_navigation/navigation_node.py -> /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation
+[13.973s] byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/__init__.py to __init__.cpython-310.pyc
+[13.975s] byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/costmap.py to costmap.cpython-310.pyc
+[13.982s] byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/global_planner.py to global_planner.cpython-310.pyc
+[13.989s] byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/local_planner.py to local_planner.cpython-310.pyc
+[13.998s] byte-compiling /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation/navigation_node.py to navigation_node.cpython-310.pyc
+[14.010s] running install_data
+[14.011s] copying resource/teamp_navigation -> /root/teamp_nav_ws/install/teamp_navigation/share/ament_index/resource_index/packages
+[14.012s] copying package.xml -> /root/teamp_nav_ws/install/teamp_navigation/share/teamp_navigation
+[14.013s] running install_egg_info
+[14.121s] Copying ../../build/teamp_navigation/teamp_navigation.egg-info to /root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages/teamp_navigation-1.0.0-py3.10.egg-info
+[14.127s] running install_scripts
+[14.928s] Installing navigation_node script to /root/teamp_nav_ws/install/teamp_navigation/lib/teamp_navigation
+[14.931s] writing list of installed files to '/root/teamp_nav_ws/build/teamp_navigation/install.log'
+[16.419s] Invoked command in '/root/teamp_nav_ws/src/teamp_navigation' returned '0': PYTHONPATH=/root/teamp_nav_ws/build/teamp_navigation/prefix_override:/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/teamp_nav_ws/install/teamp_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teamp_navigation build --build-base /root/teamp_nav_ws/build/teamp_navigation/build install --record /root/teamp_nav_ws/build/teamp_navigation/install.log --install-scripts $base/lib/teamp_navigation --single-version-externally-managed install_data --force

@@ -1,0 +1,2 @@
+Invoking command in '/root/teamp_nav_ws/src/build/sllidar_ros2': /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2
+Invoked command in '/root/teamp_nav_ws/src/build/sllidar_ros2' returned '1': /usr/bin/cmake /root/teamp_nav_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/root/teamp_nav_ws/src/install/sllidar_ros2

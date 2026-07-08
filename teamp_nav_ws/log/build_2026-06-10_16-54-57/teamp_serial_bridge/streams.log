@@ -1,0 +1,12 @@
+[6.062s] Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/__init__.py", line 93, in __call__
+    return await task_method(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build
+    return await extension.build(additional_hooks=additional_hooks)
+  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 142, in build
+    rc = self._undo_install(pkg, args, setup_py_data, python_lib)
+  File "/usr/local/lib/python3.10/dist-packages/colcon_core/task/python/build.py", line 268, in _undo_install
+    os.remove(line)
+PermissionError: [Errno 13] Permission denied: '/root/teamp_nav_ws/install/teamp_serial_bridge/lib/python3.10/site-packages/teamp_serial_bridge/__pycache__/protocol.cpython-310.pyc'
